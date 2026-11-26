@@ -1,0 +1,18 @@
+RINGKASAN CLEANING DATA GAD-7
+
+Jumlah data mentah       : 566
+Jumlah data bersih       : 556
+Jumlah data dikeluarkan  : 10
+Duplikat penuh dihapus   : 0
+Pola jawaban sama        : 2
+Usia minimum             : 14
+Usia maksimum            : 29
+Skor minimum GAD-7       : 0
+Skor maksimum GAD-7      : 21
+
+Distribusi kategori:
+kategori_gad7
+Minimal    113
+Ringan     212
+Sedang     153
+Berat       78

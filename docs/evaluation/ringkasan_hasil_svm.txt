@@ -1,0 +1,34 @@
+RINGKASAN PELATIHAN MODEL SVM GAD-7
+
+Jumlah data total       : 554
+Jumlah data training    : 443
+Jumlah data testing     : 111
+Parameter terbaik       : {'model__C': 10, 'model__kernel': 'linear'}
+F1-macro CV terbaik     : 0.991878
+
+HASIL EVALUASI TESTING
+Accuracy                : 1.000000 (100.00%)
+Precision Macro         : 1.000000 (100.00%)
+Recall Macro            : 1.000000 (100.00%)
+F1-score Macro          : 1.000000 (100.00%)
+Precision Weighted      : 1.000000 (100.00%)
+Recall Weighted         : 1.000000 (100.00%)
+F1-score Weighted       : 1.000000 (100.00%)
+
+MODEL UTAMA
+Kernel                  : linear
+Total support vector    : 139
+Support vector per kelas: [17, 25, 52, 45]
+Jumlah model OvO        : 6
+
+DEMONSTRASI SVM BINER LINEAR
+w1                      : 1.1025478232
+w2                      : 1.1441696733
+Bias b                  : 0.1644012702
+Norma w                 : 1.5889417685
+Lebar margin            : 1.2586993681
+Objektif primal         : 20.2630048139
+Objektif dual           : 20.2623571507
+Fungsi keputusan manual : -1.0001737809
+Fungsi keputusan dual   : -1.0001737809
+Fungsi keputusan sklearn: -1.0001737809

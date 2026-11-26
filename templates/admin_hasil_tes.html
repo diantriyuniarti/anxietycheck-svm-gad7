@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    {% include 'layout/header.html' %}
+    <link rel="stylesheet" href="/static/css/admin.css">
+    <title>Hasil Tes - AnxietyCheck</title>
+    <style>
+    /* Styling for User Result Screen Inside Admin Modal */
+    .hasil-card-admin {
+        padding: 20px;
+        text-align: center;
+        background: #fff;
+    }
+    .hasil-skor-admin {
+        font-size: 56px;
+        font-weight: 800;
+        margin: 10px 0 2px;
+    }
+    .hasil-kategori-admin {
+        display: inline-block;
+        padding: 6px 20px;
+        border-radius: 20px;
+        font-size: 14px;
+        font-weight: 600;
+        margin-bottom: 20px;
+        color: #fff;
+    }
+    .hasil-detail-admin {
+        text-align: left;
+        margin-top: 10px;
+        padding-top: 15px;
+        border-top: 1px solid #E2E8F0;
+    }
+    .hasil-detail-item-admin {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px 0;
+        font-size: 13px;
+        border-bottom: 1px solid #EDF2F7;
+    }
+    .hasil-detail-item-admin span:first-child {
+        color: #718096;
+        font-weight: 500;
+    }
+    .hasil-detail-item-admin span:last-child {
+        font-weight: 600;
+        color: #2D3748;
+    }
+    .hasil-rekomendasi-admin {
+        background-color: #EBF4FF;
+        border-radius: 6px;
+        padding: 16px;
+        margin-top: 20px;
+        text-align: left;
+    }
+    .hasil-rekomendasi-admin h4 {
+        font-size: 14px;
+        margin-bottom: 8px;
+        color: var(--warna-utama-terang);
+        font-weight: 700;
+        margin-top: 0;
+    }
+    .hasil-rekomendasi-admin p {
+        font-size: 13px;
+        color: #2D3748;
+        line-height: 1.6;
+        margin: 0;
+    }
+    .disclaimer-admin {
+        background-color: #FFF5F5;
+        border-radius: 6px;
+        padding: 12px;
+        margin-top: 16px;
+        font-size: 12px;
+        color: #C53030;
+        text-align: left;
+        border: 1px solid #FED7D7;
+    }
+    </style>
+</head>
+<body>
+    <div class="admin-layout">
+        {% include 'layout/sidebar_admin.html' %}
+
+        <div class="admin-konten">
+            <div class="admin-navbar">
+                <div style="display:flex; align-items:center;">
+                    <button class="sidebar-toggle" onclick="toggleSidebar()"><i class="fa-solid fa-bars"></i></button>
+                    <h3>Sistem Informasi Deteksi Dini Tingkat Kecemasan (Anxiety Check)</h3>
+                </div>
+                <div class="admin-navbar-info">
+                    <div style="text-align: right;">
+                        <span style="font-weight: 500;">{{ session.nama_pengguna }}</span>
+                        <span class="admin-role"><span class="status-aktif-dot"></span>{{ session.peran | capitalize }}</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="admin-body">
+                <div style="margin-bottom: 12px; font-size: 12px; color: #718096; border-bottom: 1px solid #E2E8F0; padding-bottom: 8px;">
+                    Analisis & Laporan > Hasil Tes
+                </div>
+                <!-- Toolbar -->
+                <div class="toolbar">
+                    <div class="toolbar-cari">
+                        <input type="text" class="form-kontrol" id="inputCari" placeholder="Cari nama pengguna...">
+                        <select class="form-kontrol" id="filterKategori">
+                            <option value="">Semua Kategori</option>
+                            <option value="Minimal">Minimal</option>
+                            <option value="Ringan">Ringan</option>
+                            <option value="Sedang">Sedang</option>
+                            <option value="Berat">Berat</option>
+                        </select>
+                        <input type="date" class="form-kontrol" id="tglAwal" style="width:160px;">
+                        <input type="date" class="form-kontrol" id="tglAkhir" style="width:160px;">
+                        <button class="btn btn-utama btn-kecil" onclick="muatHasilTes()"><i class="fa fa-search"></i> Cari</button>
+                    </div>
+                </div>
+
+                <!-- Tabel -->
+                <div class="card">
+                    <div class="loading" id="loadingHasil">
+                        <div class="loading-spinner"></div>
+                        <p>Memuat data...</p>
+                    </div>
+                    <div class="tabel-wrapper">
+                        <table class="tabel">
+                            <thead>
+                                <tr>
+                                    <th>No</th>
+                                    <th>Username</th>
+                                    <th>Tanggal</th>
+                                    <th>Skor GAD-7</th>
+                                    <th>Hasil SVM</th>
+                                    <th>Kategori</th>
+                                    <th>Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="bodyHasil"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Detail -->
+    <div class="modal-overlay" id="modalDetail">
+        <div class="modal-konten" style="max-width:600px;">
+            <div class="modal-header">
+                <h3>Hasil Skrining Pengguna</h3>
+                <button class="modal-tutup" onclick="tutupModal('modalDetail')">&times;</button>
+            </div>
+            <div id="kontenDetail"></div>
+            <div class="modal-footer">
+                <button class="btn btn-outline" onclick="tutupModal('modalDetail')">Tutup</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/admin.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        muatHasilTes();
+    });
+
+    function muatHasilTes() {
+        document.getElementById('loadingHasil').classList.add('tampil');
+
+        var cari = document.getElementById('inputCari').value;
+        var kategori = document.getElementById('filterKategori').value;
+        var tglAwal = document.getElementById('tglAwal').value;
+        var tglAkhir = document.getElementById('tglAkhir').value;
+
+        var url = '/api/hasil-tes?';
+        if (cari) url += 'cari=' + encodeURIComponent(cari) + '&';
+        if (kategori) url += 'kategori=' + encodeURIComponent(kategori) + '&';
+        if (tglAwal) url += 'tanggal_awal=' + tglAwal + '&';
+        if (tglAkhir) url += 'tanggal_akhir=' + tglAkhir + '&';
+
+        fetch(url)
+            .then(function(r) { return r.json(); })
+            .then(function(res) {
+                document.getElementById('loadingHasil').classList.remove('tampil');
+                var tbody = document.getElementById('bodyHasil');
+                tbody.innerHTML = '';
+
+                if (res.status && res.data.length > 0) {
+                    res.data.forEach(function(h, i) {
+                        var kategoriLower = h.kategori_kecemasan.toLowerCase();
+                        tbody.innerHTML += '<tr>' +
+                            '<td>' + (i + 1) + '</td>' +
+                            '<td>' + (h.username || h.nama || '-') + '</td>' +
+                            '<td>' + h.dibuat_pada + '</td>' +
+                            '<td>' + h.skor_gad7 + '</td>' +
+                            '<td>' + h.hasil_svm + '</td>' +
+                            '<td><span class="badge badge-' + kategoriLower + '">' + h.kategori_kecemasan + '</span></td>' +
+                            '<td><button class="btn btn-detail btn-kecil" onclick="lihatDetail(' + h.id_hasil + ')"><i class="fa fa-eye"></i> Detail</button></td>' +
+                            '</tr>';
+                    });
+                } else {
+                    tbody.innerHTML = '<tr><td colspan="7" style="text-align:center;">Tidak ada data hasil tes.</td></tr>';
+                }
+            });
+    }
+
+    function lihatDetail(idHasil) {
+        fetch('/api/hasil-tes/' + idHasil)
+            .then(function(r) { return r.json(); })
+            .then(function(res) {
+                var konten = document.getElementById('kontenDetail');
+                if (res.status) {
+                    var d = res.data;
+                    
+                    var colorMap = {
+                        'minimal': '#16A34A',
+                        'ringan': '#D97706',
+                        'sedang': '#EA580C',
+                        'berat': '#DC2626'
+                    };
+                    var katLower = d.kategori_kecemasan.toLowerCase();
+                    var color = colorMap[katLower] || '#4A5568';
+                    
+                    var html = 
+                        '<div class="hasil-card-admin">' +
+                        '  <div class="hasil-skor-admin" style="color: ' + color + ';">' + d.skor_gad7 + '</div>' +
+                        '  <p style="font-size: 12px; color: #718096; margin-bottom: 12px;">Skor GAD-7</p>' +
+                        '  <div class="hasil-kategori-admin" style="background-color: ' + color + ';">' + d.kategori_kecemasan + '</div>' +
+                        '  <div class="hasil-detail-admin">' +
+                        '    <div class="hasil-detail-item-admin"><span>Username</span><span>' + (d.username || d.nama || '-') + '</span></div>' +
+                        '    <div class="hasil-detail-item-admin"><span>Tanggal Tes</span><span>' + d.dibuat_pada + '</span></div>' +
+                        '    <div class="hasil-detail-item-admin"><span>Total Skor GAD-7</span><span>' + d.skor_gad7 + ' / 21</span></div>' +
+                        '    <div class="hasil-detail-item-admin"><span>Hasil SVM</span><span>' + d.hasil_svm + '</span></div>' +
+                        '    <div class="hasil-detail-item-admin"><span>Kategori Kecemasan</span><span>' + d.kategori_kecemasan + '</span></div>' +
+                        '  </div>' +
+                        '  <div class="hasil-rekomendasi-admin">' +
+                        '    <h4>Rekomendasi</h4>' +
+                        '    <p>' + d.rekomendasi + '</p>' +
+                        '  </div>' +
+                        '  <div class="disclaimer-admin">' +
+                        '    <strong>Penting:</strong> Hasil ini merupakan skrining awal dan bukan diagnosis medis. Hubungi tenaga profesional jika diperlukan.' +
+                        '  </div>' +
+                        '</div>';
+                        
+                    konten.innerHTML = html;
+                } else {
+                    konten.innerHTML = '<p>Gagal memuat detail hasil tes.</p>';
+                }
+                bukaModal('modalDetail');
+            });
+    }
+    </script>
+</body>
+</html>

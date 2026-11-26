@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    {% include 'layout/header.html' %}
+    <link rel="stylesheet" href="/static/css/admin.css">
+    <title>Laporan & Statistik - AnxietyCheck</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+    /* Styling Filter Bar */
+    .laporan-filter-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        gap: 16px;
+        background-color: var(--warna-putih);
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+        border: 1px solid rgba(226, 232, 240, 0.8);
+        margin-bottom: 24px;
+    }
+    .filter-item {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+    .filter-item label {
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: #718096;
+    }
+    .filter-item input, .filter-item select {
+        height: 38px;
+        border: 1px solid #CBD5E0;
+        border-radius: 6px;
+        padding: 0 12px;
+        font-size: 13px;
+        color: var(--warna-teks);
+        background-color: #FFFFFF;
+        min-width: 150px;
+    }
+    .filter-buttons {
+        display: flex;
+        gap: 8px;
+    }
+
+    /* Stats Grid */
+    .report-stats-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+        margin-bottom: 24px;
+    }
+    @media (max-width: 768px) {
+        .report-stats-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+    @media (max-width: 480px) {
+        .report-stats-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+    .report-stat-card {
+        background-color: var(--warna-putih);
+        padding: 24px;
+        border-radius: 8px;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+        border: 1px solid rgba(226, 232, 240, 0.8);
+    }
+    .report-stat-value {
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--warna-teks);
+        margin-bottom: 6px;
+    }
+    .report-stat-label {
+        font-size: 12px;
+        font-weight: 500;
+        color: #718096;
+    }
+
+    /* Chart Container */
+    .report-chart-card {
+        margin-bottom: 24px;
+    }
+    .chart-wrapper {
+        position: relative;
+        height: 280px;
+        width: 100%;
+    }
+    </style>
+</head>
+<body>
+    <div class="admin-layout">
+        {% include 'layout/sidebar_admin.html' %}
+
+        <div class="admin-konten">
+            <div class="admin-navbar">
+                <div style="display:flex; align-items:center;">
+                    <button class="sidebar-toggle" onclick="toggleSidebar()"><i class="fa-solid fa-bars"></i></button>
+                    <h3>Sistem Informasi Deteksi Dini Tingkat Kecemasan (Anxiety Check)</h3>
+                </div>
+                <div class="admin-navbar-info">
+                    <div style="text-align: right;">
+                        <span style="font-weight: 500;">{{ session.nama_pengguna }}</span>
+                        <span class="admin-role"><span class="status-aktif-dot"></span>{{ session.peran | capitalize }}</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="admin-body">
+                <div style="margin-bottom: 12px; font-size: 12px; color: #718096; border-bottom: 1px solid #E2E8F0; padding-bottom: 8px;">
+                    Analisis & Laporan > Laporan & Statistik
+                </div>
+
+                <div class="notifikasi" id="notifikasi"></div>
+
+                <!-- Filter Bar -->
+                <div class="laporan-filter-bar">
+                    <div class="filter-item">
+                        <label for="tglAwal">Tanggal Mulai</label>
+                        <input type="date" id="tglAwal">
+                    </div>
+                    <div class="filter-item">
+                        <label for="tglAkhir">Tanggal Akhir</label>
+                        <input type="date" id="tglAkhir">
+                    </div>
+                    <div class="filter-item">
+                        <label for="filterCepat">Filter Cepat</label>
+                        <select id="filterCepat" onchange="terapkanFilterCepat()">
+                            <option value="">— Pilih —</option>
+                            <option value="hari_ini">Hari Ini</option>
+                            <option value="7_hari">7 Hari Terakhir</option>
+                            <option value="30_hari">30 Hari Terakhir</option>
+                            <option value="bulan_ini">Bulan Ini</option>
+                        </select>
+                    </div>
+                    <div class="filter-buttons">
+                        <button class="btn btn-utama" onclick="muatLaporan()" style="height:38px;"><i class="fa-solid fa-magnifying-glass"></i> Terapkan</button>
+                        <button class="btn btn-outline" onclick="exportPDF()" style="height:38px; display:flex; align-items:center; gap:6px;"><i class="fa-solid fa-download"></i> Download PDF</button>
+                    </div>
+                </div>
+
+                <div class="loading tampil" id="loadingLaporan">
+                    <div class="loading-spinner"></div>
+                    <p>Memuat data laporan...</p>
+                </div>
+
+                <div id="kontenLaporan" style="display:none;">
+                    <!-- Statistik Cards -->
+                    <div class="report-stats-grid">
+                        <div class="report-stat-card">
+                            <div class="report-stat-value" id="valTotalPengguna">0</div>
+                            <div class="report-stat-label">Total Pengguna</div>
+                        </div>
+                        <div class="report-stat-card">
+                            <div class="report-stat-value" id="valTotalTes">0</div>
+                            <div class="report-stat-label">Total Tes</div>
+                        </div>
+                        <div class="report-stat-card">
+                            <div class="report-stat-value" id="valAvgScore">0.0</div>
+                            <div class="report-stat-label">Rata-rata Skor</div>
+                        </div>
+                        <div class="report-stat-card">
+                            <div class="report-stat-value" id="valTesBulanIni">0</div>
+                            <div class="report-stat-label">Tes Bulan Ini</div>
+                        </div>
+                    </div>
+
+
+                    <!-- Chart Aktivitas Tes -->
+                    <div class="card report-chart-card">
+                        <h3 class="card-header"><i class="fa-solid fa-chart-simple" style="margin-right:8px; color:var(--warna-utama-terang);"></i> Aktivitas Tes (30 Hari Terakhir)</h3>
+                        <div class="card-body" style="padding: 20px;">
+                            <div class="chart-wrapper">
+                                <canvas id="aktivitasChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tabel Statistik per Pengguna -->
+                    <div class="card">
+                        <h3 class="card-header"><i class="fa-solid fa-user-gear" style="margin-right:8px; color:var(--warna-utama-terang);"></i> Statistik Per Pengguna</h3>
+                        <div class="tabel-wrapper">
+                            <table class="tabel">
+                                <thead>
+                                    <tr>
+                                        <th>Nama</th>
+                                        <th>Jumlah Tes</th>
+                                        <th>Rata-rata Skor</th>
+                                        <th>Klasifikasi Terakhir</th>
+                                        <th>Tes Terakhir</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="tabelUserStats"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/admin.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        muatLaporan();
+    });
+
+    var aktivitasChartInstance = null;
+
+    function terapkanFilterCepat() {
+        var fc = document.getElementById('filterCepat').value;
+        var tglAwal = document.getElementById('tglAwal');
+        var tglAkhir = document.getElementById('tglAkhir');
+        
+        if (!fc) return;
+
+        var hariIni = new Date();
+        var formatTanggal = function(d) {
+            var y = d.getFullYear();
+            var m = String(d.getMonth() + 1).padStart(2, '0');
+            var day = String(d.getDate()).padStart(2, '0');
+            return y + '-' + m + '-' + day;
+        };
+
+        tglAkhir.value = formatTanggal(hariIni);
+
+        if (fc === 'hari_ini') {
+            tglAwal.value = formatTanggal(hariIni);
+        } else if (fc === '7_hari') {
+            var d = new Date();
+            d.setDate(hariIni.getDate() - 6);
+            tglAwal.value = formatTanggal(d);
+        } else if (fc === '30_hari') {
+            var d = new Date();
+            d.setDate(hariIni.getDate() - 29);
+            tglAwal.value = formatTanggal(d);
+        } else if (fc === 'bulan_ini') {
+            var d = new Date(hariIni.getFullYear(), hariIni.getMonth(), 1);
+            tglAwal.value = formatTanggal(d);
+        }
+    }
+
+    function muatLaporan() {
+        var tglAwal = document.getElementById('tglAwal').value;
+        var tglAkhir = document.getElementById('tglAkhir').value;
+
+        document.getElementById('loadingLaporan').style.display = 'block';
+        document.getElementById('kontenLaporan').style.display = 'none';
+
+        var url = '/api/laporan?';
+        if (tglAwal) url += 'tanggal_awal=' + tglAwal + '&';
+        if (tglAkhir) url += 'tanggal_akhir=' + tglAkhir + '&';
+
+        fetch(url)
+            .then(function(r) { return r.json(); })
+            .then(function(res) {
+                document.getElementById('loadingLaporan').style.display = 'none';
+                document.getElementById('kontenLaporan').style.display = 'block';
+
+                if (res.status) {
+                    var stats = res.statistik;
+                    var aktivitas = res.aktivitas;
+                    var userStats = res.user_stats;
+
+                    // Set stat values
+                    document.getElementById('valTotalPengguna').innerText = stats.total_pengguna;
+                    document.getElementById('valTotalTes').innerText = stats.total_tes;
+                    document.getElementById('valAvgScore').innerText = stats.avg_score;
+                    document.getElementById('valTesBulanIni').innerText = stats.tes_bulan_ini;
+
+                    // Render per user stats table
+                    var tbody = document.getElementById('tabelUserStats');
+                    tbody.innerHTML = '';
+                    if (userStats && userStats.length > 0) {
+                        userStats.forEach(function(u) {
+                            var kat = u.klasifikasi_terakhir.toLowerCase();
+                            tbody.innerHTML += '<tr>' +
+                                '<td style="font-weight:600;">' + u.nama + '</td>' +
+                                '<td>' + u.jumlah_tes + '</td>' +
+                                '<td>' + u.rata_rata_skor + ' / 21</td>' +
+                                '<td><span class="badge badge-' + kat + '">' + u.klasifikasi_terakhir + '</span></td>' +
+                                '<td>' + u.tes_terakhir_str + '</td>' +
+                                '</tr>';
+                        });
+                    } else {
+                        tbody.innerHTML = '<tr><td colspan="5" style="text-align:center; padding:20px;">Tidak ada data laporan.</td></tr>';
+                    }
+
+                    // Render Aktivitas Tes Chart (Bar Chart, Light Blue color matching mockup)
+                    var ctx = document.getElementById('aktivitasChart').getContext('2d');
+                    if (aktivitasChartInstance) aktivitasChartInstance.destroy();
+                    
+                    aktivitasChartInstance = new Chart(ctx, {
+                        type: 'bar',
+                        data: {
+                            labels: aktivitas.labels,
+                            datasets: [{
+                                label: 'Jumlah Tes',
+                                data: aktivitas.counts,
+                                backgroundColor: 'rgba(66, 153, 225, 0.15)',
+                                borderColor: 'rgba(66, 153, 225, 0.8)',
+                                borderWidth: 1,
+                                borderRadius: 4
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            plugins: {
+                                legend: { display: false }
+                            },
+                            scales: {
+                                y: {
+                                    beginAtZero: true,
+                                    ticks: { stepSize: 1 }
+                                }
+                            }
+                        }
+                    });
+                }
+            });
+    }
+
+    function exportPDF() {
+        var tglAwal = document.getElementById('tglAwal').value;
+        var tglAkhir = document.getElementById('tglAkhir').value;
+
+        var url = '/api/laporan/export-pdf';
+
+        fetch(url, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ tanggal_awal: tglAwal, tanggal_akhir: tglAkhir })
+        })
+        .then(function(r) {
+            if (r.headers.get('content-type') && r.headers.get('content-type').includes('application/json')) {
+                return r.json().then(function(data) { alert(data.pesan); });
+            }
+            return r.blob();
+        })
+        .then(function(blob) {
+            if (blob instanceof Blob) {
+                var namaFile = 'laporan_' + (tglAwal || 'semua') + '_' + (tglAkhir || 'semua') + '.pdf';
+                var url = window.URL.createObjectURL(blob);
+                var a = document.createElement('a');
+                a.href = url;
+                a.download = namaFile;
+                document.body.appendChild(a);
+                a.click();
+                a.remove();
+                window.URL.revokeObjectURL(url);
+                tampilNotifikasi('Laporan PDF berhasil diunduh.', 'sukses');
+            }
+        })
+        .catch(function() {
+            alert('Gagal mengunduh laporan PDF.');
+        });
+    }
+    </script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+RINGKASAN PELATIHAN MODEL SVM GAD-7
+
+Jumlah data total    : 556
+Jumlah data training : 444
+Jumlah data testing  : 112
+Jumlah fitur         : 7
+Fitur                : gad1_gugup, gad2_kontrol_khawatir, gad3_banyak_khawatir, gad4_sulit_rileks, gad5_gelisah, gad6_mudah_kesal, gad7_takut_buruk
+Parameter terbaik    : {'model__C': 1, 'model__kernel': 'linear'}
+Macro F1 CV          : 1.000000
+Accuracy testing     : 1.000000
+Precision macro      : 1.000000
+Recall macro         : 1.000000
+F1-score macro       : 1.000000
+F1-score weighted    : 1.000000

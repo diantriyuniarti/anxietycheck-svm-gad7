@@ -1,0 +1,8 @@
+﻿,precision,recall,f1-score,support
+Minimal,1.0,1.0,1.0,23.0
+Ringan,1.0,1.0,1.0,43.0
+Sedang,1.0,1.0,1.0,30.0
+Berat,1.0,1.0,1.0,15.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,111.0
+weighted avg,1.0,1.0,1.0,111.0

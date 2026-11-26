@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    {% include 'layout/header.html' %}
+    <link rel="stylesheet" href="/static/css/pengguna.css">
+    <title>Hasil Tes - AnxietyCheck</title>
+</head>
+<body>
+    {% include 'layout/navbar_pengguna.html' %}
+
+    <div class="konten-pengguna">
+        <div class="hasil-container">
+            <div class="loading tampil" id="loadingHasil">
+                <div class="loading-spinner"></div>
+                <p>Memuat hasil tes...</p>
+            </div>
+
+            <div id="kontenHasil" style="display:none;">
+                <div class="hasil-card">
+                    <h2>Hasil Tes Kecemasan</h2>
+                    <p style="color: var(--warna-teks-sekunder); font-size: 13px;" id="hasilTanggal"></p>
+
+                    <div class="hasil-skor" id="hasilSkor">0</div>
+                    <p style="font-size: 12px; color: var(--warna-teks-sekunder);">Skor GAD-7</p>
+
+                    <div class="hasil-kategori" id="hasilKategori"></div>
+
+                    <div class="hasil-detail">
+                        <div class="hasil-detail-item">
+                            <span>Nama</span>
+                            <span id="hasilNama"></span>
+                        </div>
+                        <div class="hasil-detail-item">
+                            <span>Tanggal Tes</span>
+                            <span id="hasilTanggalDetail"></span>
+                        </div>
+                        <div class="hasil-detail-item">
+                            <span>Total Skor GAD-7</span>
+                            <span id="hasilSkorDetail"></span>
+                        </div>
+                        <div class="hasil-detail-item">
+                            <span>Hasil Klasifikasi Support Vector Machine</span>
+                            <span id="hasilSvmDetail"></span>
+                        </div>
+                        <div class="hasil-detail-item">
+                            <span>Kategori Kecemasan</span>
+                            <span id="hasilKategoriDetail"></span>
+                        </div>
+                    </div>
+
+                    <div class="hasil-rekomendasi">
+                        <h4>Rekomendasi</h4>
+                        <p id="hasilRekomendasi"></p>
+                    </div>
+
+                    <div class="hasil-svm-info">
+                        Instrumen & rekomendasi divalidasi oleh <strong>Syafira Putri Ekayani, M.Psi., Psikolog</strong>.
+                    </div>
+
+                    <div class="hasil-aksi">
+                        <a href="javascript:void(0)" class="btn btn-sukses" onclick="downloadPDF()" id="btnDownloadPdf"><i class="fa fa-file-pdf"></i> Download PDF</a>
+                        <a href="/beranda-pengguna" class="btn btn-utama">Kembali ke Beranda</a>
+                        <a href="/riwayat-tes" class="btn btn-outline">Lihat Riwayat Tes</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    // Ambil id_hasil dari URL
+    var idHasil = '{{ id_hasil }}';
+
+    document.addEventListener('DOMContentLoaded', function() {
+        muatHasil();
+    });
+
+    function muatHasil() {
+        fetch('/api/hasil-tes/' + idHasil)
+            .then(function(r) { return r.json(); })
+            .then(function(res) {
+                document.getElementById('loadingHasil').style.display = 'none';
+
+                if (res.status) {
+                    var d = res.data;
+                    document.getElementById('kontenHasil').style.display = 'block';
+                    document.getElementById('hasilSkor').textContent = d.skor_gad7;
+                    document.getElementById('hasilTanggal').textContent = d.dibuat_pada;
+                    document.getElementById('hasilNama').textContent = d.nama || '-';
+                    document.getElementById('hasilTanggalDetail').textContent = d.dibuat_pada;
+                    document.getElementById('hasilSkorDetail').textContent = d.skor_gad7 + ' / 21';
+                    document.getElementById('hasilSvmDetail').textContent = d.hasil_svm;
+                    document.getElementById('hasilKategoriDetail').textContent = d.kategori_kecemasan;
+                    document.getElementById('hasilRekomendasi').textContent = d.rekomendasi;
+
+                    // Warna berdasarkan kategori
+                    var kategori = d.kategori_kecemasan.toLowerCase();
+                    document.getElementById('hasilSkor').className = 'hasil-skor ' + kategori;
+
+                    var badgeKategori = document.getElementById('hasilKategori');
+                    badgeKategori.textContent = d.kategori_kecemasan;
+                    badgeKategori.className = 'hasil-kategori badge badge-' + kategori;
+                } else {
+                    document.getElementById('kontenHasil').innerHTML = '<div class="card text-center"><p>Hasil tes tidak ditemukan.</p><a href="/beranda-pengguna" class="btn btn-utama mt-20">Kembali</a></div>';
+                    document.getElementById('kontenHasil').style.display = 'block';
+                }
+            })
+            .catch(function() {
+                document.getElementById('loadingHasil').style.display = 'none';
+                document.getElementById('kontenHasil').innerHTML = '<div class="card text-center"><p>Gagal memuat hasil tes.</p></div>';
+                document.getElementById('kontenHasil').style.display = 'block';
+            });
+    }
+    function downloadPDF() {
+        window.location.href = '/api/hasil-tes/' + idHasil + '/download-pdf';
+    }
+    </script>
+
+    {% include 'layout/footer.html' %}
+</body>
+</html>

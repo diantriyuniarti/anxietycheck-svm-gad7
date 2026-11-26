@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    {% include 'layout/header.html' %}
+    <link rel="stylesheet" href="/static/css/login.css">
+    <title>Masuk - AnxietyCheck</title>
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <div class="login-logo">
+                <h1>Anxiety<span>Check</span></h1>
+            </div>
+            <p class="login-subtitle">Masuk ke akun Anda</p>
+
+            <div class="login-pesan" id="pesanLogin"></div>
+
+            <form id="formLogin" onsubmit="prosesLogin(event)">
+                <div class="form-grup">
+                    <label for="email">Email</label>
+                    <input type="email" class="form-kontrol" id="email" placeholder="Masukkan email" required>
+                </div>
+                <div class="form-grup">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
+                        <label for="password" style="margin-bottom: 0;">Password</label>
+                        <a href="/lupa-password" style="font-size: 11px; color: var(--warna-utama-terang); font-weight: 500;">Lupa Password?</a>
+                    </div>
+                    <div style="position: relative;">
+                        <input type="password" class="form-kontrol" id="password" placeholder="Masukkan password" required style="padding-right: 40px;">
+                        <i class="fa fa-eye-slash toggle-password" onclick="togglePasswordVisibility('password', this)" style="position: absolute; right: 14px; top: 50%; transform: translateY(-50%); cursor: pointer; color: var(--warna-teks-sekunder); font-size: 14px;"></i>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-utama" id="btnLogin">Masuk</button>
+            </form>
+
+            <div class="login-link">
+                Belum memiliki akun? <a href="/daftar">Daftar di sini</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    function togglePasswordVisibility(inputId, iconElement) {
+        var input = document.getElementById(inputId);
+        if (input.type === "password") {
+            input.type = "text";
+            iconElement.classList.remove("fa-eye-slash");
+            iconElement.classList.add("fa-eye");
+        } else {
+            input.type = "password";
+            iconElement.classList.remove("fa-eye");
+            iconElement.classList.add("fa-eye-slash");
+        }
+    }
+    </script>
+    <script src="/static/js/login.js"></script>
+</body>
+</html>

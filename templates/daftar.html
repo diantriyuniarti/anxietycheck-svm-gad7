@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    {% include 'layout/header.html' %}
+    <link rel="stylesheet" href="/static/css/login.css">
+    <title>Daftar - AnxietyCheck</title>
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box daftar-box">
+            <div class="login-logo">
+                <h1>Anxiety<span>Check</span></h1>
+            </div>
+            <p class="login-subtitle">Buat akun baru</p>
+
+            <div class="login-pesan" id="pesanDaftar"></div>
+
+            <form id="formDaftar" onsubmit="prosesDaftar(event)">
+                <div class="form-grup">
+                    <label for="nama">Nama</label>
+                    <input type="text" class="form-kontrol" id="nama" placeholder="Masukkan nama" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-grup">
+                        <label for="username">Username</label>
+                        <input type="text" class="form-kontrol" id="username" placeholder="Username" required>
+                    </div>
+                    <div class="form-grup">
+                        <label for="email">Email</label>
+                        <input type="email" class="form-kontrol" id="email" placeholder="Email" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-grup">
+                        <label for="password">Password</label>
+                        <div style="position: relative;">
+                            <input type="password" class="form-kontrol" id="password" placeholder="Min. 8 karakter" required style="padding-right: 40px;">
+                            <i class="fa fa-eye-slash toggle-password" onclick="togglePasswordVisibility('password', this)" style="position: absolute; right: 14px; top: 50%; transform: translateY(-50%); cursor: pointer; color: var(--warna-teks-sekunder); font-size: 14px;"></i>
+                        </div>
+                    </div>
+                    <div class="form-grup">
+                        <label for="konfirmasi">Konfirmasi Password</label>
+                        <div style="position: relative;">
+                            <input type="password" class="form-kontrol" id="konfirmasi" placeholder="Ulangi password" required style="padding-right: 40px;">
+                            <i class="fa fa-eye-slash toggle-password" onclick="togglePasswordVisibility('konfirmasi', this)" style="position: absolute; right: 14px; top: 50%; transform: translateY(-50%); cursor: pointer; color: var(--warna-teks-sekunder); font-size: 14px;"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-grup">
+                        <label for="jenis_kelamin">Jenis Kelamin</label>
+                        <select class="form-kontrol" id="jenis_kelamin" required>
+                            <option value="">Pilih</option>
+                            <option value="Laki-laki">Laki-laki</option>
+                            <option value="Perempuan">Perempuan</option>
+                        </select>
+                    </div>
+                    <div class="form-grup">
+                        <label for="usia">Usia</label>
+                        <input type="number" class="form-kontrol" id="usia" placeholder="14-29" min="14" max="29" required>
+                    </div>
+                </div>
+
+                <div class="form-grup">
+                    <label for="pendidikan">Status Saat Ini</label>
+                    <select class="form-kontrol" id="pendidikan" required>
+                        <option value="">Pilih Status</option>
+                        <option value="Pelajar">Pelajar</option>
+                        <option value="Mahasiswa">Mahasiswa</option>
+                        <option value="Bekerja">Bekerja</option>
+                        <option value="Belum bekerja">Belum bekerja</option>
+                    </select>
+                </div>
+
+                <div class="form-grup" style="margin-top: 15px; margin-bottom: 15px;">
+                    <label style="font-weight: normal; font-size: 12px; color: #4A5568; display: flex; align-items: flex-start; gap: 8px; cursor: pointer; line-height: 1.4;">
+                        <input type="checkbox" id="setuju_privasi" required style="margin-top: 2px; cursor: pointer;">
+                        <span>Saya menyetujui <a href="/privasi" target="_blank" style="color: var(--warna-utama); text-decoration: underline; font-weight: 600;">Kebijakan Privasi</a> serta memahami bahwa data skrining ini bersifat rahasia.</span>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-utama" id="btnDaftar">Daftar</button>
+            </form>
+
+            <div class="login-link">
+                Sudah punya akun? <a href="/login">Masuk di sini</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    function togglePasswordVisibility(inputId, iconElement) {
+        var input = document.getElementById(inputId);
+        if (input.type === "password") {
+            input.type = "text";
+            iconElement.classList.remove("fa-eye-slash");
+            iconElement.classList.add("fa-eye");
+        } else {
+            input.type = "password";
+            iconElement.classList.remove("fa-eye");
+            iconElement.classList.add("fa-eye-slash");
+        }
+    }
+    </script>
+    <script src="/static/js/daftar.js"></script>
+</body>
+</html>

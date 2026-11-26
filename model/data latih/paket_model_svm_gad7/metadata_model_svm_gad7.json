@@ -1,0 +1,85 @@
+{
+  "nama_model": "SVM klasifikasi kategori skor GAD-7",
+  "fitur_dan_urutan": [
+    "gad1_gugup",
+    "gad2_kontrol_khawatir",
+    "gad3_banyak_khawatir",
+    "gad4_sulit_rileks",
+    "gad5_gelisah",
+    "gad6_mudah_kesal",
+    "gad7_takut_buruk"
+  ],
+  "jumlah_fitur": 7,
+  "batas_kategori": {
+    "Minimal": [
+      0,
+      4
+    ],
+    "Ringan": [
+      5,
+      9
+    ],
+    "Sedang": [
+      10,
+      14
+    ],
+    "Berat": [
+      15,
+      21
+    ]
+  },
+  "parameter_terbaik": {
+    "model__C": 1,
+    "model__kernel": "linear"
+  },
+  "macro_f1_cross_validation": 1.0,
+  "metrik_data_testing": {
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "f1_weighted": 1.0,
+    "f1_macro_training": 1.0
+  },
+  "jumlah_data": {
+    "total": 556,
+    "training": 444,
+    "testing": 112
+  },
+  "random_state": 42,
+  "proporsi_data_testing": 0.2,
+  "jumlah_fold_cv": 5,
+  "kelas_internal_model": [
+    "Berat",
+    "Minimal",
+    "Ringan",
+    "Sedang"
+  ],
+  "jumlah_support_vector_per_kelas": [
+    17,
+    19,
+    49,
+    48
+  ],
+  "mean_standard_scaler": [
+    1.1441441441441442,
+    1.063063063063063,
+    1.6283783783783783,
+    1.1936936936936937,
+    0.8603603603603603,
+    1.385135135135135,
+    1.5225225225225225
+  ],
+  "scale_standard_scaler": [
+    0.8312245048244571,
+    0.8906853245531787,
+    1.0086142849220021,
+    0.9436157485710068,
+    0.9071070021687927,
+    1.0080105863029691,
+    1.0318953683850596
+  ],
+  "versi_python": "3.12.13",
+  "versi_sklearn": "1.6.1",
+  "catatan": "Target dibentuk dari total tujuh fitur GAD-7 yang sama. Model mereproduksi kategori skor dan bukan diagnosis klinis."
+}

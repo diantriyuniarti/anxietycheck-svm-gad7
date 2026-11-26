@@ -1,0 +1,28 @@
+<!-- Navbar Pengguna -->
+<nav class="navbar-pengguna">
+    <a href="/beranda-pengguna" class="navbar-brand">Anxiety<span>Check</span></a>
+    <button class="navbar-toggle" onclick="toggleNavbar()">☰</button>
+    <div class="navbar-menu" id="navbarMenu">
+        <a href="/beranda-pengguna">Beranda</a>
+        <a href="/tes">Tes Kecemasan</a>
+        <a href="/riwayat-tes">Riwayat Tes</a>
+        <a href="/privasi">Privasi</a>
+        <a href="#" class="navbar-logout" onclick="logout()">Keluar</a>
+    </div>
+</nav>
+
+<script>
+function toggleNavbar() {
+    document.getElementById('navbarMenu').classList.toggle('tampil');
+}
+
+function logout() {
+    if (confirm('Apakah Anda yakin ingin keluar?')) {
+        fetch('/api/logout', { method: 'POST' })
+            .then(r => r.json())
+            .then(data => {
+                window.location.href = '/';
+            });
+    }
+}
+</script>

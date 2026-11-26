@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    {% include 'layout/header.html' %}
+    <link rel="stylesheet" href="/static/css/pengguna.css">
+    <title>Riwayat Tes - AnxietyCheck</title>
+</head>
+<body>
+    {% include 'layout/navbar_pengguna.html' %}
+
+    <div class="konten-pengguna">
+        <div class="riwayat-container">
+            <h2 style="font-size: 20px; margin-bottom: 20px;">Riwayat Tes Kecemasan</h2>
+
+            <div class="loading" id="loadingRiwayat">
+                <div class="loading-spinner"></div>
+                <p>Memuat riwayat tes...</p>
+            </div>
+
+            <div class="card" id="kontenRiwayat" style="display:none;">
+                <div class="tabel-wrapper">
+                    <table class="tabel">
+                        <thead>
+                            <tr>
+                                <th>No</th>
+                                <th>Tanggal Tes</th>
+                                <th>Skor GAD-7</th>
+                                <th>Hasil SVM</th>
+                                <th>Kategori</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabelRiwayat"></tbody>
+                    </table>
+                </div>
+                <p id="pesanKosong" style="display:none; text-align: center; color: var(--warna-teks-sekunder); padding: 20px;">
+                    Belum ada riwayat tes. <a href="/tes">Lakukan tes sekarang</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/pengguna.js"></script>
+
+    {% include 'layout/footer.html' %}
+</body>
+</html>

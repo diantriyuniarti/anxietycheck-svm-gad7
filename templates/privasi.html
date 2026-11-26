@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    {% include 'layout/header.html' %}
+    <link rel="stylesheet" href="/static/css/pengguna.css">
+    <title>Privasi Data - AnxietyCheck</title>
+</head>
+<body>
+    {% include 'layout/navbar_pengguna.html' %}
+
+    <div class="konten-pengguna">
+        <div class="privasi-container">
+            <h2><i class="fa-solid fa-shield-halved" style="color: var(--warna-utama-terang); margin-right: 8px;"></i> Kebijakan Privasi Data</h2>
+
+            <div class="card">
+                <h3 class="card-header">Kerahasiaan Data Responden</h3>
+                <p>Data pribadi dan jawaban tes yang Anda berikan dijaga kerahasiaannya. 
+                   Informasi yang dikumpulkan melalui sistem ini hanya dapat diakses oleh pihak 
+                   yang berwenang dan tidak akan disebarluaskan kepada pihak ketiga tanpa persetujuan Anda.</p>
+            </div>
+
+            <div class="card">
+                <h3 class="card-header">Tujuan Penggunaan Data</h3>
+                <p>Data yang dikumpulkan digunakan untuk kepentingan akademik dan penelitian, 
+                   khususnya dalam penelitian skripsi tentang implementasi algoritma Support Vector Machine 
+                   untuk klasifikasi deteksi dini tingkat gangguan kecemasan pada Generasi Z.</p>
+            </div>
+
+            <div class="card">
+                <h3 class="card-header">Bukan Alat Diagnosis Medis</h3>
+                <p>Aplikasi AnxietyCheck merupakan alat skrining awal dan <strong>bukan</strong> alat diagnosis medis. 
+                   Hasil yang ditampilkan tidak dapat menggantikan pemeriksaan oleh psikolog, psikiater, 
+                   atau tenaga kesehatan profesional lainnya.</p>
+            </div>
+
+            <div class="card">
+                <h3 class="card-header">Saran untuk Pengguna</h3>
+                <p>Apabila Anda merasa membutuhkan bantuan terkait kesehatan mental, 
+                   Anda dianjurkan untuk menghubungi tenaga profesional seperti psikolog, 
+                   konselor, atau tenaga kesehatan yang berkompeten di bidang kesehatan mental.</p>
+                <p>Anda juga dapat menghubungi layanan konseling yang tersedia di kampus 
+                   atau fasilitas kesehatan terdekat.</p>
+            </div>
+
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="/beranda-pengguna" class="btn btn-utama">Kembali ke Beranda</a>
+            </div>
+        </div>
+    </div>
+
+    {% include 'layout/footer.html' %}
+</body>
+</html>

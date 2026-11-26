@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    {% include 'layout/header.html' %}
+    <link rel="stylesheet" href="/static/css/admin.css">
+    <title>Data Pengguna - AnxietyCheck</title>
+</head>
+<body>
+    <div class="admin-layout">
+        {% include 'layout/sidebar_admin.html' %}
+
+        <div class="admin-konten">
+            <div class="admin-navbar">
+                <div style="display:flex; align-items:center;">
+                    <button class="sidebar-toggle" onclick="toggleSidebar()"><i class="fa-solid fa-bars"></i></button>
+                    <h3>Sistem Informasi Deteksi Dini Tingkat Kecemasan (Anxiety Check)</h3>
+                </div>
+                <div class="admin-navbar-info">
+                    <div style="text-align: right;">
+                        <span style="font-weight: 500;">{{ session.nama_pengguna }}</span>
+                        <span class="admin-role"><span class="status-aktif-dot"></span>{{ session.peran | capitalize }}</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="admin-body">
+                <div style="margin-bottom: 12px; font-size: 12px; color: #718096; border-bottom: 1px solid #E2E8F0; padding-bottom: 8px;">
+                    Data Master > Data Pengguna
+                </div>
+
+                <div class="notifikasi" id="notifikasi"></div>
+
+                <!-- Toolbar -->
+                <div class="toolbar">
+                    <div class="toolbar-cari">
+                        <input type="text" class="form-kontrol" id="inputCari" placeholder="Cari nama, username, email...">
+                        <select class="form-kontrol" id="filterPeran">
+                            <option value="">Semua Peran</option>
+                            <option value="admin">Admin</option>
+                            <option value="pengguna">Pengguna</option>
+                        </select>
+                        <select class="form-kontrol" id="filterStatus">
+                            <option value="">Semua Status</option>
+                            <option value="aktif">Aktif</option>
+                            <option value="nonaktif">Nonaktif</option>
+                        </select>
+                        <button class="btn btn-utama btn-kecil" onclick="muatPengguna()"><i class="fa fa-search"></i> Cari</button>
+                    </div>
+                    <button class="btn btn-sukses" onclick="bukaModalTambah()"><i class="fa fa-plus"></i> Tambah Pengguna</button>
+                </div>
+
+                <!-- Tabel -->
+                <div class="card">
+                    <div class="loading" id="loadingPengguna">
+                        <div class="loading-spinner"></div>
+                        <p>Memuat data...</p>
+                    </div>
+                    <div class="tabel-wrapper">
+                        <table class="tabel" id="tabelPengguna">
+                            <thead>
+                                <tr>
+                                    <th>No</th>
+                                    <th>Nama</th>
+                                    <th>Username</th>
+                                    <th>Email</th>
+                                    <th>Jenis Kelamin</th>
+                                    <th>Usia</th>
+                                    <th>Status Saat Ini</th>
+                                    <th>Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="bodyPengguna"></tbody>
+                        </table>
+                    </div>
+                    <div class="pagination" id="paginationPengguna"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Tambah/Edit Pengguna -->
+    <div class="modal-overlay" id="modalPengguna">
+        <div class="modal-konten">
+            <div class="modal-header">
+                <h3 id="modalPenggunaJudul">Tambah Pengguna</h3>
+                <button class="modal-tutup" onclick="tutupModal('modalPengguna')">&times;</button>
+            </div>
+            <form id="formPengguna">
+                <input type="hidden" id="editIdPengguna">
+                <div class="form-grup">
+                    <label>Nama</label>
+                    <input type="text" class="form-kontrol" id="modalNama" required>
+                </div>
+                <div class="form-grup">
+                    <label>Username</label>
+                    <input type="text" class="form-kontrol" id="modalUsername" required>
+                </div>
+                <div class="form-grup">
+                    <label>Email</label>
+                    <input type="email" class="form-kontrol" id="modalEmail" required>
+                </div>
+                <div class="form-grup">
+                    <label>Password <span id="labelPasswordInfo" style="font-size:11px; color:#718096;"></span></label>
+                    <input type="password" class="form-kontrol" id="modalPassword">
+                </div>
+                <div class="form-grup">
+                    <label>Jenis Kelamin</label>
+                    <select class="form-kontrol" id="modalJK" required>
+                        <option value="">Pilih</option>
+                        <option value="Laki-laki">Laki-laki</option>
+                        <option value="Perempuan">Perempuan</option>
+                    </select>
+                </div>
+                <div class="form-grup">
+                    <label>Usia</label>
+                    <input type="number" class="form-kontrol" id="modalUsia" min="12" max="99">
+                </div>
+                <div class="form-grup">
+                    <label>Status Saat Ini</label>
+                    <select class="form-kontrol" id="modalPendidikan">
+                        <option value="">Pilih Status</option>
+                        <option value="Pelajar">Pelajar</option>
+                        <option value="Mahasiswa">Mahasiswa</option>
+                        <option value="Bekerja">Bekerja</option>
+                        <option value="Belum bekerja">Belum bekerja</option>
+                    </select>
+                </div>
+                <div class="form-grup">
+                    <label>Peran</label>
+                    <select class="form-kontrol" id="modalPeran">
+                        <option value="pengguna">Pengguna</option>
+                        <option value="admin">Admin</option>
+                    </select>
+                </div>
+            </form>
+            <div class="modal-footer">
+                <button class="btn btn-outline" onclick="tutupModal('modalPengguna')">Batal</button>
+                <button class="btn btn-utama" onclick="simpanPengguna()">Simpan</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Konfirmasi Hapus -->
+    <div class="modal-overlay" id="modalHapus">
+        <div class="modal-konten" style="max-width: 400px;">
+            <div class="modal-header">
+                <h3>Konfirmasi Hapus</h3>
+                <button class="modal-tutup" onclick="tutupModal('modalHapus')">&times;</button>
+            </div>
+            <p>Apakah Anda yakin ingin menghapus pengguna ini? Data yang dihapus tidak dapat dikembalikan.</p>
+            <input type="hidden" id="hapusIdPengguna">
+            <div class="modal-footer">
+                <button class="btn btn-outline" onclick="tutupModal('modalHapus')">Batal</button>
+                <button class="btn btn-bahaya" onclick="konfirmasiHapus()">Hapus</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Detail Pengguna -->
+    <div class="modal-overlay" id="modalDetailPengguna">
+        <div class="modal-konten" style="max-width: 500px;">
+            <div class="modal-header">
+                <h3>Detail Pengguna</h3>
+                <button class="modal-tutup" onclick="tutupModal('modalDetailPengguna')">&times;</button>
+            </div>
+            <div class="modal-body" id="detailPenggunaBody" style="padding-top:15px; padding-bottom:15px;">
+                <!-- Diisi via JS -->
+            </div>
+            <div class="modal-footer" id="detailPenggunaFooter">
+                <!-- Diisi via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/admin.js"></script>
+    <script>
+    var halamanSaatIni = 1;
+
+    document.addEventListener('DOMContentLoaded', function() {
+        muatPengguna();
+    });
+
+    function muatPengguna(halaman) {
+        halaman = halaman || 1;
+        halamanSaatIni = halaman;
+        var cari = document.getElementById('inputCari').value;
+        var peran = document.getElementById('filterPeran').value;
+        var status = document.getElementById('filterStatus').value;
+
+        document.getElementById('loadingPengguna').classList.add('tampil');
+
+        var url = '/api/pengguna?halaman=' + halaman + '&per_halaman=10';
+        if (cari) url += '&cari=' + encodeURIComponent(cari);
+        if (peran) url += '&peran=' + peran;
+        if (status) url += '&status=' + status;
+
+        fetch(url)
+            .then(function(r) { return r.json(); })
+            .then(function(res) {
+                document.getElementById('loadingPengguna').classList.remove('tampil');
+                var tbody = document.getElementById('bodyPengguna');
+                tbody.innerHTML = '';
+
+                if (res.status && res.data.length > 0) {
+                    res.data.forEach(function(p, i) {
+                        var no = (halaman - 1) * 10 + i + 1;
+                        var statusBadge = p.status === 'aktif' ? '<span class="badge badge-aktif">Aktif</span>' : '<span class="badge badge-nonaktif">Nonaktif</span>';
+                        var peranBadge = p.peran === 'admin' ? '<span class="badge badge-admin">Admin</span>' : '<span class="badge badge-pengguna">Pengguna</span>';
+
+                         tbody.innerHTML += '<tr>' +
+                            '<td>' + no + '</td>' +
+                            '<td style="font-weight: 600;">' + p.nama + '</td>' +
+                            '<td>' + p.username + '</td>' +
+                            '<td>' + p.email + '</td>' +
+                            '<td>' + p.jenis_kelamin + '</td>' +
+                            '<td>' + p.usia + '</td>' +
+                            '<td>' + (p.pendidikan_pekerjaan || '-') + '</td>' +
+                            '<td>' +
+                                '<button class="btn btn-detail btn-kecil" onclick="lihatDetailPengguna(' + p.id_pengguna + ')"><i class="fa-solid fa-eye"></i> Detail</button> ' +
+                                '<button class="btn btn-utama btn-kecil" onclick="editPengguna(' + p.id_pengguna + ')"><i class="fa fa-edit"></i> Edit</button> ' +
+                                '<button class="btn btn-bahaya btn-kecil" onclick="hapusPengguna(' + p.id_pengguna + ')"><i class="fa fa-trash"></i> Hapus</button>' +
+                            '</td></tr>';
+                    });
+
+                    // Pagination
+                    var totalHalaman = Math.ceil(res.total / res.per_halaman);
+                    var pag = document.getElementById('paginationPengguna');
+                    pag.innerHTML = '';
+                    for (var i = 1; i <= totalHalaman; i++) {
+                        pag.innerHTML += '<button class="' + (i === halaman ? 'aktif' : '') + '" onclick="muatPengguna(' + i + ')">' + i + '</button>';
+                    }
+                } else {
+                    tbody.innerHTML = '<tr><td colspan="8" style="text-align:center;">Tidak ada data pengguna.</td></tr>';
+                }
+            });
+    }
+
+    function bukaModalTambah() {
+        document.getElementById('modalPenggunaJudul').textContent = 'Tambah Pengguna';
+        document.getElementById('editIdPengguna').value = '';
+        document.getElementById('formPengguna').reset();
+        document.getElementById('labelPasswordInfo').textContent = '(Wajib)';
+        document.getElementById('modalPassword').required = true;
+        bukaModal('modalPengguna');
+    }
+
+    function editPengguna(id) {
+        fetch('/api/pengguna/' + id)
+            .then(function(r) { return r.json(); })
+            .then(function(res) {
+                if (res.status) {
+                    var d = res.data;
+                    document.getElementById('modalPenggunaJudul').textContent = 'Edit Pengguna';
+                    document.getElementById('editIdPengguna').value = d.id_pengguna;
+                    document.getElementById('modalNama').value = d.nama;
+                    document.getElementById('modalUsername').value = d.username;
+                    document.getElementById('modalEmail').value = d.email;
+                    document.getElementById('modalPassword').value = '';
+                    document.getElementById('modalPassword').required = false;
+                    document.getElementById('labelPasswordInfo').textContent = '(Kosongkan jika tidak diubah)';
+                    document.getElementById('modalJK').value = d.jenis_kelamin;
+                    document.getElementById('modalUsia').value = d.usia;
+                    document.getElementById('modalPendidikan').value = d.pendidikan_pekerjaan || '';
+                    document.getElementById('modalPeran').value = d.peran;
+                    bukaModal('modalPengguna');
+                }
+            });
+    }
+
+    function simpanPengguna() {
+        var id = document.getElementById('editIdPengguna').value;
+        var data = {
+            nama: document.getElementById('modalNama').value,
+            username: document.getElementById('modalUsername').value,
+            email: document.getElementById('modalEmail').value,
+            password: document.getElementById('modalPassword').value,
+            jenis_kelamin: document.getElementById('modalJK').value,
+            usia: document.getElementById('modalUsia').value,
+            pendidikan_pekerjaan: document.getElementById('modalPendidikan').value,
+            peran: document.getElementById('modalPeran').value
+        };
+
+        var url = id ? '/api/pengguna/' + id : '/api/pengguna';
+        var method = id ? 'PUT' : 'POST';
+
+        fetch(url, {
+            method: method,
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(data)
+        })
+        .then(function(r) { return r.json(); })
+        .then(function(res) {
+            if (res.status) {
+                tutupModal('modalPengguna');
+                tampilNotifikasi(res.pesan, 'sukses');
+                muatPengguna(halamanSaatIni);
+            } else {
+                alert(res.pesan);
+            }
+        });
+    }
+
+    function ubahStatus(id, statusBaru) {
+        fetch('/api/pengguna/' + id + '/status', {
+            method: 'PATCH',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ status: statusBaru })
+        })
+        .then(function(r) { return r.json(); })
+        .then(function(res) {
+            tampilNotifikasi(res.pesan, res.status ? 'sukses' : 'gagal');
+            muatPengguna(halamanSaatIni);
+        });
+    }
+
+    function hapusPengguna(id) {
+        document.getElementById('hapusIdPengguna').value = id;
+        bukaModal('modalHapus');
+    }
+
+    function konfirmasiHapus() {
+        var id = document.getElementById('hapusIdPengguna').value;
+        fetch('/api/pengguna/' + id, { method: 'DELETE' })
+            .then(function(r) { return r.json(); })
+            .then(function(res) {
+                tutupModal('modalHapus');
+                tampilNotifikasi(res.pesan, res.status ? 'sukses' : 'gagal');
+                muatPengguna(halamanSaatIni);
+            });
+    }
+
+    function lihatDetailPengguna(id) {
+        fetch('/api/pengguna/' + id)
+            .then(function(r) { return r.json(); })
+            .then(function(res) {
+                if (res.status) {
+                    var d = res.data;
+                    
+                    var peranBadge = d.peran === 'admin' 
+                        ? '<span class="badge badge-admin">Admin</span>' 
+                        : '<span class="badge badge-pengguna">Pengguna</span>';
+                        
+                    var statusBadge = d.status === 'aktif' 
+                        ? '<span class="badge badge-aktif">Aktif</span>' 
+                        : '<span class="badge badge-nonaktif">Nonaktif</span>';
+
+                    var stats = d.statistik;
+                    var kat = stats.klasifikasi_terakhir.toLowerCase();
+                    var katBadge = stats.total_tes > 0 
+                        ? '<span class="badge badge-' + kat + '">' + stats.klasifikasi_terakhir + '</span>'
+                        : '-';
+
+                    var bodyHtml = 
+                        '<table class="tabel-detail" style="width:100%; border-collapse:collapse; text-align:left;">' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7;"><td style="padding:10px 8px; font-weight:600; color:#4A5568; width:170px;">Nama</td><td style="padding:10px 8px; font-weight:600;">' + d.nama + '</td></tr>' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7;"><td style="padding:10px 8px; font-weight:600; color:#4A5568;">Username</td><td style="padding:10px 8px;">' + d.username + '</td></tr>' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7;"><td style="padding:10px 8px; font-weight:600; color:#4A5568;">Email</td><td style="padding:10px 8px;">' + d.email + '</td></tr>' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7;"><td style="padding:10px 8px; font-weight:600; color:#4A5568;">Jenis Kelamin</td><td style="padding:10px 8px;">' + d.jenis_kelamin + '</td></tr>' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7;"><td style="padding:10px 8px; font-weight:600; color:#4A5568;">Usia</td><td style="padding:10px 8px;">' + d.usia + ' Tahun</td></tr>' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7;"><td style="padding:10px 8px; font-weight:600; color:#4A5568;">Status Saat Ini</td><td style="padding:10px 8px;">' + (d.pendidikan_pekerjaan || '-') + '</td></tr>' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7;"><td style="padding:10px 8px; font-weight:600; color:#4A5568;">Peran</td><td style="padding:10px 8px;">' + peranBadge + '</td></tr>' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7;"><td style="padding:10px 8px; font-weight:600; color:#4A5568;">Status Akun</td><td style="padding:10px 8px;">' + statusBadge + '</td></tr>' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7; background-color:#F7FAFC;"><td colspan="2" style="padding:12px 8px; font-weight:700; color:var(--warna-utama-terang); text-transform:uppercase; font-size:11px; letter-spacing:0.5px;">Statistik Tes (Kecemasan GAD-7)</td></tr>' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7;"><td style="padding:10px 8px; font-weight:600; color:#4A5568;">Jumlah Tes</td><td style="padding:10px 8px;">' + stats.total_tes + ' Kali</td></tr>' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7;"><td style="padding:10px 8px; font-weight:600; color:#4A5568;">Rata-rata Skor</td><td style="padding:10px 8px;">' + (stats.total_tes > 0 ? stats.avg_score + ' / 21' : '-') + '</td></tr>' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7;"><td style="padding:10px 8px; font-weight:600; color:#4A5568;">Klasifikasi Terakhir</td><td style="padding:10px 8px;">' + katBadge + '</td></tr>' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7;"><td style="padding:10px 8px; font-weight:600; color:#4A5568;">Tes Terakhir</td><td style="padding:10px 8px;">' + stats.tes_terakhir + '</td></tr>' +
+                        '</table>';
+                        
+                    document.getElementById('detailPenggunaBody').innerHTML = bodyHtml;
+                    
+                    var btnStatus = d.status === 'aktif'
+                        ? '<button class="btn btn-bahaya" onclick="ubahStatusDetail(' + d.id_pengguna + ',\'nonaktif\')"><i class="fa fa-ban"></i> Nonaktifkan</button>'
+                        : '<button class="btn btn-sukses" onclick="ubahStatusDetail(' + d.id_pengguna + ',\'aktif\')"><i class="fa fa-check"></i> Aktifkan</button>';
+                        
+                    var footerHtml = btnStatus + ' <button class="btn btn-outline" onclick="tutupModal(\'modalDetailPengguna\')">Tutup</button>';
+                    document.getElementById('detailPenggunaFooter').innerHTML = footerHtml;
+                    
+                    bukaModal('modalDetailPengguna');
+                }
+            });
+    }
+
+    function ubahStatusDetail(id, statusBaru) {
+        tutupModal('modalDetailPengguna');
+        ubahStatus(id, statusBaru);
+    }
+    </script>
+</body>
+</html>

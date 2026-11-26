@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    {% include 'layout/header.html' %}
+    <link rel="stylesheet" href="/static/css/pengguna.css">
+    <title>Tes Kecemasan - AnxietyCheck</title>
+</head>
+<body>
+    {% include 'layout/navbar_pengguna.html' %}
+
+    <div class="konten-pengguna">
+        <div class="tes-container">
+            <div class="tes-header">
+                <h2>Tes Gangguan Kecemasan / Anxiety Disorder GAD-7</h2>
+                <p>Selama 2 minggu terakhir, seberapa sering Anda terganggu oleh masalah berikut?</p>
+            </div>
+
+            <div class="tes-progress">
+                <div class="tes-progress-bar" id="progressBar"></div>
+            </div>
+            <div class="tes-progress-text" id="progressText">Pertanyaan 1 dari 7</div>
+
+            <div class="loading" id="loadingTes">
+                <div class="loading-spinner"></div>
+                <p>Memuat pertanyaan...</p>
+            </div>
+
+            <form id="formTes" onsubmit="kirimTes(event)">
+                <input type="hidden" id="usiaUser" value="{{ user_info.usia if user_info else '' }}">
+                <input type="hidden" id="jenisKelaminUser" value="{{ user_info.jenis_kelamin if user_info else '' }}">
+                <input type="hidden" id="statusUser" value="{{ user_info.status if user_info else '' }}">
+                <div id="daftarPertanyaan"></div>
+
+                <div class="tes-navigasi" id="tesNavigasi" style="display:none;">
+                    <button type="button" class="btn btn-outline" id="btnSebelumnya" onclick="pertanyaanSebelumnya()"><i class="fa fa-arrow-left"></i> Sebelumnya</button>
+                    <button type="button" class="btn btn-utama" id="btnSelanjutnya" onclick="pertanyaanSelanjutnya()">Selanjutnya <i class="fa fa-arrow-right"></i></button>
+                    <button type="submit" class="btn btn-sukses" id="btnKirim" style="display:none;"><i class="fa fa-check"></i> Kirim Jawaban</button>
+                </div>
+            </form>
+
+            <div class="tes-validasi" id="pesanValidasi">Silakan pilih jawaban terlebih dahulu.</div>
+        </div>
+    </div>
+
+    <script src="/static/js/tes.js"></script>
+</body>
+</html>

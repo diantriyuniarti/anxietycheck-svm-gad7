@@ -1,0 +1,8 @@
+﻿metrik,nilai_desimal,persentase
+Accuracy,1.0,100.0
+Precision Macro,1.0,100.0
+Recall Macro,1.0,100.0
+F1-score Macro,1.0,100.0
+Precision Weighted,1.0,100.0
+Recall Weighted,1.0,100.0
+F1-score Weighted,1.0,100.0

@@ -1,0 +1,557 @@
+﻿usia,jenis_kelamin,status,durasi_media_sosial,kualitas_tidur,gad1_gugup,gad2_kontrol_khawatir,gad3_banyak_khawatir,gad4_sulit_rileks,gad5_gelisah,gad6_mudah_kesal,gad7_takut_buruk,dampak_aktivitas,riwayat_konsultasi,kategori_gad7
+22,Perempuan,Mahasiswa,2–4 jam,Cukup,1,2,2,2,2,2,2,Cukup mengganggu,Pernah berkonsultasi,Sedang
+23,Tidak ingin menyebutkan,Mahasiswa,2–4 jam,Kurang baik,1,1,1,1,0,2,3,Cukup mengganggu,Tidak pernah,Ringan
+21,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,3,3,0,1,1,Sedikit,Tidak pernah,Sedang
+22,Perempuan,Mahasiswa,2–4 jam,Cukup,1,1,1,1,1,1,1,Cukup mengganggu,Tidak pernah,Ringan
+23,Perempuan,Mahasiswa,2–4 jam,Buruk,2,2,2,3,2,2,2,Cukup mengganggu,Tidak pernah,Berat
+22,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,2,1,1,1,1,1,2,Cukup mengganggu,Pernah mencari informasi,Ringan
+23,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,0,3,0,0,1,3,Cukup mengganggu,Pernah mencari informasi,Ringan
+22,Laki-laki,Bekerja,2–4 jam,Baik,0,0,0,1,0,1,0,Tidak sama sekali,Pernah mencari informasi,Minimal
+22,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,1,3,2,1,0,3,3,Cukup mengganggu,Tidak pernah,Sedang
+27,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,1,1,1,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+22,Perempuan,Mahasiswa,5–7 jam,Kurang baik,0,1,1,0,1,3,1,Sedikit,Tidak pernah,Ringan
+21,Laki-laki,Mahasiswa,5–7 jam,Baik,0,0,0,0,0,1,0,Sedikit,Tidak pernah,Minimal
+21,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,3,1,3,2,1,2,3,Cukup mengganggu,Pernah mencari informasi,Berat
+22,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,0,1,1,0,1,0,Sedikit,Pernah mencari informasi,Minimal
+21,Laki-laki,Mahasiswa,2–4 jam,Baik,1,1,1,1,0,1,0,Tidak sama sekali,Tidak pernah,Ringan
+24,Laki-laki,Mahasiswa,5–7 jam,Buruk,1,1,3,1,1,1,1,Sedikit,Tidak pernah,Ringan
+22,Laki-laki,Mahasiswa,5–7 jam,Cukup,1,0,0,1,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+22,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,1,1,1,0,0,1,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+23,Laki-laki,Mahasiswa,5–7 jam,Cukup,1,0,0,0,0,1,1,Sedikit,Tidak pernah,Minimal
+14,Perempuan,Pelajar,Kurang dari 2 jam,Cukup,1,1,0,1,1,2,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+23,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,1,1,1,1,1,Sedikit,Pernah mencari informasi,Ringan
+28,Laki-laki,Bekerja,2–4 jam,Cukup,0,0,1,1,0,1,0,Tidak sama sekali,Pernah mencari informasi,Minimal
+28,Laki-laki,Mahasiswa,2–4 jam,Baik,0,1,1,0,0,0,0,Sedikit,Tidak pernah,Minimal
+25,Perempuan,Belum bekerja,5–7 jam,Kurang baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+24,Laki-laki,Bekerja,2–4 jam,Cukup,1,1,2,1,0,1,1,Sedikit,Tidak pernah,Ringan
+23,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,2,1,3,3,3,1,1,Cukup mengganggu,Pernah mencari informasi,Sedang
+23,Perempuan,Mahasiswa,5–7 jam,Baik,1,0,1,1,1,1,1,Sedikit,Pernah mencari informasi,Ringan
+23,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,1,1,1,0,1,1,Sedikit,Tidak pernah,Ringan
+22,Laki-laki,Mahasiswa,5–7 jam,Cukup,0,0,1,0,0,1,1,Sedikit,Tidak pernah,Minimal
+20,Perempuan,Mahasiswa,5–7 jam,Baik,0,0,1,1,1,1,1,Sedikit,Pernah mencari informasi,Ringan
+20,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,1,1,1,0,0,0,Tidak sama sekali,Pernah mencari informasi,Minimal
+20,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,2,1,0,1,1,Sedikit,Tidak pernah,Ringan
+24,Laki-laki,Mahasiswa,Kurang dari 2 jam,Cukup,1,1,1,1,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+21,Laki-laki,Mahasiswa,5–7 jam,Baik,1,1,0,0,0,0,1,Sedikit,Tidak pernah,Minimal
+20,Tidak ingin menyebutkan,Mahasiswa,2–4 jam,Kurang baik,0,1,1,0,1,1,1,Sedikit,Pernah mencari informasi,Ringan
+20,Laki-laki,Mahasiswa,Kurang dari 2 jam,Baik,3,1,1,0,1,1,3,Sedikit,Pernah mencari informasi,Sedang
+20,Laki-laki,Mahasiswa,5–7 jam,Buruk,3,3,3,3,3,2,3,Cukup mengganggu,Pernah mencari informasi,Berat
+20,Laki-laki,Mahasiswa,5–7 jam,Baik,1,1,2,3,3,2,3,Cukup mengganggu,Tidak pernah,Berat
+21,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,1,1,0,0,1,1,Sedikit,Pernah mencari informasi,Ringan
+21,Tidak ingin menyebutkan,Mahasiswa,Lebih dari 7 jam,Buruk,1,1,1,0,0,0,2,Cukup mengganggu,Tidak pernah,Ringan
+20,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,1,1,3,2,2,2,2,Sedikit,Tidak pernah,Sedang
+21,Laki-laki,Mahasiswa,Lebih dari 7 jam,Buruk,2,1,1,1,0,2,3,Cukup mengganggu,Tidak pernah,Sedang
+20,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,1,1,1,1,1,2,3,Sedikit,Pernah mencari informasi,Sedang
+20,Laki-laki,Mahasiswa,5–7 jam,Cukup,1,1,3,2,1,0,3,Cukup mengganggu,Pernah mencari informasi,Sedang
+20,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,1,2,0,1,1,Sedikit,Tidak pernah,Ringan
+20,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,2,3,3,1,1,2,Cukup mengganggu,Pernah mencari informasi,Sedang
+21,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,1,0,1,1,0,0,1,Sedikit,Tidak pernah,Minimal
+22,Laki-laki,Bekerja,2–4 jam,Kurang baik,0,0,0,0,0,0,0,Tidak sama sekali,Pernah mencari informasi,Minimal
+19,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,1,2,3,2,1,0,2,Sangat mengganggu,Tidak pernah,Sedang
+19,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,3,3,3,2,2,3,3,Sangat mengganggu,Tidak pernah,Berat
+20,Laki-laki,Mahasiswa,5–7 jam,Buruk,2,2,3,3,1,1,3,Sangat mengganggu,Tidak pernah,Berat
+22,Laki-laki,Mahasiswa,2–4 jam,Cukup,1,0,1,1,0,1,0,Tidak sama sekali,Pernah mencari informasi,Minimal
+20,Tidak ingin menyebutkan,Mahasiswa,2–4 jam,Buruk,2,0,2,2,1,1,0,Cukup mengganggu,Tidak pernah,Ringan
+21,Laki-laki,Mahasiswa,Lebih dari 7 jam,Buruk,0,0,1,1,1,3,1,Tidak sama sekali,Pernah berkonsultasi,Ringan
+21,Laki-laki,Mahasiswa,Lebih dari 7 jam,Baik,3,3,3,3,3,3,3,Sangat mengganggu,Tidak pernah,Berat
+21,Laki-laki,Mahasiswa,5–7 jam,Buruk,2,2,3,3,3,1,3,Cukup mengganggu,Pernah mencari informasi,Berat
+22,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,3,3,3,1,3,3,1,Sangat mengganggu,Pernah mencari informasi,Berat
+21,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,0,1,1,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+20,Perempuan,Mahasiswa,2–4 jam,Kurang baik,3,3,1,0,3,3,3,Sedikit,Tidak pernah,Berat
+21,Perempuan,Mahasiswa,5–7 jam,Baik,3,1,0,3,1,0,0,Cukup mengganggu,Sedang menjalani konsultasi,Ringan
+21,Laki-laki,Mahasiswa,5–7 jam,Baik,0,1,0,0,0,1,2,Sedikit,Pernah mencari informasi,Minimal
+17,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,1,2,1,0,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+22,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,3,1,2,2,1,2,2,Sangat mengganggu,Tidak pernah,Sedang
+21,Laki-laki,Mahasiswa,Lebih dari 7 jam,Baik,0,0,0,1,1,0,0,Tidak sama sekali,Tidak pernah,Minimal
+19,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,3,2,2,2,2,2,2,Sangat mengganggu,Pernah mencari informasi,Berat
+20,Tidak ingin menyebutkan,Mahasiswa,Lebih dari 7 jam,Buruk,3,1,3,3,1,1,3,Cukup mengganggu,Pernah mencari informasi,Berat
+23,Laki-laki,Bekerja,5–7 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+19,Laki-laki,Mahasiswa,2–4 jam,Cukup,3,1,3,3,2,1,1,Cukup mengganggu,Pernah mencari informasi,Sedang
+21,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,1,0,1,1,1,2,1,Sedikit,Tidak pernah,Ringan
+22,Laki-laki,Mahasiswa,5–7 jam,Buruk,0,0,0,1,0,0,0,Sedikit,Tidak pernah,Minimal
+21,Laki-laki,Mahasiswa,5–7 jam,Cukup,0,0,1,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+24,Laki-laki,Mahasiswa,5–7 jam,Buruk,1,1,1,1,0,0,1,Sedikit,Tidak pernah,Ringan
+21,Laki-laki,Mahasiswa,2–4 jam,Baik,1,2,2,2,1,0,3,Sedikit,Sedang menjalani konsultasi,Sedang
+28,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,0,0,1,1,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+28,Perempuan,Bekerja,2–4 jam,Cukup,0,1,1,1,0,1,1,Sedikit,Pernah mencari informasi,Ringan
+21,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,3,3,1,1,3,Sedikit,Tidak pernah,Sedang
+19,Laki-laki,Mahasiswa,Lebih dari 7 jam,Cukup,1,0,3,0,1,1,3,Tidak sama sekali,Tidak pernah,Ringan
+22,Laki-laki,Mahasiswa,5–7 jam,Baik,1,0,1,0,0,1,0,Tidak sama sekali,Tidak pernah,Minimal
+21,Laki-laki,Mahasiswa,Kurang dari 2 jam,Kurang baik,1,1,1,0,0,1,1,Sedikit,Tidak pernah,Ringan
+21,Perempuan,Mahasiswa,5–7 jam,Buruk,3,2,3,1,2,2,3,Sangat mengganggu,Pernah mencari informasi,Berat
+21,Perempuan,Mahasiswa,2–4 jam,Cukup,1,2,0,0,3,0,1,Sedikit,Tidak pernah,Ringan
+23,Laki-laki,Mahasiswa,Kurang dari 2 jam,Kurang baik,1,1,1,1,2,1,2,Cukup mengganggu,Tidak pernah,Ringan
+21,Laki-laki,Mahasiswa,5–7 jam,Cukup,0,0,1,1,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+22,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,2,2,3,3,3,0,3,Cukup mengganggu,Tidak pernah,Berat
+21,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,3,3,1,1,2,Cukup mengganggu,Pernah mencari informasi,Sedang
+24,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,3,1,1,1,1,1,3,Cukup mengganggu,Tidak pernah,Sedang
+19,Laki-laki,Bekerja,2–4 jam,Kurang baik,3,3,3,3,3,3,3,Sedikit,Pernah mencari informasi,Berat
+28,Perempuan,Bekerja,2–4 jam,Cukup,1,1,1,1,0,1,1,Sedikit,Pernah mencari informasi,Ringan
+19,Perempuan,Mahasiswa,2–4 jam,Baik,0,0,0,0,0,1,1,Sedikit,Pernah mencari informasi,Minimal
+19,Laki-laki,Belum bekerja,Kurang dari 2 jam,Baik,2,1,1,2,2,2,1,Cukup mengganggu,Pernah mencari informasi,Sedang
+23,Laki-laki,Pelajar,2–4 jam,Kurang baik,3,3,3,3,1,3,3,Sangat mengganggu,Tidak pernah,Berat
+18,Laki-laki,Belum bekerja,Lebih dari 7 jam,Kurang baik,1,2,3,2,0,1,2,Sedikit,Tidak pernah,Sedang
+18,Perempuan,Belum bekerja,5–7 jam,Buruk,1,1,2,1,2,3,1,Cukup mengganggu,Tidak pernah,Sedang
+22,Perempuan,Belum bekerja,5–7 jam,Cukup,1,3,1,0,0,3,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+28,Laki-laki,Bekerja,2–4 jam,Kurang baik,1,3,3,1,3,0,3,Sedikit,Pernah mencari informasi,Sedang
+25,Laki-laki,Bekerja,5–7 jam,Cukup,1,1,1,1,2,1,1,Sedikit,Pernah mencari informasi,Ringan
+23,Laki-laki,Bekerja,Lebih dari 7 jam,Baik,3,3,3,3,3,2,3,Sangat mengganggu,Sedang menjalani konsultasi,Berat
+20,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,1,1,0,2,1,1,Sedikit,Pernah berkonsultasi,Ringan
+28,Perempuan,Bekerja,2–4 jam,Cukup,1,0,1,0,1,0,1,Sedikit,Pernah mencari informasi,Minimal
+28,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,2,2,1,3,3,0,3,Cukup mengganggu,Pernah berkonsultasi,Sedang
+18,Laki-laki,Mahasiswa,Lebih dari 7 jam,Buruk,2,1,3,2,1,1,2,Sedikit,Tidak pernah,Sedang
+20,Perempuan,Bekerja,5–7 jam,Kurang baik,1,3,3,3,1,3,3,Sangat mengganggu,Tidak pernah,Berat
+25,Perempuan,Bekerja,2–4 jam,Cukup,1,0,1,2,2,1,1,Sedikit,Pernah berkonsultasi,Ringan
+29,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,1,1,1,0,0,1,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+17,Perempuan,Belum bekerja,2–4 jam,Kurang baik,1,1,3,1,0,3,1,Sedikit,Pernah mencari informasi,Sedang
+26,Perempuan,Bekerja,5–7 jam,Cukup,1,2,3,2,2,2,3,Cukup mengganggu,Pernah mencari informasi,Berat
+22,Laki-laki,Mahasiswa,Lebih dari 7 jam,Cukup,2,2,3,2,2,2,2,Cukup mengganggu,Pernah mencari informasi,Berat
+19,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,1,1,1,1,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+28,Laki-laki,Bekerja,5–7 jam,Kurang baik,1,0,1,0,1,1,1,Sedikit,Tidak pernah,Ringan
+18,Laki-laki,Belum bekerja,Lebih dari 7 jam,Kurang baik,3,3,3,3,0,1,3,Cukup mengganggu,Pernah berkonsultasi,Berat
+17,Laki-laki,Belum bekerja,2–4 jam,Cukup,1,0,0,1,0,0,1,Tidak sama sekali,Tidak pernah,Minimal
+28,Perempuan,Bekerja,Lebih dari 7 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+25,Laki-laki,Bekerja,5–7 jam,Cukup,1,1,3,1,1,2,1,Sedikit,Tidak pernah,Sedang
+22,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,1,1,1,1,1,0,1,Sedikit,Tidak pernah,Ringan
+23,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,1,3,3,3,3,3,2,Cukup mengganggu,Pernah mencari informasi,Berat
+25,Perempuan,Belum bekerja,2–4 jam,Cukup,0,1,1,0,0,0,1,Tidak sama sekali,Tidak pernah,Minimal
+23,Laki-laki,Bekerja,Kurang dari 2 jam,Kurang baik,1,0,2,0,2,0,3,Sedikit,Tidak pernah,Ringan
+20,Perempuan,Pelajar,2–4 jam,Kurang baik,1,1,2,1,0,1,2,Sedikit,Pernah mencari informasi,Ringan
+22,Perempuan,Bekerja,5–7 jam,Cukup,1,1,3,1,1,1,2,Cukup mengganggu,Pernah mencari informasi,Sedang
+18,Perempuan,Pelajar,Lebih dari 7 jam,Kurang baik,1,1,1,2,0,1,1,Sedikit,Pernah mencari informasi,Ringan
+21,Laki-laki,Belum bekerja,Lebih dari 7 jam,Buruk,3,1,1,1,0,1,1,Tidak sama sekali,Tidak pernah,Ringan
+23,Perempuan,Bekerja,5–7 jam,Kurang baik,1,1,1,1,1,3,3,Cukup mengganggu,Pernah mencari informasi,Sedang
+17,Perempuan,Pelajar,Lebih dari 7 jam,Kurang baik,1,0,2,1,1,3,2,Cukup mengganggu,Pernah mencari informasi,Sedang
+24,Laki-laki,Belum bekerja,Lebih dari 7 jam,Buruk,2,1,3,2,1,2,2,Sedikit,Tidak pernah,Sedang
+20,Perempuan,Bekerja,5–7 jam,Cukup,3,0,1,1,1,3,2,Cukup mengganggu,Pernah mencari informasi,Sedang
+25,Perempuan,Pelajar,Kurang dari 2 jam,Cukup,3,1,1,3,0,1,2,Sedikit,Pernah mencari informasi,Sedang
+26,Perempuan,Belum bekerja,Lebih dari 7 jam,Kurang baik,1,1,3,1,0,0,1,Sedikit,Pernah berkonsultasi,Ringan
+23,Perempuan,Mahasiswa,2–4 jam,Baik,1,1,1,1,0,1,1,Sedikit,Tidak pernah,Ringan
+23,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,1,2,0,1,0,0,Sangat mengganggu,Pernah mencari informasi,Ringan
+27,Perempuan,Bekerja,5–7 jam,Cukup,1,1,3,1,1,3,3,Cukup mengganggu,Tidak pernah,Sedang
+28,Laki-laki,Bekerja,2–4 jam,Kurang baik,1,1,1,3,1,1,2,Cukup mengganggu,Tidak pernah,Sedang
+26,Laki-laki,Bekerja,5–7 jam,Baik,0,0,1,0,1,0,1,Tidak sama sekali,Tidak pernah,Minimal
+22,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,0,1,1,0,1,1,Tidak sama sekali,Tidak pernah,Ringan
+18,Laki-laki,Belum bekerja,5–7 jam,Cukup,0,0,0,0,0,0,0,Cukup mengganggu,Pernah mencari informasi,Minimal
+28,Perempuan,Bekerja,Lebih dari 7 jam,Buruk,3,3,3,1,0,3,3,Sangat mengganggu,Pernah berkonsultasi,Berat
+18,Laki-laki,Mahasiswa,Lebih dari 7 jam,Cukup,0,0,0,0,0,0,0,Cukup mengganggu,Tidak pernah,Minimal
+17,Laki-laki,Pelajar,Kurang dari 2 jam,Kurang baik,0,0,0,0,0,3,3,Sedikit,Tidak pernah,Ringan
+24,Perempuan,Belum bekerja,Lebih dari 7 jam,Baik,1,1,1,1,0,1,1,Cukup mengganggu,Tidak pernah,Ringan
+28,Perempuan,Bekerja,5–7 jam,Cukup,1,0,1,0,0,1,0,Tidak sama sekali,Pernah mencari informasi,Minimal
+29,Laki-laki,Mahasiswa,Kurang dari 2 jam,Baik,1,1,1,1,1,1,1,Cukup mengganggu,Tidak pernah,Ringan
+20,Perempuan,Mahasiswa,5–7 jam,Cukup,1,0,3,2,1,2,2,Sedikit,Tidak pernah,Sedang
+22,Perempuan,Bekerja,5–7 jam,Cukup,1,2,3,1,1,1,1,Sedikit,Pernah mencari informasi,Sedang
+24,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,1,1,3,1,1,3,2,Cukup mengganggu,Tidak pernah,Sedang
+24,Laki-laki,Mahasiswa,5–7 jam,Buruk,2,2,2,2,1,3,2,Sangat mengganggu,Pernah berkonsultasi,Sedang
+17,Laki-laki,Belum bekerja,5–7 jam,Kurang baik,1,2,3,1,1,3,1,Sangat mengganggu,Tidak pernah,Sedang
+18,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,2,3,1,1,1,3,Cukup mengganggu,Pernah mencari informasi,Sedang
+24,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,1,1,0,1,1,Sedikit,Pernah mencari informasi,Ringan
+17,Laki-laki,Pelajar,5–7 jam,Baik,0,0,1,0,0,0,0,Tidak sama sekali,Pernah mencari informasi,Minimal
+21,Perempuan,Bekerja,2–4 jam,Cukup,1,0,1,3,1,3,1,Sedikit,Tidak pernah,Sedang
+23,Perempuan,Bekerja,5–7 jam,Kurang baik,1,1,3,1,1,1,2,Sangat mengganggu,Pernah mencari informasi,Sedang
+24,Laki-laki,Bekerja,2–4 jam,Cukup,3,0,3,1,0,2,2,Tidak sama sekali,Tidak pernah,Sedang
+21,Perempuan,Bekerja,5–7 jam,Kurang baik,1,1,1,2,1,2,1,Cukup mengganggu,Tidak pernah,Ringan
+21,Laki-laki,Bekerja,2–4 jam,Cukup,1,1,1,1,1,1,1,Cukup mengganggu,Tidak pernah,Ringan
+22,Laki-laki,Mahasiswa,2–4 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+26,Perempuan,Belum bekerja,5–7 jam,Cukup,1,2,2,0,0,1,1,Sedikit,Pernah mencari informasi,Ringan
+18,Laki-laki,Bekerja,5–7 jam,Kurang baik,1,0,1,0,0,1,0,Sedikit,Pernah mencari informasi,Minimal
+21,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,3,1,1,1,1,Cukup mengganggu,Tidak pernah,Ringan
+20,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,1,3,3,3,3,3,Cukup mengganggu,Pernah mencari informasi,Berat
+27,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,1,1,1,1,2,2,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+17,Laki-laki,Pelajar,2–4 jam,Kurang baik,0,0,0,1,1,1,1,Cukup mengganggu,Pernah berkonsultasi,Minimal
+20,Perempuan,Belum bekerja,5–7 jam,Kurang baik,1,1,3,1,1,3,3,Cukup mengganggu,Pernah mencari informasi,Sedang
+19,Perempuan,Mahasiswa,2–4 jam,Cukup,0,1,1,0,0,0,0,Sedikit,Tidak pernah,Minimal
+26,Laki-laki,Bekerja,2–4 jam,Kurang baik,1,1,3,3,3,3,3,Cukup mengganggu,Tidak pernah,Berat
+18,Laki-laki,Belum bekerja,5–7 jam,Kurang baik,1,1,1,1,0,1,1,Sedikit,Tidak pernah,Ringan
+18,Laki-laki,Belum bekerja,Lebih dari 7 jam,Cukup,3,3,3,3,3,3,3,Sedikit,Pernah berkonsultasi,Berat
+27,Perempuan,Bekerja,5–7 jam,Cukup,1,0,1,0,0,1,1,Sedikit,Tidak pernah,Minimal
+23,Perempuan,Belum bekerja,5–7 jam,Cukup,1,1,1,1,0,1,1,Tidak sama sekali,Tidak pernah,Ringan
+27,Perempuan,Bekerja,Kurang dari 2 jam,Kurang baik,1,1,1,1,1,3,1,Cukup mengganggu,Tidak pernah,Ringan
+24,Perempuan,Bekerja,5–7 jam,Cukup,1,1,1,1,0,1,1,Sedikit,Tidak pernah,Ringan
+20,Perempuan,Bekerja,5–7 jam,Buruk,1,3,3,2,1,2,3,Sedikit,Tidak pernah,Berat
+24,Laki-laki,Bekerja,2–4 jam,Cukup,1,1,1,0,1,1,1,Sedikit,Pernah mencari informasi,Ringan
+19,Perempuan,Belum bekerja,2–4 jam,Cukup,1,3,3,2,0,3,2,Sedikit,Tidak pernah,Sedang
+20,Perempuan,Belum bekerja,Lebih dari 7 jam,Buruk,1,1,3,1,1,3,3,Cukup mengganggu,Pernah mencari informasi,Sedang
+22,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,0,0,1,1,0,1,1,Sedikit,Tidak pernah,Minimal
+19,Laki-laki,Belum bekerja,Lebih dari 7 jam,Cukup,1,0,0,1,0,1,2,Cukup mengganggu,Tidak pernah,Ringan
+19,Perempuan,Bekerja,2–4 jam,Cukup,1,1,1,1,0,1,1,Sedikit,Pernah mencari informasi,Ringan
+26,Perempuan,Bekerja,Lebih dari 7 jam,Buruk,1,1,3,2,1,3,2,Cukup mengganggu,Pernah mencari informasi,Sedang
+18,Laki-laki,Mahasiswa,2–4 jam,Baik,0,0,1,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+20,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,1,2,2,1,3,2,Sangat mengganggu,Tidak pernah,Sedang
+19,Laki-laki,Mahasiswa,Lebih dari 7 jam,Baik,1,3,3,2,1,3,3,Sedikit,Tidak pernah,Berat
+19,Laki-laki,Bekerja,5–7 jam,Cukup,1,0,0,0,0,0,0,Cukup mengganggu,Pernah mencari informasi,Minimal
+29,Laki-laki,Bekerja,2–4 jam,Kurang baik,1,1,3,3,3,3,1,Cukup mengganggu,Tidak pernah,Berat
+27,Laki-laki,Bekerja,2–4 jam,Baik,0,0,0,0,0,3,3,Cukup mengganggu,Pernah mencari informasi,Ringan
+24,Perempuan,Belum bekerja,5–7 jam,Kurang baik,3,1,3,3,1,2,3,Cukup mengganggu,Pernah mencari informasi,Berat
+26,Perempuan,Bekerja,5–7 jam,Kurang baik,1,1,1,1,1,1,3,Cukup mengganggu,Pernah berkonsultasi,Ringan
+23,Laki-laki,Bekerja,2–4 jam,Cukup,1,1,1,1,1,1,1,Sedikit,Tidak pernah,Ringan
+22,Perempuan,Mahasiswa,5–7 jam,Baik,0,0,1,0,0,1,1,Sedikit,Tidak pernah,Minimal
+18,Perempuan,Belum bekerja,2–4 jam,Kurang baik,0,1,3,1,0,3,2,Sedikit,Tidak pernah,Sedang
+18,Laki-laki,Pelajar,2–4 jam,Baik,0,0,1,1,1,0,1,Sedikit,Pernah mencari informasi,Minimal
+24,Perempuan,Bekerja,5–7 jam,Cukup,1,1,1,1,1,1,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+19,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,1,1,0,1,0,Sedikit,Tidak pernah,Ringan
+18,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,1,1,1,1,0,3,2,Sedikit,Pernah mencari informasi,Ringan
+25,Perempuan,Bekerja,2–4 jam,Kurang baik,1,1,2,1,3,3,3,Cukup mengganggu,Pernah mencari informasi,Sedang
+21,Perempuan,Belum bekerja,Lebih dari 7 jam,Cukup,1,1,1,2,1,1,2,Cukup mengganggu,Pernah mencari informasi,Ringan
+21,Laki-laki,Bekerja,2–4 jam,Kurang baik,3,1,1,0,1,0,1,Cukup mengganggu,Tidak pernah,Ringan
+24,Perempuan,Belum bekerja,Lebih dari 7 jam,Kurang baik,1,1,0,0,1,1,1,Sedikit,Tidak pernah,Ringan
+26,Perempuan,Bekerja,5–7 jam,Cukup,1,1,3,0,0,1,2,Cukup mengganggu,Tidak pernah,Ringan
+18,Laki-laki,Mahasiswa,2–4 jam,Baik,1,1,2,1,1,1,2,Tidak sama sekali,Tidak pernah,Ringan
+21,Laki-laki,Mahasiswa,2–4 jam,Baik,0,0,1,0,0,0,1,Tidak sama sekali,Tidak pernah,Minimal
+18,Laki-laki,Belum bekerja,Lebih dari 7 jam,Cukup,1,1,1,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+29,Perempuan,Belum bekerja,Lebih dari 7 jam,Cukup,1,1,3,2,1,1,1,Sedikit,Pernah mencari informasi,Sedang
+26,Perempuan,Belum bekerja,5–7 jam,Cukup,1,1,0,1,0,1,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+25,Laki-laki,Bekerja,Lebih dari 7 jam,Cukup,3,2,3,2,2,2,2,Cukup mengganggu,Tidak pernah,Berat
+19,Laki-laki,Bekerja,5–7 jam,Kurang baik,3,3,3,3,3,3,3,Sangat mengganggu,Tidak pernah,Berat
+22,Laki-laki,Bekerja,5–7 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+20,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,1,2,1,2,1,Tidak sama sekali,Pernah berkonsultasi,Ringan
+18,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,1,1,1,1,0,1,Sedikit,Tidak pernah,Ringan
+18,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,1,1,0,0,1,1,Sedikit,Tidak pernah,Ringan
+22,Perempuan,Bekerja,2–4 jam,Kurang baik,1,1,3,1,1,3,3,Cukup mengganggu,Sedang menjalani konsultasi,Sedang
+25,Laki-laki,Bekerja,Kurang dari 2 jam,Cukup,1,1,1,1,1,0,1,Sangat mengganggu,Tidak pernah,Ringan
+25,Perempuan,Bekerja,2–4 jam,Baik,1,1,1,1,1,1,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+18,Perempuan,Pelajar,Lebih dari 7 jam,Baik,3,1,2,1,1,1,1,Sangat mengganggu,Pernah mencari informasi,Sedang
+26,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,0,1,1,0,0,1,0,Tidak sama sekali,Pernah mencari informasi,Minimal
+28,Perempuan,Bekerja,Lebih dari 7 jam,Baik,1,0,1,0,0,1,0,Tidak sama sekali,Tidak pernah,Minimal
+28,Laki-laki,Bekerja,2–4 jam,Baik,1,1,1,0,0,0,1,Sedikit,Tidak pernah,Minimal
+24,Perempuan,Pelajar,2–4 jam,Baik,1,1,1,1,0,0,2,Sedikit,Tidak pernah,Ringan
+21,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,1,2,1,0,1,1,Sedikit,Tidak pernah,Ringan
+20,Perempuan,Mahasiswa,2–4 jam,Cukup,1,1,1,0,0,1,1,Cukup mengganggu,Tidak pernah,Ringan
+28,Perempuan,Belum bekerja,5–7 jam,Cukup,0,0,1,0,0,1,1,Sedikit,Tidak pernah,Minimal
+29,Perempuan,Belum bekerja,5–7 jam,Cukup,1,1,1,1,1,1,1,Sedikit,Tidak pernah,Ringan
+20,Laki-laki,Belum bekerja,Lebih dari 7 jam,Kurang baik,1,1,1,3,1,3,3,Sangat mengganggu,Tidak pernah,Sedang
+29,Laki-laki,Bekerja,2–4 jam,Kurang baik,1,3,1,0,1,1,2,Sedikit,Tidak pernah,Ringan
+18,Perempuan,Belum bekerja,5–7 jam,Cukup,0,0,1,3,3,3,0,Sedikit,Tidak pernah,Sedang
+20,Perempuan,Mahasiswa,2–4 jam,Kurang baik,1,1,1,2,1,3,3,Sangat mengganggu,Pernah mencari informasi,Sedang
+20,Laki-laki,Mahasiswa,5–7 jam,Cukup,1,1,1,1,1,1,1,Sedikit,Pernah mencari informasi,Ringan
+19,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,0,0,0,0,0,0,0,Sedikit,Tidak pernah,Minimal
+17,Tidak ingin menyebutkan,Pelajar,5–7 jam,Cukup,1,0,1,2,0,1,1,Sedikit,Tidak pernah,Ringan
+21,Perempuan,Bekerja,5–7 jam,Baik,1,1,1,1,0,3,1,Sedikit,Pernah mencari informasi,Ringan
+18,Laki-laki,Belum bekerja,5–7 jam,Baik,0,1,0,1,0,2,1,Sedikit,Pernah mencari informasi,Ringan
+23,Perempuan,Bekerja,Kurang dari 2 jam,Cukup,1,1,3,1,1,1,3,Cukup mengganggu,Pernah mencari informasi,Sedang
+19,Perempuan,Mahasiswa,2–4 jam,Baik,1,1,1,1,1,1,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+25,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,1,1,1,1,1,3,Cukup mengganggu,Pernah mencari informasi,Ringan
+23,Perempuan,Belum bekerja,2–4 jam,Baik,1,1,1,0,1,3,1,Sedikit,Pernah mencari informasi,Ringan
+20,Laki-laki,Mahasiswa,2–4 jam,Cukup,1,1,1,0,0,2,1,Sedikit,Tidak pernah,Ringan
+20,Tidak ingin menyebutkan,Belum bekerja,Kurang dari 2 jam,Baik,0,2,0,2,2,3,3,Sangat mengganggu,Sedang menjalani konsultasi,Sedang
+18,Perempuan,Mahasiswa,5–7 jam,Baik,0,0,1,0,0,0,0,Tidak sama sekali,Pernah mencari informasi,Minimal
+20,Perempuan,Bekerja,2–4 jam,Cukup,1,1,2,1,0,3,0,Cukup mengganggu,Pernah mencari informasi,Ringan
+21,Perempuan,Belum bekerja,Lebih dari 7 jam,Kurang baik,2,3,3,3,1,3,3,Cukup mengganggu,Pernah berkonsultasi,Berat
+29,Perempuan,Belum bekerja,2–4 jam,Baik,3,3,3,3,0,3,3,Tidak sama sekali,Tidak pernah,Berat
+19,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,1,1,2,1,1,2,Cukup mengganggu,Tidak pernah,Ringan
+18,Tidak ingin menyebutkan,Bekerja,2–4 jam,Cukup,1,1,1,0,0,3,1,Sedikit,Tidak pernah,Ringan
+23,Laki-laki,Bekerja,2–4 jam,Cukup,0,0,1,1,0,1,0,Tidak sama sekali,Tidak pernah,Minimal
+17,Laki-laki,Pelajar,2–4 jam,Cukup,1,1,3,0,0,1,1,Sedikit,Pernah mencari informasi,Ringan
+23,Perempuan,Bekerja,2–4 jam,Kurang baik,1,1,2,1,0,2,1,Tidak sama sekali,Pernah mencari informasi,Ringan
+24,Perempuan,Bekerja,2–4 jam,Baik,0,0,1,1,1,1,2,Sedikit,Tidak pernah,Ringan
+25,Perempuan,Bekerja,2–4 jam,Cukup,2,2,3,3,1,2,3,Cukup mengganggu,Pernah mencari informasi,Berat
+23,Perempuan,Bekerja,2–4 jam,Kurang baik,1,1,3,2,1,1,2,Sedikit,Tidak pernah,Sedang
+19,Perempuan,Belum bekerja,2–4 jam,Buruk,3,2,2,3,1,1,3,Cukup mengganggu,Pernah mencari informasi,Berat
+26,Perempuan,Bekerja,Lebih dari 7 jam,Baik,0,0,1,1,1,1,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+27,Laki-laki,Bekerja,Lebih dari 7 jam,Baik,1,0,1,1,0,3,0,Sedikit,Tidak pernah,Ringan
+17,Perempuan,Pelajar,2–4 jam,Kurang baik,0,1,0,0,1,1,1,Tidak sama sekali,Pernah mencari informasi,Minimal
+22,Laki-laki,Bekerja,Lebih dari 7 jam,Kurang baik,1,1,2,1,1,2,2,Sedikit,Tidak pernah,Sedang
+17,Laki-laki,Pelajar,2–4 jam,Cukup,3,2,2,1,1,2,2,Sangat mengganggu,Tidak pernah,Sedang
+29,Perempuan,Belum bekerja,5–7 jam,Kurang baik,0,0,0,1,1,1,1,Sedikit,Pernah mencari informasi,Minimal
+29,Perempuan,Bekerja,5–7 jam,Cukup,1,0,0,1,0,1,1,Tidak sama sekali,Pernah mencari informasi,Minimal
+18,Laki-laki,Pelajar,Kurang dari 2 jam,Cukup,1,1,3,2,1,1,3,Sedikit,Tidak pernah,Sedang
+29,Perempuan,Belum bekerja,Lebih dari 7 jam,Kurang baik,2,3,3,2,1,3,3,Sangat mengganggu,Tidak pernah,Berat
+22,Perempuan,Bekerja,5–7 jam,Kurang baik,1,3,3,2,2,2,3,Cukup mengganggu,Pernah mencari informasi,Berat
+18,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,1,3,2,0,2,3,Tidak sama sekali,Tidak pernah,Sedang
+27,Perempuan,Bekerja,2–4 jam,Cukup,1,0,1,0,0,3,0,Sedikit,Tidak pernah,Ringan
+18,Laki-laki,Bekerja,5–7 jam,Cukup,3,1,3,1,1,1,0,Sedikit,Tidak pernah,Sedang
+21,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,3,3,2,1,1,2,2,Cukup mengganggu,Pernah mencari informasi,Sedang
+21,Perempuan,Bekerja,2–4 jam,Baik,1,1,3,1,0,1,1,Tidak sama sekali,Tidak pernah,Ringan
+26,Laki-laki,Bekerja,2–4 jam,Cukup,1,0,1,1,0,0,1,Sedikit,Pernah mencari informasi,Minimal
+17,Laki-laki,Pelajar,5–7 jam,Cukup,1,0,0,0,0,0,1,Tidak sama sekali,Pernah mencari informasi,Minimal
+17,Laki-laki,Pelajar,5–7 jam,Kurang baik,2,1,3,1,1,0,1,Sedikit,Pernah mencari informasi,Ringan
+29,Laki-laki,Bekerja,2–4 jam,Baik,0,2,2,0,0,2,2,Sedikit,Tidak pernah,Ringan
+28,Perempuan,Bekerja,2–4 jam,Kurang baik,1,2,2,3,2,3,2,Sangat mengganggu,Tidak pernah,Berat
+23,Perempuan,Bekerja,2–4 jam,Cukup,1,0,1,1,0,1,0,Tidak sama sekali,Pernah mencari informasi,Minimal
+19,Laki-laki,Bekerja,2–4 jam,Cukup,1,1,2,1,0,1,1,Sedikit,Pernah mencari informasi,Ringan
+21,Laki-laki,Mahasiswa,5–7 jam,Baik,1,0,1,1,1,1,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+18,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,2,2,1,1,1,1,Cukup mengganggu,Tidak pernah,Ringan
+17,Laki-laki,Pelajar,Lebih dari 7 jam,Baik,1,1,1,1,1,1,1,Cukup mengganggu,Tidak pernah,Ringan
+19,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,1,0,0,0,0,0,1,Tidak sama sekali,Pernah mencari informasi,Minimal
+28,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,1,1,1,3,1,1,2,Sangat mengganggu,Pernah berkonsultasi,Sedang
+18,Laki-laki,Pelajar,2–4 jam,Cukup,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+21,Laki-laki,Mahasiswa,2–4 jam,Cukup,1,1,3,3,3,3,3,Sangat mengganggu,Tidak pernah,Berat
+25,Perempuan,Mahasiswa,2–4 jam,Baik,1,3,3,1,0,0,0,Tidak sama sekali,Tidak pernah,Ringan
+18,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,2,3,2,1,3,1,2,Cukup mengganggu,Pernah mencari informasi,Sedang
+17,Laki-laki,Pelajar,2–4 jam,Kurang baik,1,1,2,1,1,1,2,Cukup mengganggu,Tidak pernah,Ringan
+27,Perempuan,Belum bekerja,2–4 jam,Kurang baik,1,1,3,3,1,3,2,Sedikit,Pernah mencari informasi,Sedang
+23,Laki-laki,Bekerja,5–7 jam,Kurang baik,0,0,2,1,2,1,2,Sedikit,Tidak pernah,Ringan
+19,Perempuan,Pelajar,5–7 jam,Kurang baik,2,1,3,2,2,3,2,Sangat mengganggu,Pernah berkonsultasi,Berat
+18,Perempuan,Pelajar,2–4 jam,Cukup,1,3,3,1,0,3,3,Sedikit,Tidak pernah,Sedang
+18,Laki-laki,Belum bekerja,2–4 jam,Buruk,1,1,3,2,1,3,3,Sangat mengganggu,Tidak pernah,Sedang
+23,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,0,2,2,2,1,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+29,Tidak ingin menyebutkan,Bekerja,5–7 jam,Cukup,1,2,2,1,1,1,1,Sedikit,Pernah mencari informasi,Ringan
+21,Perempuan,Pelajar,Kurang dari 2 jam,Baik,1,1,1,1,0,0,0,Sedikit,Tidak pernah,Minimal
+19,Perempuan,Mahasiswa,5–7 jam,Baik,1,1,1,2,0,3,3,Sedikit,Pernah mencari informasi,Sedang
+22,Laki-laki,Mahasiswa,2–4 jam,Baik,1,1,1,1,0,1,1,Tidak sama sekali,Tidak pernah,Ringan
+23,Perempuan,Bekerja,5–7 jam,Baik,1,2,3,3,2,3,3,Cukup mengganggu,Pernah berkonsultasi,Berat
+18,Perempuan,Pelajar,Lebih dari 7 jam,Kurang baik,1,0,0,1,1,0,0,Tidak sama sekali,Tidak pernah,Minimal
+22,Perempuan,Mahasiswa,2–4 jam,Baik,0,0,1,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+28,Perempuan,Belum bekerja,2–4 jam,Cukup,1,1,1,1,0,3,1,Sedikit,Tidak pernah,Ringan
+22,Perempuan,Mahasiswa,2–4 jam,Kurang baik,1,1,3,1,2,2,2,Sangat mengganggu,Pernah mencari informasi,Sedang
+20,Perempuan,Mahasiswa,5–7 jam,Cukup,1,2,1,2,2,1,1,Cukup mengganggu,Pernah mencari informasi,Sedang
+19,Perempuan,Mahasiswa,5–7 jam,Baik,0,0,1,0,0,3,1,Tidak sama sekali,Tidak pernah,Ringan
+19,Laki-laki,Belum bekerja,Lebih dari 7 jam,Baik,1,0,1,0,1,0,1,Sedikit,Pernah mencari informasi,Minimal
+23,Tidak ingin menyebutkan,Pelajar,5–7 jam,Kurang baik,1,1,1,1,1,1,1,Sedikit,Pernah mencari informasi,Ringan
+26,Perempuan,Bekerja,2–4 jam,Kurang baik,1,1,1,1,1,2,1,Sedikit,Pernah mencari informasi,Ringan
+22,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,1,1,3,1,1,3,Cukup mengganggu,Pernah mencari informasi,Sedang
+17,Perempuan,Pelajar,5–7 jam,Kurang baik,1,0,3,1,0,2,2,Sedikit,Tidak pernah,Ringan
+25,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,1,1,1,3,2,3,3,Sedikit,Pernah mencari informasi,Sedang
+21,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,1,3,3,3,3,3,Cukup mengganggu,Pernah mencari informasi,Berat
+18,Laki-laki,Bekerja,Lebih dari 7 jam,Cukup,1,1,1,1,1,0,1,Sedikit,Tidak pernah,Ringan
+20,Laki-laki,Bekerja,2–4 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+19,Perempuan,Mahasiswa,5–7 jam,Buruk,0,0,1,0,0,1,1,Tidak sama sekali,Tidak pernah,Minimal
+28,Perempuan,Belum bekerja,Kurang dari 2 jam,Cukup,1,0,1,0,0,1,1,Tidak sama sekali,Tidak pernah,Minimal
+21,Laki-laki,Bekerja,Kurang dari 2 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+18,Laki-laki,Belum bekerja,Lebih dari 7 jam,Cukup,0,1,1,1,0,1,1,Tidak sama sekali,Pernah mencari informasi,Ringan
+24,Laki-laki,Belum bekerja,Lebih dari 7 jam,Kurang baik,1,1,1,2,1,1,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+23,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,2,3,3,2,1,1,3,Cukup mengganggu,Pernah mencari informasi,Berat
+27,Perempuan,Bekerja,5–7 jam,Kurang baik,1,3,3,1,0,1,1,Sedikit,Tidak pernah,Sedang
+22,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,3,3,3,3,2,3,3,Sangat mengganggu,Pernah berkonsultasi,Berat
+20,Laki-laki,Mahasiswa,5–7 jam,Cukup,2,2,3,2,1,1,3,Cukup mengganggu,Pernah mencari informasi,Sedang
+24,Perempuan,Belum bekerja,5–7 jam,Cukup,1,1,0,1,0,1,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+21,Laki-laki,Bekerja,Lebih dari 7 jam,Kurang baik,1,0,0,1,0,0,0,Sedikit,Tidak pernah,Minimal
+23,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,2,3,3,3,3,1,1,Sangat mengganggu,Sedang menjalani konsultasi,Berat
+29,Laki-laki,Belum bekerja,Lebih dari 7 jam,Cukup,1,1,1,1,1,1,1,Sedikit,Tidak pernah,Ringan
+21,Perempuan,Belum bekerja,Kurang dari 2 jam,Cukup,1,1,1,1,1,1,1,Sedikit,Tidak pernah,Ringan
+25,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,1,2,3,1,1,1,3,Sedikit,Pernah mencari informasi,Sedang
+28,Laki-laki,Bekerja,2–4 jam,Kurang baik,3,1,1,1,1,1,1,Sedikit,Tidak pernah,Ringan
+28,Laki-laki,Bekerja,2–4 jam,Kurang baik,2,1,2,1,1,1,3,Cukup mengganggu,Pernah mencari informasi,Sedang
+17,Perempuan,Pelajar,5–7 jam,Kurang baik,1,1,2,1,1,2,2,Sedikit,Pernah mencari informasi,Sedang
+26,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,1,1,2,1,0,1,0,Sedikit,Pernah mencari informasi,Ringan
+25,Perempuan,Belum bekerja,Lebih dari 7 jam,Baik,0,1,1,0,0,0,1,Tidak sama sekali,Tidak pernah,Minimal
+28,Laki-laki,Bekerja,Lebih dari 7 jam,Baik,0,0,0,1,1,0,0,Tidak sama sekali,Pernah berkonsultasi,Minimal
+18,Laki-laki,Belum bekerja,2–4 jam,Kurang baik,1,2,1,1,2,1,3,Cukup mengganggu,Tidak pernah,Sedang
+19,Perempuan,Bekerja,5–7 jam,Kurang baik,2,2,2,2,2,2,2,Cukup mengganggu,Pernah mencari informasi,Sedang
+17,Laki-laki,Pelajar,2–4 jam,Baik,1,1,0,1,1,1,1,Sedikit,Tidak pernah,Ringan
+20,Laki-laki,Belum bekerja,2–4 jam,Kurang baik,1,0,1,0,0,0,1,Tidak sama sekali,Tidak pernah,Minimal
+20,Laki-laki,Belum bekerja,2–4 jam,Kurang baik,1,0,1,0,0,0,1,Tidak sama sekali,Tidak pernah,Minimal
+21,Perempuan,Mahasiswa,5–7 jam,Buruk,3,1,1,1,3,3,3,Cukup mengganggu,Tidak pernah,Berat
+18,Laki-laki,Pelajar,5–7 jam,Cukup,1,0,2,0,0,1,0,Sedikit,Pernah mencari informasi,Minimal
+18,Perempuan,Mahasiswa,2–4 jam,Kurang baik,1,1,1,1,1,1,1,Sedikit,Pernah mencari informasi,Ringan
+22,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,2,2,3,1,1,3,1,Cukup mengganggu,Pernah mencari informasi,Sedang
+21,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,1,1,3,2,3,1,2,Cukup mengganggu,Tidak pernah,Sedang
+18,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,3,3,3,2,3,3,3,Sangat mengganggu,Pernah mencari informasi,Berat
+29,Perempuan,Bekerja,Lebih dari 7 jam,Buruk,1,1,3,3,1,3,3,Sangat mengganggu,Pernah mencari informasi,Berat
+23,Laki-laki,Bekerja,5–7 jam,Baik,1,1,1,1,1,1,1,Sedikit,Tidak pernah,Ringan
+24,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,2,3,3,2,1,1,2,Sangat mengganggu,Pernah mencari informasi,Sedang
+28,Perempuan,Belum bekerja,Kurang dari 2 jam,Buruk,1,1,1,1,3,3,3,Cukup mengganggu,Tidak pernah,Sedang
+26,Laki-laki,Bekerja,2–4 jam,Kurang baik,1,1,2,1,1,2,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+22,Laki-laki,Bekerja,2–4 jam,Buruk,1,3,3,1,1,1,2,Sedikit,Tidak pernah,Sedang
+20,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,2,1,2,3,2,0,3,Cukup mengganggu,Pernah mencari informasi,Sedang
+17,Tidak ingin menyebutkan,Pelajar,Lebih dari 7 jam,Kurang baik,0,0,1,0,1,1,0,Tidak sama sekali,Tidak pernah,Minimal
+28,Laki-laki,Belum bekerja,Lebih dari 7 jam,Kurang baik,3,3,3,3,3,1,1,Sangat mengganggu,Tidak pernah,Berat
+23,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,0,3,1,1,3,1,Cukup mengganggu,Tidak pernah,Sedang
+20,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,2,1,1,2,2,Cukup mengganggu,Pernah mencari informasi,Sedang
+19,Perempuan,Mahasiswa,2–4 jam,Kurang baik,1,0,1,0,1,1,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+29,Laki-laki,Bekerja,Lebih dari 7 jam,Baik,0,0,0,0,0,1,0,Cukup mengganggu,Tidak pernah,Minimal
+21,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,0,1,0,0,1,3,Tidak sama sekali,Pernah mencari informasi,Ringan
+27,Laki-laki,Bekerja,5–7 jam,Kurang baik,3,2,3,2,2,2,3,Sangat mengganggu,Pernah mencari informasi,Berat
+20,Tidak ingin menyebutkan,Mahasiswa,Lebih dari 7 jam,Buruk,1,1,3,2,2,1,2,Cukup mengganggu,Pernah mencari informasi,Sedang
+29,Perempuan,Belum bekerja,2–4 jam,Baik,1,1,1,1,0,0,1,Sedikit,Tidak pernah,Ringan
+21,Laki-laki,Mahasiswa,Lebih dari 7 jam,Buruk,1,3,2,3,1,2,2,Sedikit,Tidak pernah,Sedang
+25,Perempuan,Belum bekerja,2–4 jam,Cukup,1,1,3,3,1,1,0,Cukup mengganggu,Tidak pernah,Sedang
+18,Laki-laki,Pelajar,Kurang dari 2 jam,Kurang baik,0,0,0,0,0,1,1,Tidak sama sekali,Tidak pernah,Minimal
+19,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,3,1,1,3,1,1,1,Sedikit,Pernah mencari informasi,Sedang
+22,Perempuan,Belum bekerja,2–4 jam,Baik,0,0,1,0,1,0,0,Sedikit,Tidak pernah,Minimal
+19,Laki-laki,Pelajar,Kurang dari 2 jam,Kurang baik,3,1,3,3,3,3,1,Sedikit,Pernah mencari informasi,Berat
+20,Laki-laki,Pelajar,2–4 jam,Cukup,1,1,2,0,0,1,3,Sedikit,Pernah berkonsultasi,Ringan
+27,Laki-laki,Bekerja,2–4 jam,Kurang baik,1,1,1,1,1,1,1,Cukup mengganggu,Tidak pernah,Ringan
+18,Laki-laki,Bekerja,2–4 jam,Cukup,1,1,1,1,0,1,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+26,Perempuan,Bekerja,5–7 jam,Cukup,2,2,2,2,2,2,2,Sedikit,Pernah mencari informasi,Sedang
+24,Perempuan,Belum bekerja,2–4 jam,Cukup,1,1,1,3,3,1,3,Sangat mengganggu,Pernah mencari informasi,Sedang
+17,Laki-laki,Pelajar,2–4 jam,Baik,0,1,1,1,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+22,Laki-laki,Belum bekerja,5–7 jam,Cukup,1,0,1,1,1,0,1,Tidak sama sekali,Tidak pernah,Ringan
+18,Laki-laki,Belum bekerja,5–7 jam,Buruk,0,0,0,1,0,3,1,Sedikit,Tidak pernah,Ringan
+18,Perempuan,Bekerja,2–4 jam,Cukup,1,0,3,0,0,1,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+28,Perempuan,Bekerja,2–4 jam,Kurang baik,1,1,3,2,2,3,3,Cukup mengganggu,Pernah berkonsultasi,Berat
+22,Laki-laki,Belum bekerja,Lebih dari 7 jam,Cukup,1,1,1,1,0,1,0,Sedikit,Tidak pernah,Ringan
+29,Laki-laki,Bekerja,5–7 jam,Baik,1,0,1,1,0,1,1,Sedikit,Tidak pernah,Ringan
+18,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,1,1,1,1,0,0,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+29,Perempuan,Bekerja,2–4 jam,Kurang baik,2,2,3,2,1,3,2,Sedikit,Tidak pernah,Berat
+19,Perempuan,Mahasiswa,5–7 jam,Baik,3,3,3,3,3,2,3,Cukup mengganggu,Pernah mencari informasi,Berat
+26,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,3,3,3,3,2,3,3,Sangat mengganggu,Pernah mencari informasi,Berat
+29,Laki-laki,Bekerja,2–4 jam,Baik,1,1,1,1,0,1,1,Sedikit,Tidak pernah,Ringan
+25,Laki-laki,Belum bekerja,2–4 jam,Baik,0,0,1,0,0,1,1,Sedikit,Pernah mencari informasi,Minimal
+27,Perempuan,Bekerja,5–7 jam,Cukup,1,1,3,1,0,2,1,Sedikit,Pernah mencari informasi,Ringan
+24,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,1,1,3,1,2,1,3,Sedikit,Pernah mencari informasi,Sedang
+24,Laki-laki,Bekerja,5–7 jam,Cukup,1,1,1,0,0,1,1,Sedikit,Tidak pernah,Ringan
+23,Perempuan,Belum bekerja,5–7 jam,Cukup,1,3,1,1,2,1,3,Cukup mengganggu,Pernah mencari informasi,Sedang
+18,Perempuan,Mahasiswa,5–7 jam,Baik,0,0,3,0,0,0,1,Sedikit,Pernah mencari informasi,Minimal
+28,Perempuan,Bekerja,5–7 jam,Kurang baik,1,1,1,1,0,1,1,Sedikit,Pernah mencari informasi,Ringan
+24,Perempuan,Belum bekerja,Lebih dari 7 jam,Kurang baik,1,3,3,1,1,3,3,Cukup mengganggu,Pernah berkonsultasi,Berat
+29,Perempuan,Bekerja,5–7 jam,Cukup,1,1,2,2,2,1,1,Sedikit,Pernah mencari informasi,Sedang
+24,Laki-laki,Belum bekerja,Kurang dari 2 jam,Kurang baik,3,3,3,3,2,3,3,Sangat mengganggu,Tidak pernah,Berat
+18,Perempuan,Mahasiswa,2–4 jam,Cukup,1,1,1,1,0,1,1,Sedikit,Pernah mencari informasi,Ringan
+20,Perempuan,Mahasiswa,2–4 jam,Cukup,1,1,1,1,1,2,3,Cukup mengganggu,Tidak pernah,Sedang
+25,Laki-laki,Bekerja,2–4 jam,Baik,1,0,1,0,1,1,1,Sedikit,Tidak pernah,Ringan
+26,Laki-laki,Belum bekerja,5–7 jam,Kurang baik,2,1,2,2,0,1,2,Sedikit,Tidak pernah,Sedang
+25,Laki-laki,Belum bekerja,2–4 jam,Cukup,1,1,1,1,1,1,2,Tidak sama sekali,Pernah mencari informasi,Ringan
+18,Perempuan,Pelajar,5–7 jam,Cukup,1,1,1,1,0,0,1,Sedikit,Pernah mencari informasi,Ringan
+18,Laki-laki,Belum bekerja,5–7 jam,Cukup,0,1,1,2,0,2,1,Sedikit,Pernah mencari informasi,Ringan
+18,Perempuan,Pelajar,5–7 jam,Cukup,2,2,3,1,1,1,1,Sedikit,Pernah berkonsultasi,Sedang
+28,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,0,0,1,1,0,0,0,Tidak sama sekali,Pernah mencari informasi,Minimal
+19,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,1,2,1,0,1,2,Cukup mengganggu,Pernah mencari informasi,Ringan
+21,Perempuan,Bekerja,2–4 jam,Cukup,1,1,2,2,1,1,2,Cukup mengganggu,Pernah mencari informasi,Sedang
+25,Laki-laki,Bekerja,Lebih dari 7 jam,Kurang baik,1,1,1,2,1,2,1,Sedikit,Tidak pernah,Ringan
+20,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,1,1,1,2,1,1,1,Cukup mengganggu,Tidak pernah,Ringan
+23,Perempuan,Belum bekerja,5–7 jam,Kurang baik,1,1,3,1,0,2,3,Sedikit,Tidak pernah,Sedang
+18,Laki-laki,Mahasiswa,2–4 jam,Baik,1,0,1,1,0,1,1,Tidak sama sekali,Tidak pernah,Ringan
+19,Perempuan,Pelajar,Lebih dari 7 jam,Cukup,0,0,1,1,0,1,1,Tidak sama sekali,Tidak pernah,Minimal
+22,Laki-laki,Bekerja,Lebih dari 7 jam,Kurang baik,3,2,2,1,0,3,2,Sangat mengganggu,Pernah mencari informasi,Sedang
+20,Perempuan,Mahasiswa,2–4 jam,Kurang baik,1,1,3,3,3,3,1,Cukup mengganggu,Tidak pernah,Berat
+20,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,2,1,0,1,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+25,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,1,0,1,1,1,3,3,Cukup mengganggu,Pernah mencari informasi,Sedang
+27,Perempuan,Belum bekerja,5–7 jam,Cukup,1,0,1,1,0,3,2,Sedikit,Tidak pernah,Ringan
+19,Perempuan,Mahasiswa,5–7 jam,Baik,1,2,3,2,0,1,2,Sedikit,Pernah mencari informasi,Sedang
+20,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,1,1,1,1,0,Cukup mengganggu,Pernah berkonsultasi,Ringan
+23,Perempuan,Belum bekerja,5–7 jam,Kurang baik,1,0,1,0,0,1,1,Tidak sama sekali,Tidak pernah,Minimal
+17,Perempuan,Pelajar,2–4 jam,Cukup,1,0,3,1,0,0,1,Sedikit,Tidak pernah,Ringan
+18,Laki-laki,Pelajar,5–7 jam,Cukup,1,1,1,3,0,0,0,Tidak sama sekali,Pernah mencari informasi,Ringan
+17,Perempuan,Pelajar,5–7 jam,Kurang baik,1,1,2,1,1,1,2,Sedikit,Tidak pernah,Ringan
+19,Laki-laki,Pelajar,2–4 jam,Cukup,2,2,3,2,0,3,3,Cukup mengganggu,Pernah mencari informasi,Berat
+29,Perempuan,Bekerja,2–4 jam,Kurang baik,3,3,3,3,3,3,3,Sangat mengganggu,Sedang menjalani konsultasi,Berat
+26,Laki-laki,Bekerja,2–4 jam,Cukup,3,3,3,3,3,1,3,Sangat mengganggu,Pernah mencari informasi,Berat
+22,Laki-laki,Bekerja,Lebih dari 7 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+27,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,2,2,2,1,2,2,2,Cukup mengganggu,Pernah mencari informasi,Sedang
+22,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,1,2,3,1,1,3,3,Cukup mengganggu,Tidak pernah,Sedang
+22,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,1,1,1,1,3,3,3,Sedikit,Pernah mencari informasi,Sedang
+17,Perempuan,Pelajar,5–7 jam,Kurang baik,1,0,1,1,1,1,1,Tidak sama sekali,Tidak pernah,Ringan
+17,Laki-laki,Pelajar,Lebih dari 7 jam,Baik,1,1,1,1,0,1,2,Sedikit,Pernah mencari informasi,Ringan
+24,Perempuan,Bekerja,2–4 jam,Kurang baik,1,3,3,3,1,3,3,Cukup mengganggu,Pernah mencari informasi,Berat
+17,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,1,1,1,0,1,1,Tidak sama sekali,Tidak pernah,Ringan
+24,Perempuan,Bekerja,2–4 jam,Baik,1,1,2,1,1,1,1,Sedikit,Pernah mencari informasi,Ringan
+17,Perempuan,Pelajar,5–7 jam,Cukup,2,1,3,1,1,2,2,Cukup mengganggu,Tidak pernah,Sedang
+17,Perempuan,Pelajar,5–7 jam,Cukup,1,0,0,0,1,1,0,Tidak sama sekali,Tidak pernah,Minimal
+23,Laki-laki,Bekerja,5–7 jam,Kurang baik,1,3,1,2,1,2,3,Cukup mengganggu,Pernah mencari informasi,Sedang
+20,Perempuan,Bekerja,5–7 jam,Cukup,1,2,2,1,0,3,0,Sedikit,Pernah mencari informasi,Ringan
+27,Perempuan,Belum bekerja,2–4 jam,Cukup,0,1,1,1,0,1,0,Tidak sama sekali,Pernah mencari informasi,Minimal
+18,Laki-laki,Belum bekerja,2–4 jam,Baik,1,0,1,1,1,1,0,Tidak sama sekali,Tidak pernah,Ringan
+18,Perempuan,Mahasiswa,5–7 jam,Kurang baik,3,1,3,1,1,3,3,Sangat mengganggu,Tidak pernah,Berat
+18,Perempuan,Pelajar,Lebih dari 7 jam,Cukup,1,2,3,1,1,2,3,Sangat mengganggu,Tidak pernah,Sedang
+18,Perempuan,Pelajar,Lebih dari 7 jam,Kurang baik,1,1,1,1,0,2,1,Cukup mengganggu,Tidak pernah,Ringan
+29,Laki-laki,Bekerja,2–4 jam,Cukup,0,1,0,1,0,1,1,Sedikit,Pernah mencari informasi,Minimal
+26,Perempuan,Belum bekerja,Lebih dari 7 jam,Cukup,1,0,1,3,1,3,3,Sangat mengganggu,Tidak pernah,Sedang
+28,Laki-laki,Bekerja,2–4 jam,Cukup,1,1,1,1,0,0,1,Tidak sama sekali,Tidak pernah,Ringan
+25,Laki-laki,Mahasiswa,2–4 jam,Baik,1,1,2,2,3,3,3,Sangat mengganggu,Sedang menjalani konsultasi,Berat
+20,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,0,1,0,0,1,0,Sedikit,Tidak pernah,Minimal
+19,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,1,1,1,0,1,1,Cukup mengganggu,Tidak pernah,Ringan
+22,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,1,3,2,1,1,3,Sangat mengganggu,Tidak pernah,Sedang
+19,Laki-laki,Mahasiswa,2–4 jam,Baik,3,1,1,1,1,3,2,Cukup mengganggu,Pernah mencari informasi,Sedang
+22,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,1,1,2,2,1,2,Sangat mengganggu,Pernah mencari informasi,Sedang
+19,Perempuan,Belum bekerja,Lebih dari 7 jam,Baik,0,0,1,1,1,1,2,Tidak sama sekali,Pernah mencari informasi,Ringan
+19,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,3,2,1,0,3,Cukup mengganggu,Tidak pernah,Sedang
+18,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,0,0,3,2,3,1,3,Sangat mengganggu,Tidak pernah,Sedang
+22,Perempuan,Mahasiswa,5–7 jam,Cukup,3,2,3,2,1,3,3,Sangat mengganggu,Pernah mencari informasi,Berat
+17,Perempuan,Pelajar,Lebih dari 7 jam,Kurang baik,1,2,3,2,2,1,2,Cukup mengganggu,Tidak pernah,Sedang
+26,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,1,1,3,1,1,2,2,Sedikit,Pernah berkonsultasi,Sedang
+25,Perempuan,Bekerja,5–7 jam,Kurang baik,1,1,1,1,1,2,2,Sangat mengganggu,Pernah mencari informasi,Ringan
+22,Perempuan,Mahasiswa,2–4 jam,Cukup,1,0,1,0,0,1,2,Sedikit,Tidak pernah,Ringan
+26,Perempuan,Bekerja,5–7 jam,Kurang baik,0,0,1,1,0,1,0,Tidak sama sekali,Tidak pernah,Minimal
+25,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,1,2,1,1,0,1,Sedikit,Tidak pernah,Ringan
+18,Perempuan,Belum bekerja,5–7 jam,Buruk,3,1,3,1,1,1,3,Sangat mengganggu,Pernah mencari informasi,Sedang
+25,Perempuan,Bekerja,5–7 jam,Cukup,1,0,1,1,0,1,0,Cukup mengganggu,Pernah mencari informasi,Minimal
+22,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,2,1,0,0,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+21,Laki-laki,Bekerja,2–4 jam,Kurang baik,3,3,3,3,2,1,3,Cukup mengganggu,Tidak pernah,Berat
+26,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,0,1,1,1,1,1,3,Sedikit,Tidak pernah,Ringan
+18,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,0,1,0,0,1,3,Sedikit,Tidak pernah,Ringan
+19,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,1,1,3,2,1,2,2,Sedikit,Pernah mencari informasi,Sedang
+27,Laki-laki,Bekerja,2–4 jam,Cukup,1,1,1,1,1,1,1,Sedikit,Pernah mencari informasi,Ringan
+23,Perempuan,Belum bekerja,Lebih dari 7 jam,Kurang baik,1,1,3,1,0,3,3,Cukup mengganggu,Pernah mencari informasi,Sedang
+24,Laki-laki,Belum bekerja,Kurang dari 2 jam,Baik,1,0,1,0,1,1,1,Sedikit,Pernah berkonsultasi,Ringan
+28,Perempuan,Bekerja,5–7 jam,Cukup,1,1,0,0,0,1,0,Tidak sama sekali,Tidak pernah,Minimal
+29,Laki-laki,Bekerja,5–7 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+24,Perempuan,Belum bekerja,2–4 jam,Baik,1,1,1,1,0,2,2,Sedikit,Tidak pernah,Ringan
+22,Laki-laki,Bekerja,2–4 jam,Kurang baik,3,3,2,1,1,1,3,Sedikit,Tidak pernah,Sedang
+24,Perempuan,Belum bekerja,5–7 jam,Cukup,1,2,3,2,1,2,3,Sedikit,Pernah berkonsultasi,Sedang
+19,Perempuan,Mahasiswa,2–4 jam,Cukup,1,1,1,1,1,1,1,Cukup mengganggu,Tidak pernah,Ringan
+18,Perempuan,Belum bekerja,Lebih dari 7 jam,Buruk,1,0,1,2,3,3,1,Sedikit,Tidak pernah,Sedang
+25,Perempuan,Bekerja,2–4 jam,Cukup,1,1,1,1,0,1,1,Sedikit,Pernah mencari informasi,Ringan
+23,Laki-laki,Bekerja,5–7 jam,Cukup,2,1,2,1,1,2,3,Cukup mengganggu,Pernah mencari informasi,Sedang
+18,Perempuan,Belum bekerja,Lebih dari 7 jam,Cukup,2,1,3,2,0,3,1,Sedikit,Tidak pernah,Sedang
+20,Perempuan,Mahasiswa,2–4 jam,Cukup,1,1,1,0,0,1,0,Cukup mengganggu,Tidak pernah,Minimal
+27,Perempuan,Bekerja,2–4 jam,Kurang baik,0,1,3,0,0,1,1,Sedikit,Tidak pernah,Ringan
+29,Perempuan,Bekerja,2–4 jam,Cukup,1,1,1,1,1,2,1,Sangat mengganggu,Pernah mencari informasi,Ringan
+26,Laki-laki,Belum bekerja,5–7 jam,Kurang baik,3,1,2,2,1,1,2,Cukup mengganggu,Tidak pernah,Sedang
+28,Perempuan,Bekerja,5–7 jam,Cukup,2,2,1,2,2,2,1,Sedikit,Tidak pernah,Sedang
+20,Laki-laki,Mahasiswa,Kurang dari 2 jam,Baik,0,1,1,0,1,1,0,Sangat mengganggu,Tidak pernah,Minimal
+18,Perempuan,Pelajar,5–7 jam,Kurang baik,2,1,3,1,1,3,1,Cukup mengganggu,Tidak pernah,Sedang
+26,Laki-laki,Bekerja,Lebih dari 7 jam,Cukup,1,1,1,1,0,1,1,Sedikit,Tidak pernah,Ringan
+20,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,0,1,0,0,1,0,Sedikit,Tidak pernah,Minimal
+26,Laki-laki,Belum bekerja,2–4 jam,Cukup,1,1,1,1,1,1,1,Cukup mengganggu,Pernah mencari informasi,Ringan
+22,Laki-laki,Belum bekerja,Lebih dari 7 jam,Kurang baik,3,2,1,3,3,2,1,Cukup mengganggu,Pernah mencari informasi,Berat
+17,Perempuan,Pelajar,5–7 jam,Kurang baik,1,0,3,1,0,1,0,Sedikit,Pernah mencari informasi,Ringan
+20,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,3,3,3,3,3,1,Cukup mengganggu,Tidak pernah,Berat
+19,Perempuan,Belum bekerja,Lebih dari 7 jam,Cukup,1,1,2,1,0,3,2,Sedikit,Pernah mencari informasi,Sedang
+20,Perempuan,Mahasiswa,2–4 jam,Baik,0,1,3,1,1,0,3,Sedikit,Pernah mencari informasi,Ringan
+25,Perempuan,Bekerja,2–4 jam,Cukup,1,1,1,1,1,1,1,Sedikit,Pernah mencari informasi,Ringan
+20,Perempuan,Mahasiswa,2–4 jam,Baik,0,1,3,1,1,1,3,Sedikit,Pernah mencari informasi,Sedang
+28,Perempuan,Belum bekerja,Kurang dari 2 jam,Cukup,0,1,3,0,0,3,1,Sedikit,Tidak pernah,Ringan
+23,Perempuan,Bekerja,2–4 jam,Kurang baik,1,2,2,1,1,1,1,Sedikit,Pernah mencari informasi,Ringan
+18,Perempuan,Pelajar,2–4 jam,Baik,0,0,0,0,0,1,1,Tidak sama sekali,Tidak pernah,Minimal
+21,Laki-laki,Bekerja,2–4 jam,Kurang baik,1,1,1,1,1,1,2,Sedikit,Tidak pernah,Ringan
+21,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,2,1,1,3,1,2,2,Cukup mengganggu,Pernah mencari informasi,Sedang
+29,Perempuan,Belum bekerja,Lebih dari 7 jam,Cukup,1,1,1,1,1,1,1,Sedikit,Tidak pernah,Ringan
+18,Perempuan,Belum bekerja,5–7 jam,Kurang baik,1,1,1,1,1,1,1,Sedikit,Pernah mencari informasi,Ringan
+28,Perempuan,Bekerja,Lebih dari 7 jam,Baik,3,3,3,3,3,3,3,Sangat mengganggu,Tidak pernah,Berat
+18,Laki-laki,Bekerja,5–7 jam,Baik,1,2,3,3,1,1,3,Sangat mengganggu,Tidak pernah,Sedang
+22,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,1,1,1,1,1,1,Cukup mengganggu,Tidak pernah,Ringan
+18,Perempuan,Mahasiswa,5–7 jam,Cukup,1,0,1,0,0,2,0,Tidak sama sekali,Tidak pernah,Minimal
+18,Perempuan,Pelajar,2–4 jam,Kurang baik,1,1,1,1,1,3,3,Sedikit,Pernah mencari informasi,Sedang
+23,Perempuan,Belum bekerja,2–4 jam,Cukup,1,0,0,1,1,1,3,Sedikit,Pernah mencari informasi,Ringan
+23,Laki-laki,Mahasiswa,2–4 jam,Baik,2,1,3,1,1,1,1,Cukup mengganggu,Pernah mencari informasi,Sedang
+23,Perempuan,Belum bekerja,Lebih dari 7 jam,Kurang baik,3,2,3,3,3,2,3,Cukup mengganggu,Pernah mencari informasi,Berat
+18,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,2,1,1,1,2,Cukup mengganggu,Pernah mencari informasi,Ringan
+18,Perempuan,Belum bekerja,5–7 jam,Cukup,1,1,1,1,0,1,3,Sedikit,Pernah mencari informasi,Ringan
+18,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,3,1,3,1,1,2,3,Cukup mengganggu,Pernah mencari informasi,Sedang
+22,Laki-laki,Bekerja,5–7 jam,Cukup,1,1,1,1,1,1,1,Cukup mengganggu,Tidak pernah,Ringan
+24,Perempuan,Bekerja,2–4 jam,Kurang baik,1,1,3,1,0,1,3,Tidak sama sekali,Pernah mencari informasi,Sedang
+18,Perempuan,Mahasiswa,2–4 jam,Kurang baik,1,1,3,1,1,2,1,Cukup mengganggu,Pernah berkonsultasi,Sedang
+29,Laki-laki,Belum bekerja,5–7 jam,Cukup,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+23,Perempuan,Belum bekerja,Lebih dari 7 jam,Cukup,1,1,1,3,1,2,3,Sedikit,Pernah mencari informasi,Sedang
+19,Laki-laki,Belum bekerja,Kurang dari 2 jam,Kurang baik,1,1,3,3,3,1,0,Sedikit,Tidak pernah,Sedang
+26,Perempuan,Bekerja,2–4 jam,Kurang baik,1,1,1,3,3,2,1,Cukup mengganggu,Pernah mencari informasi,Sedang
+23,Perempuan,Bekerja,5–7 jam,Buruk,1,1,1,1,1,1,1,Sangat mengganggu,Pernah mencari informasi,Ringan
+18,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,2,1,3,1,1,1,2,Cukup mengganggu,Sedang menjalani konsultasi,Sedang
+18,Perempuan,Mahasiswa,2–4 jam,Kurang baik,0,0,0,0,0,1,0,Tidak sama sekali,Tidak pernah,Minimal
+18,Perempuan,Belum bekerja,5–7 jam,Kurang baik,1,1,3,3,1,3,3,Cukup mengganggu,Tidak pernah,Berat
+17,Laki-laki,Pelajar,5–7 jam,Baik,1,0,0,0,0,0,0,Tidak sama sekali,Pernah mencari informasi,Minimal
+17,Perempuan,Pelajar,5–7 jam,Baik,0,0,0,0,0,1,1,Cukup mengganggu,Pernah mencari informasi,Minimal
+24,Perempuan,Mahasiswa,5–7 jam,Cukup,1,0,1,1,0,1,1,Sedikit,Pernah mencari informasi,Ringan
+28,Perempuan,Bekerja,2–4 jam,Cukup,1,1,1,1,1,0,0,Cukup mengganggu,Tidak pernah,Ringan
+23,Laki-laki,Belum bekerja,5–7 jam,Baik,3,1,2,1,1,0,0,Sedikit,Tidak pernah,Ringan
+22,Perempuan,Belum bekerja,5–7 jam,Baik,3,3,3,3,3,1,3,Sangat mengganggu,Tidak pernah,Berat
+19,Perempuan,Belum bekerja,5–7 jam,Cukup,1,1,1,1,1,2,3,Sedikit,Tidak pernah,Sedang
+17,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,0,1,1,0,0,1,Sedikit,Tidak pernah,Minimal
+21,Laki-laki,Bekerja,Kurang dari 2 jam,Cukup,1,1,3,1,3,3,2,Sedikit,Tidak pernah,Sedang
+26,Perempuan,Belum bekerja,Lebih dari 7 jam,Kurang baik,1,1,3,1,1,3,1,Cukup mengganggu,Pernah mencari informasi,Sedang
+18,Laki-laki,Belum bekerja,2–4 jam,Cukup,0,0,0,0,0,1,0,Cukup mengganggu,Tidak pernah,Minimal
+17,Laki-laki,Pelajar,Lebih dari 7 jam,Buruk,1,1,1,1,3,3,0,Sangat mengganggu,Tidak pernah,Sedang
+19,Perempuan,Belum bekerja,Lebih dari 7 jam,Cukup,3,2,3,3,0,1,3,Sangat mengganggu,Sedang menjalani konsultasi,Berat
+18,Perempuan,Pelajar,2–4 jam,Kurang baik,2,1,3,2,1,3,2,Cukup mengganggu,Pernah mencari informasi,Sedang
+26,Perempuan,Bekerja,5–7 jam,Kurang baik,1,2,1,1,1,1,1,Sedikit,Pernah mencari informasi,Ringan
+20,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,3,1,2,3,1,Cukup mengganggu,Tidak pernah,Sedang
+18,Perempuan,Pelajar,Lebih dari 7 jam,Cukup,1,1,3,1,1,3,2,Cukup mengganggu,Pernah mencari informasi,Sedang
+26,Perempuan,Belum bekerja,Kurang dari 2 jam,Cukup,1,1,1,0,0,2,2,Sedikit,Tidak pernah,Ringan
+29,Perempuan,Belum bekerja,2–4 jam,Baik,0,0,2,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+29,Laki-laki,Bekerja,Lebih dari 7 jam,Cukup,1,0,1,1,1,0,1,Sedikit,Pernah berkonsultasi,Ringan
+21,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+20,Perempuan,Bekerja,2–4 jam,Baik,1,1,1,1,0,1,1,Sedikit,Tidak pernah,Ringan
+17,Perempuan,Belum bekerja,5–7 jam,Kurang baik,1,1,1,1,0,1,1,Sedikit,Tidak pernah,Ringan
+24,Laki-laki,Bekerja,5–7 jam,Cukup,1,1,1,1,0,0,0,Sedikit,Tidak pernah,Minimal
+25,Perempuan,Belum bekerja,5–7 jam,Cukup,1,1,0,0,0,0,0,Sedikit,Pernah mencari informasi,Minimal
+18,Perempuan,Belum bekerja,2–4 jam,Baik,1,3,3,1,1,3,3,Cukup mengganggu,Tidak pernah,Berat
+22,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,2,2,3,1,2,3,3,Cukup mengganggu,Pernah mencari informasi,Berat
+28,Perempuan,Bekerja,2–4 jam,Baik,1,1,1,1,1,1,1,Sedikit,Pernah mencari informasi,Ringan
+25,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,3,3,3,3,1,3,1,Cukup mengganggu,Tidak pernah,Berat
+26,Laki-laki,Bekerja,Kurang dari 2 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,Minimal
+28,Perempuan,Bekerja,5–7 jam,Cukup,1,1,2,1,0,1,2,Sedikit,Tidak pernah,Ringan
+18,Laki-laki,Pelajar,Lebih dari 7 jam,Cukup,1,0,1,0,0,1,0,Tidak sama sekali,Pernah mencari informasi,Minimal
+24,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,1,2,2,2,1,1,1,Sangat mengganggu,Pernah mencari informasi,Sedang
+25,Laki-laki,Mahasiswa,5–7 jam,Cukup,1,3,3,1,1,3,3,Sedikit,Sedang menjalani konsultasi,Berat
+21,Perempuan,Mahasiswa,5–7 jam,Kurang baik,2,1,3,1,0,1,2,Sangat mengganggu,Pernah mencari informasi,Sedang

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    {% include 'layout/header.html' %}
+    <link rel="stylesheet" href="/static/css/pengguna.css">
+    <title>Beranda - AnxietyCheck</title>
+</head>
+
+<body>
+    {% include 'layout/navbar_pengguna.html' %}
+
+    <div class="konten-pengguna">
+        <div class="dashboard-v1_1">
+            <!-- Welcome Banner -->
+            <div class="welcome-user">
+                Halo, <strong>{{ nama }}</strong>! Selamat datang kembali.
+            </div>
+
+            <!-- Hero Section -->
+            <div class="hero-section">
+                <h1 class="hero-title">Deteksi Dini Tingkat<br>Gangguan Kecemasan / Anxiety Disorder</h1>
+                <p class="hero-desc">
+                    Sistem klasifikasi berbasis <strong>Support Vector Machine</strong> untuk mendeteksi tingkat
+                    gangguan kecemasan pada Generasi Z menggunakan kuesioner <strong>GAD-7</strong>.
+                </p>
+                <div class="hero-actions">
+                    <a href="/tes" class="btn btn-utama">Mulai Screening <i class="fa fa-arrow-right" style="margin-left: 4px;"></i></a>
+                    <a href="/riwayat-tes" class="btn btn-outline"><i class="fa fa-history"></i> Riwayat Tes</a>
+                    <a href="/privasi" class="btn btn-outline"><i class="fa fa-shield-halved"></i> Privasi Data</a>
+                </div>
+            </div>
+
+            <!-- Stats Bar -->
+            <div class="stats-bar">
+                <div class="stats-item">
+                    <span class="stats-number">7</span>
+                    <span class="stats-label">Pertanyaan GAD-7</span>
+                </div>
+                <div class="stats-item">
+                    <span class="stats-number">4</span>
+                    <span class="stats-label">Level Klasifikasi</span>
+                </div>
+                <div class="stats-item">
+                    <span class="stats-number"
+                        style="font-size: 15px; font-weight: 700; white-space: nowrap; letter-spacing: -0.5px;">Support
+                        Vector Machine</span>
+                    <span class="stats-label">Algoritma Klasifikasi</span>
+                </div>
+                <div class="stats-item">
+                    <span class="stats-number">Gen Z</span>
+                    <span class="stats-label">Target Pengguna</span>
+                </div>
+            </div>
+
+            <!-- Cara Kerja Section -->
+            <div class="cara-kerja-section">
+                <h2 class="section-title">Cara Kerja</h2>
+                <div class="steps-container">
+                    <a href="/privasi" class="step-card">
+                        <div class="step-number">1</div>
+                        <h3 class="step-title">Daftar & Masuk</h3>
+                        <p class="step-desc">Buat akun dan login ke dalam sistem</p>
+                    </a>
+                    <a href="/tes" class="step-card">
+                        <div class="step-number">2</div>
+                        <h3 class="step-title">Isi Kuesioner GAD-7</h3>
+                        <p class="step-desc">Jawab 7 pertanyaan standar asesmen kecemasan</p>
+                    </a>
+                    <a href="/riwayat-tes" class="step-card">
+                        <div class="step-number">3</div>
+                        <h3 class="step-title">Lihat Hasil Klasifikasi</h3>
+                        <p class="step-desc">Dapatkan hasil klasifikasi SVM dan rekomendasi</p>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Mental Health Promo Section -->
+            <div class="promo-section">
+                <h2 class="promo-title">Kesehatan Mental Anda Penting</h2>
+                <p class="promo-desc">
+                    Langkah pertama menuju kesejahteraan mental adalah mengenali kondisi Anda.
+                </p>
+                <a href="/tes" class="btn btn-utama" style="padding: 12px 28px;">Mulai Screening <i class="fa fa-arrow-right" style="margin-left: 4px;"></i></a>
+            </div>
+
+            <!-- Disclaimer Card -->
+            <div class="disclaimer-card">
+                <i class="fa-solid fa-shield-halved" style="color: #2B6CB0; font-size: 14px; margin-right: 6px;"></i>
+                <strong>Catatan Penting:</strong> Hasil tes yang ditampilkan merupakan skrining awal berbasis sistem dan bukan diagnosis medis. Untuk konsultasi lebih lanjut, disarankan menghubungi tenaga kesehatan profesional.
+            </div>
+        </div>
+    </div>
+
+    {% include 'layout/footer.html' %}
+</body>
+
+</html>

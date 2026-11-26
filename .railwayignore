@@ -1,0 +1,18 @@
+.env
+.env.local
+.env.*
+*.env
+*.log
+model/cleaning data/
+model/data latih/
+*.ipynb
+*.csv
+*.zip
+dataset/
+notebook/
+notebooks/
+scratch/
+latih_model.py
+latih_ulang_model_10fitur.py
+tes_deteksi.py
+uji_integrasi_svm.py

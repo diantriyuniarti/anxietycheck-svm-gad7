@@ -1,0 +1,557 @@
+﻿id_responden,timestamp,usia,jenis_kelamin,status,durasi_media_sosial,kualitas_tidur,gad1_gugup,gad2_kontrol_khawatir,gad3_banyak_khawatir,gad4_sulit_rileks,gad5_gelisah,gad6_mudah_kesal,gad7_takut_buruk,dampak_aktivitas,riwayat_konsultasi,skor_total_gad7,kategori_gad7
+R001,2026-06-20 11:45:12,22,Perempuan,Mahasiswa,2–4 jam,Cukup,1,2,2,2,2,2,2,Cukup mengganggu,Pernah berkonsultasi,13,Sedang
+R002,2026-06-20 14:40:11,23,Tidak ingin menyebutkan,Mahasiswa,2–4 jam,Kurang baik,1,1,1,1,0,2,3,Cukup mengganggu,Tidak pernah,9,Ringan
+R003,2026-06-20 20:19:14,21,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,3,3,0,1,1,Sedikit,Tidak pernah,10,Sedang
+R004,2026-06-20 22:02:20,22,Perempuan,Mahasiswa,2–4 jam,Cukup,1,1,1,1,1,1,1,Cukup mengganggu,Tidak pernah,7,Ringan
+R005,2026-06-20 22:08:35,23,Perempuan,Mahasiswa,2–4 jam,Buruk,2,2,2,3,2,2,2,Cukup mengganggu,Tidak pernah,15,Berat
+R006,2026-06-20 23:20:06,22,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,2,1,1,1,1,1,2,Cukup mengganggu,Pernah mencari informasi,9,Ringan
+R007,2026-06-20 23:22:22,23,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,0,3,0,0,1,3,Cukup mengganggu,Pernah mencari informasi,8,Ringan
+R008,2026-06-20 23:26:11,22,Laki-laki,Bekerja,2–4 jam,Baik,0,0,0,1,0,1,0,Tidak sama sekali,Pernah mencari informasi,2,Minimal
+R009,2026-06-20 23:31:14,22,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,1,3,2,1,0,3,3,Cukup mengganggu,Tidak pernah,13,Sedang
+R010,2026-06-20 23:43:55,27,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,1,1,1,0,0,0,0,Tidak sama sekali,Tidak pernah,3,Minimal
+R012,2026-06-21 07:44:29,22,Perempuan,Mahasiswa,5–7 jam,Kurang baik,0,1,1,0,1,3,1,Sedikit,Tidak pernah,7,Ringan
+R013,2026-06-21 08:46:39,21,Laki-laki,Mahasiswa,5–7 jam,Baik,0,0,0,0,0,1,0,Sedikit,Tidak pernah,1,Minimal
+R014,2026-06-21 19:04:55,21,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,3,1,3,2,1,2,3,Cukup mengganggu,Pernah mencari informasi,15,Berat
+R015,2026-06-21 19:14:35,22,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,0,1,1,0,1,0,Sedikit,Pernah mencari informasi,4,Minimal
+R016,2026-06-21 19:33:56,21,Laki-laki,Mahasiswa,2–4 jam,Baik,1,1,1,1,0,1,0,Tidak sama sekali,Tidak pernah,5,Ringan
+R017,2026-06-21 19:40:22,24,Laki-laki,Mahasiswa,5–7 jam,Buruk,1,1,3,1,1,1,1,Sedikit,Tidak pernah,9,Ringan
+R018,2026-06-21 19:42:05,22,Laki-laki,Mahasiswa,5–7 jam,Cukup,1,0,0,1,0,0,0,Tidak sama sekali,Tidak pernah,2,Minimal
+R019,2026-06-21 20:17:37,22,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,1,1,1,0,0,1,1,Cukup mengganggu,Pernah mencari informasi,5,Ringan
+R020,2026-06-21 20:25:36,23,Laki-laki,Mahasiswa,5–7 jam,Cukup,1,0,0,0,0,1,1,Sedikit,Tidak pernah,3,Minimal
+R021,2026-06-21 20:53:48,14,Perempuan,Pelajar,Kurang dari 2 jam,Cukup,1,1,0,1,1,2,1,Cukup mengganggu,Pernah mencari informasi,7,Ringan
+R022,2026-06-21 21:25:24,23,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,1,1,1,1,1,Sedikit,Pernah mencari informasi,7,Ringan
+R026,2026-06-22 05:29:18,28,Laki-laki,Bekerja,2–4 jam,Cukup,0,0,1,1,0,1,0,Tidak sama sekali,Pernah mencari informasi,3,Minimal
+R027,2026-06-22 05:38:22,28,Laki-laki,Mahasiswa,2–4 jam,Baik,0,1,1,0,0,0,0,Sedikit,Tidak pernah,2,Minimal
+R029,2026-06-22 05:50:34,25,Perempuan,Belum bekerja,5–7 jam,Kurang baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,0,Minimal
+R030,2026-06-22 09:36:29,24,Laki-laki,Bekerja,2–4 jam,Cukup,1,1,2,1,0,1,1,Sedikit,Tidak pernah,7,Ringan
+R031,2026-06-25 14:29:01,23,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,2,1,3,3,3,1,1,Cukup mengganggu,Pernah mencari informasi,14,Sedang
+R032,2026-06-26 09:22:09,23,Perempuan,Mahasiswa,5–7 jam,Baik,1,0,1,1,1,1,1,Sedikit,Pernah mencari informasi,6,Ringan
+R033,2026-06-26 14:47:27,23,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,1,1,1,0,1,1,Sedikit,Tidak pernah,6,Ringan
+R034,2026-06-26 15:01:43,22,Laki-laki,Mahasiswa,5–7 jam,Cukup,0,0,1,0,0,1,1,Sedikit,Tidak pernah,3,Minimal
+R035,2026-06-26 15:12:33,20,Perempuan,Mahasiswa,5–7 jam,Baik,0,0,1,1,1,1,1,Sedikit,Pernah mencari informasi,5,Ringan
+R036,2026-06-26 15:13:35,20,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,1,1,1,0,0,0,Tidak sama sekali,Pernah mencari informasi,4,Minimal
+R037,2026-06-26 15:20:29,20,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,2,1,0,1,1,Sedikit,Tidak pernah,7,Ringan
+R038,2026-06-26 15:40:50,24,Laki-laki,Mahasiswa,Kurang dari 2 jam,Cukup,1,1,1,1,0,0,0,Tidak sama sekali,Tidak pernah,4,Minimal
+R039,2026-06-26 16:13:06,21,Laki-laki,Mahasiswa,5–7 jam,Baik,1,1,0,0,0,0,1,Sedikit,Tidak pernah,3,Minimal
+R040,2026-06-26 16:53:41,20,Tidak ingin menyebutkan,Mahasiswa,2–4 jam,Kurang baik,0,1,1,0,1,1,1,Sedikit,Pernah mencari informasi,5,Ringan
+R041,2026-06-26 16:54:46,20,Laki-laki,Mahasiswa,Kurang dari 2 jam,Baik,3,1,1,0,1,1,3,Sedikit,Pernah mencari informasi,10,Sedang
+R042,2026-06-26 16:55:17,20,Laki-laki,Mahasiswa,5–7 jam,Buruk,3,3,3,3,3,2,3,Cukup mengganggu,Pernah mencari informasi,20,Berat
+R043,2026-06-26 16:56:49,20,Laki-laki,Mahasiswa,5–7 jam,Baik,1,1,2,3,3,2,3,Cukup mengganggu,Tidak pernah,15,Berat
+R044,2026-06-26 16:57:30,21,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,1,1,0,0,1,1,Sedikit,Pernah mencari informasi,5,Ringan
+R045,2026-06-26 16:59:27,21,Tidak ingin menyebutkan,Mahasiswa,Lebih dari 7 jam,Buruk,1,1,1,0,0,0,2,Cukup mengganggu,Tidak pernah,5,Ringan
+R046,2026-06-26 17:01:03,20,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,1,1,3,2,2,2,2,Sedikit,Tidak pernah,13,Sedang
+R047,2026-06-26 17:06:41,21,Laki-laki,Mahasiswa,Lebih dari 7 jam,Buruk,2,1,1,1,0,2,3,Cukup mengganggu,Tidak pernah,10,Sedang
+R048,2026-06-26 17:16:58,20,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,1,1,1,1,1,2,3,Sedikit,Pernah mencari informasi,10,Sedang
+R049,2026-06-26 17:25:52,20,Laki-laki,Mahasiswa,5–7 jam,Cukup,1,1,3,2,1,0,3,Cukup mengganggu,Pernah mencari informasi,11,Sedang
+R050,2026-06-26 17:26:05,20,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,1,2,0,1,1,Sedikit,Tidak pernah,7,Ringan
+R051,2026-06-26 17:30:21,20,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,2,3,3,1,1,2,Cukup mengganggu,Pernah mencari informasi,13,Sedang
+R052,2026-06-26 17:37:32,21,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,1,0,1,1,0,0,1,Sedikit,Tidak pernah,4,Minimal
+R053,2026-06-26 17:51:12,22,Laki-laki,Bekerja,2–4 jam,Kurang baik,0,0,0,0,0,0,0,Tidak sama sekali,Pernah mencari informasi,0,Minimal
+R054,2026-06-26 18:06:27,19,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,1,2,3,2,1,0,2,Sangat mengganggu,Tidak pernah,11,Sedang
+R055,2026-06-26 18:23:26,19,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,3,3,3,2,2,3,3,Sangat mengganggu,Tidak pernah,19,Berat
+R056,2026-06-26 18:29:49,20,Laki-laki,Mahasiswa,5–7 jam,Buruk,2,2,3,3,1,1,3,Sangat mengganggu,Tidak pernah,15,Berat
+R057,2026-06-26 18:34:12,22,Laki-laki,Mahasiswa,2–4 jam,Cukup,1,0,1,1,0,1,0,Tidak sama sekali,Pernah mencari informasi,4,Minimal
+R058,2026-06-26 18:41:37,20,Tidak ingin menyebutkan,Mahasiswa,2–4 jam,Buruk,2,0,2,2,1,1,0,Cukup mengganggu,Tidak pernah,8,Ringan
+R059,2026-06-26 18:43:44,21,Laki-laki,Mahasiswa,Lebih dari 7 jam,Buruk,0,0,1,1,1,3,1,Tidak sama sekali,Pernah berkonsultasi,7,Ringan
+R060,2026-06-26 18:51:44,21,Laki-laki,Mahasiswa,Lebih dari 7 jam,Baik,3,3,3,3,3,3,3,Sangat mengganggu,Tidak pernah,21,Berat
+R061,2026-06-26 19:11:40,21,Laki-laki,Mahasiswa,5–7 jam,Buruk,2,2,3,3,3,1,3,Cukup mengganggu,Pernah mencari informasi,17,Berat
+R062,2026-06-26 19:24:09,22,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,3,3,3,1,3,3,1,Sangat mengganggu,Pernah mencari informasi,17,Berat
+R063,2026-06-26 19:26:00,21,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,0,1,1,0,0,0,Tidak sama sekali,Tidak pernah,3,Minimal
+R064,2026-06-26 19:41:59,20,Perempuan,Mahasiswa,2–4 jam,Kurang baik,3,3,1,0,3,3,3,Sedikit,Tidak pernah,16,Berat
+R065,2026-06-28 00:44:48,21,Perempuan,Mahasiswa,5–7 jam,Baik,3,1,0,3,1,0,0,Cukup mengganggu,Sedang menjalani konsultasi,8,Ringan
+R066,2026-06-28 16:39:44,21,Laki-laki,Mahasiswa,5–7 jam,Baik,0,1,0,0,0,1,2,Sedikit,Pernah mencari informasi,4,Minimal
+R067,2026-06-28 16:51:02,17,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,1,2,1,0,1,Cukup mengganggu,Pernah mencari informasi,7,Ringan
+R068,2026-06-28 17:18:42,22,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,3,1,2,2,1,2,2,Sangat mengganggu,Tidak pernah,13,Sedang
+R069,2026-06-28 22:58:01,21,Laki-laki,Mahasiswa,Lebih dari 7 jam,Baik,0,0,0,1,1,0,0,Tidak sama sekali,Tidak pernah,2,Minimal
+R070,2026-06-28 23:24:31,19,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,3,2,2,2,2,2,2,Sangat mengganggu,Pernah mencari informasi,15,Berat
+R071,2026-06-29 00:28:02,20,Tidak ingin menyebutkan,Mahasiswa,Lebih dari 7 jam,Buruk,3,1,3,3,1,1,3,Cukup mengganggu,Pernah mencari informasi,15,Berat
+R072,2026-06-29 07:02:38,23,Laki-laki,Bekerja,5–7 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,0,Minimal
+R073,2026-06-29 08:51:40,19,Laki-laki,Mahasiswa,2–4 jam,Cukup,3,1,3,3,2,1,1,Cukup mengganggu,Pernah mencari informasi,14,Sedang
+R074,2026-06-29 17:16:50,21,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,1,0,1,1,1,2,1,Sedikit,Tidak pernah,7,Ringan
+R075,2026-07-03 16:28:47,22,Laki-laki,Mahasiswa,5–7 jam,Buruk,0,0,0,1,0,0,0,Sedikit,Tidak pernah,1,Minimal
+R076,2026-07-04 16:08:51,21,Laki-laki,Mahasiswa,5–7 jam,Cukup,0,0,1,0,0,0,0,Tidak sama sekali,Tidak pernah,1,Minimal
+R077,2026-07-04 16:11:38,24,Laki-laki,Mahasiswa,5–7 jam,Buruk,1,1,1,1,0,0,1,Sedikit,Tidak pernah,5,Ringan
+R078,2026-07-04 16:28:02,21,Laki-laki,Mahasiswa,2–4 jam,Baik,1,2,2,2,1,0,3,Sedikit,Sedang menjalani konsultasi,11,Sedang
+R079,2026-07-04 16:54:58,28,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,0,0,1,1,0,0,0,Tidak sama sekali,Tidak pernah,2,Minimal
+R080,2026-07-04 17:02:17,28,Perempuan,Bekerja,2–4 jam,Cukup,0,1,1,1,0,1,1,Sedikit,Pernah mencari informasi,5,Ringan
+R081,2026-07-04 17:24:23,21,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,3,3,1,1,3,Sedikit,Tidak pernah,13,Sedang
+R082,2026-07-04 17:33:29,19,Laki-laki,Mahasiswa,Lebih dari 7 jam,Cukup,1,0,3,0,1,1,3,Tidak sama sekali,Tidak pernah,9,Ringan
+R083,2026-07-04 17:35:13,22,Laki-laki,Mahasiswa,5–7 jam,Baik,1,0,1,0,0,1,0,Tidak sama sekali,Tidak pernah,3,Minimal
+R084,2026-07-04 19:23:15,21,Laki-laki,Mahasiswa,Kurang dari 2 jam,Kurang baik,1,1,1,0,0,1,1,Sedikit,Tidak pernah,5,Ringan
+R085,2026-07-04 19:25:09,21,Perempuan,Mahasiswa,5–7 jam,Buruk,3,2,3,1,2,2,3,Sangat mengganggu,Pernah mencari informasi,16,Berat
+R086,2026-07-04 20:30:46,21,Perempuan,Mahasiswa,2–4 jam,Cukup,1,2,0,0,3,0,1,Sedikit,Tidak pernah,7,Ringan
+R087,2026-07-05 00:38:07,23,Laki-laki,Mahasiswa,Kurang dari 2 jam,Kurang baik,1,1,1,1,2,1,2,Cukup mengganggu,Tidak pernah,9,Ringan
+R088,2026-07-05 08:17:33,21,Laki-laki,Mahasiswa,5–7 jam,Cukup,0,0,1,1,0,0,0,Tidak sama sekali,Tidak pernah,2,Minimal
+R089,2026-07-05 15:21:56,22,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,2,2,3,3,3,0,3,Cukup mengganggu,Tidak pernah,16,Berat
+R090,2026-07-05 19:26:13,21,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,3,3,1,1,2,Cukup mengganggu,Pernah mencari informasi,12,Sedang
+R091,2026-07-06 14:44:06,24,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,3,1,1,1,1,1,3,Cukup mengganggu,Tidak pernah,11,Sedang
+R092,2026-07-10 15:24:46,19,Laki-laki,Bekerja,2–4 jam,Kurang baik,3,3,3,3,3,3,3,Sedikit,Pernah mencari informasi,21,Berat
+R093,2026-07-10 15:25:01,28,Perempuan,Bekerja,2–4 jam,Cukup,1,1,1,1,0,1,1,Sedikit,Pernah mencari informasi,6,Ringan
+R094,2026-07-10 15:25:31,19,Perempuan,Mahasiswa,2–4 jam,Baik,0,0,0,0,0,1,1,Sedikit,Pernah mencari informasi,2,Minimal
+R095,2026-07-10 15:27:39,19,Laki-laki,Belum bekerja,Kurang dari 2 jam,Baik,2,1,1,2,2,2,1,Cukup mengganggu,Pernah mencari informasi,11,Sedang
+R096,2026-07-10 15:27:47,23,Laki-laki,Pelajar,2–4 jam,Kurang baik,3,3,3,3,1,3,3,Sangat mengganggu,Tidak pernah,19,Berat
+R097,2026-07-10 15:27:56,18,Laki-laki,Belum bekerja,Lebih dari 7 jam,Kurang baik,1,2,3,2,0,1,2,Sedikit,Tidak pernah,11,Sedang
+R098,2026-07-10 15:28:05,18,Perempuan,Belum bekerja,5–7 jam,Buruk,1,1,2,1,2,3,1,Cukup mengganggu,Tidak pernah,11,Sedang
+R099,2026-07-10 15:30:30,22,Perempuan,Belum bekerja,5–7 jam,Cukup,1,3,1,0,0,3,1,Cukup mengganggu,Pernah mencari informasi,9,Ringan
+R100,2026-07-10 15:30:35,28,Laki-laki,Bekerja,2–4 jam,Kurang baik,1,3,3,1,3,0,3,Sedikit,Pernah mencari informasi,14,Sedang
+R101,2026-07-10 15:33:08,25,Laki-laki,Bekerja,5–7 jam,Cukup,1,1,1,1,2,1,1,Sedikit,Pernah mencari informasi,8,Ringan
+R102,2026-07-10 15:34:35,23,Laki-laki,Bekerja,Lebih dari 7 jam,Baik,3,3,3,3,3,2,3,Sangat mengganggu,Sedang menjalani konsultasi,20,Berat
+R103,2026-07-10 15:35:33,20,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,1,1,0,2,1,1,Sedikit,Pernah berkonsultasi,7,Ringan
+R104,2026-07-10 15:35:33,28,Perempuan,Bekerja,2–4 jam,Cukup,1,0,1,0,1,0,1,Sedikit,Pernah mencari informasi,4,Minimal
+R105,2026-07-10 15:38:42,28,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,2,2,1,3,3,0,3,Cukup mengganggu,Pernah berkonsultasi,14,Sedang
+R107,2026-07-10 15:43:24,18,Laki-laki,Mahasiswa,Lebih dari 7 jam,Buruk,2,1,3,2,1,1,2,Sedikit,Tidak pernah,12,Sedang
+R108,2026-07-10 15:43:41,20,Perempuan,Bekerja,5–7 jam,Kurang baik,1,3,3,3,1,3,3,Sangat mengganggu,Tidak pernah,17,Berat
+R109,2026-07-10 15:43:59,25,Perempuan,Bekerja,2–4 jam,Cukup,1,0,1,2,2,1,1,Sedikit,Pernah berkonsultasi,8,Ringan
+R110,2026-07-10 15:44:00,29,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,1,1,1,0,0,1,1,Cukup mengganggu,Pernah mencari informasi,5,Ringan
+R111,2026-07-10 15:45:15,17,Perempuan,Belum bekerja,2–4 jam,Kurang baik,1,1,3,1,0,3,1,Sedikit,Pernah mencari informasi,10,Sedang
+R112,2026-07-10 15:46:03,26,Perempuan,Bekerja,5–7 jam,Cukup,1,2,3,2,2,2,3,Cukup mengganggu,Pernah mencari informasi,15,Berat
+R113,2026-07-10 15:46:28,22,Laki-laki,Mahasiswa,Lebih dari 7 jam,Cukup,2,2,3,2,2,2,2,Cukup mengganggu,Pernah mencari informasi,15,Berat
+R114,2026-07-10 15:46:57,19,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,1,1,1,1,1,Cukup mengganggu,Pernah mencari informasi,7,Ringan
+R115,2026-07-10 15:47:19,28,Laki-laki,Bekerja,5–7 jam,Kurang baik,1,0,1,0,1,1,1,Sedikit,Tidak pernah,5,Ringan
+R116,2026-07-10 15:47:27,18,Laki-laki,Belum bekerja,Lebih dari 7 jam,Kurang baik,3,3,3,3,0,1,3,Cukup mengganggu,Pernah berkonsultasi,16,Berat
+R117,2026-07-10 15:52:33,17,Laki-laki,Belum bekerja,2–4 jam,Cukup,1,0,0,1,0,0,1,Tidak sama sekali,Tidak pernah,3,Minimal
+R118,2026-07-10 15:52:46,28,Perempuan,Bekerja,Lebih dari 7 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,0,Minimal
+R119,2026-07-10 15:53:35,25,Laki-laki,Bekerja,5–7 jam,Cukup,1,1,3,1,1,2,1,Sedikit,Tidak pernah,10,Sedang
+R120,2026-07-10 15:54:10,22,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,1,1,1,1,1,0,1,Sedikit,Tidak pernah,6,Ringan
+R122,2026-07-10 15:59:26,23,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,1,3,3,3,3,3,2,Cukup mengganggu,Pernah mencari informasi,18,Berat
+R123,2026-07-10 15:59:43,25,Perempuan,Belum bekerja,2–4 jam,Cukup,0,1,1,0,0,0,1,Tidak sama sekali,Tidak pernah,3,Minimal
+R124,2026-07-10 15:59:55,23,Laki-laki,Bekerja,Kurang dari 2 jam,Kurang baik,1,0,2,0,2,0,3,Sedikit,Tidak pernah,8,Ringan
+R125,2026-07-10 16:01:31,20,Perempuan,Pelajar,2–4 jam,Kurang baik,1,1,2,1,0,1,2,Sedikit,Pernah mencari informasi,8,Ringan
+R126,2026-07-10 16:01:58,22,Perempuan,Bekerja,5–7 jam,Cukup,1,1,3,1,1,1,2,Cukup mengganggu,Pernah mencari informasi,10,Sedang
+R127,2026-07-10 16:02:25,18,Perempuan,Pelajar,Lebih dari 7 jam,Kurang baik,1,1,1,2,0,1,1,Sedikit,Pernah mencari informasi,7,Ringan
+R128,2026-07-10 16:02:53,21,Laki-laki,Belum bekerja,Lebih dari 7 jam,Buruk,3,1,1,1,0,1,1,Tidak sama sekali,Tidak pernah,8,Ringan
+R129,2026-07-10 16:04:16,23,Perempuan,Bekerja,5–7 jam,Kurang baik,1,1,1,1,1,3,3,Cukup mengganggu,Pernah mencari informasi,11,Sedang
+R130,2026-07-10 16:05:44,17,Perempuan,Pelajar,Lebih dari 7 jam,Kurang baik,1,0,2,1,1,3,2,Cukup mengganggu,Pernah mencari informasi,10,Sedang
+R131,2026-07-10 16:05:47,24,Laki-laki,Belum bekerja,Lebih dari 7 jam,Buruk,2,1,3,2,1,2,2,Sedikit,Tidak pernah,13,Sedang
+R132,2026-07-10 16:07:38,20,Perempuan,Bekerja,5–7 jam,Cukup,3,0,1,1,1,3,2,Cukup mengganggu,Pernah mencari informasi,11,Sedang
+R133,2026-07-10 16:07:40,25,Perempuan,Pelajar,Kurang dari 2 jam,Cukup,3,1,1,3,0,1,2,Sedikit,Pernah mencari informasi,11,Sedang
+R134,2026-07-10 16:08:19,26,Perempuan,Belum bekerja,Lebih dari 7 jam,Kurang baik,1,1,3,1,0,0,1,Sedikit,Pernah berkonsultasi,7,Ringan
+R136,2026-07-10 16:13:25,23,Perempuan,Mahasiswa,2–4 jam,Baik,1,1,1,1,0,1,1,Sedikit,Tidak pernah,6,Ringan
+R137,2026-07-10 16:17:02,23,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,1,2,0,1,0,0,Sangat mengganggu,Pernah mencari informasi,5,Ringan
+R138,2026-07-10 16:20:02,27,Perempuan,Bekerja,5–7 jam,Cukup,1,1,3,1,1,3,3,Cukup mengganggu,Tidak pernah,13,Sedang
+R139,2026-07-10 16:21:09,28,Laki-laki,Bekerja,2–4 jam,Kurang baik,1,1,1,3,1,1,2,Cukup mengganggu,Tidak pernah,10,Sedang
+R140,2026-07-10 16:22:29,26,Laki-laki,Bekerja,5–7 jam,Baik,0,0,1,0,1,0,1,Tidak sama sekali,Tidak pernah,3,Minimal
+R141,2026-07-10 16:23:26,22,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,0,1,1,0,1,1,Tidak sama sekali,Tidak pernah,5,Ringan
+R142,2026-07-10 16:23:43,18,Laki-laki,Belum bekerja,5–7 jam,Cukup,0,0,0,0,0,0,0,Cukup mengganggu,Pernah mencari informasi,0,Minimal
+R143,2026-07-10 16:24:27,28,Perempuan,Bekerja,Lebih dari 7 jam,Buruk,3,3,3,1,0,3,3,Sangat mengganggu,Pernah berkonsultasi,16,Berat
+R144,2026-07-10 16:27:15,18,Laki-laki,Mahasiswa,Lebih dari 7 jam,Cukup,0,0,0,0,0,0,0,Cukup mengganggu,Tidak pernah,0,Minimal
+R145,2026-07-10 16:29:01,17,Laki-laki,Pelajar,Kurang dari 2 jam,Kurang baik,0,0,0,0,0,3,3,Sedikit,Tidak pernah,6,Ringan
+R146,2026-07-10 16:30:24,24,Perempuan,Belum bekerja,Lebih dari 7 jam,Baik,1,1,1,1,0,1,1,Cukup mengganggu,Tidak pernah,6,Ringan
+R147,2026-07-10 16:30:28,28,Perempuan,Bekerja,5–7 jam,Cukup,1,0,1,0,0,1,0,Tidak sama sekali,Pernah mencari informasi,3,Minimal
+R148,2026-07-10 16:30:40,29,Laki-laki,Mahasiswa,Kurang dari 2 jam,Baik,1,1,1,1,1,1,1,Cukup mengganggu,Tidak pernah,7,Ringan
+R150,2026-07-10 16:36:55,20,Perempuan,Mahasiswa,5–7 jam,Cukup,1,0,3,2,1,2,2,Sedikit,Tidak pernah,11,Sedang
+R151,2026-07-10 16:37:32,22,Perempuan,Bekerja,5–7 jam,Cukup,1,2,3,1,1,1,1,Sedikit,Pernah mencari informasi,10,Sedang
+R152,2026-07-10 16:40:38,24,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,1,1,3,1,1,3,2,Cukup mengganggu,Tidak pernah,12,Sedang
+R153,2026-07-10 16:41:57,24,Laki-laki,Mahasiswa,5–7 jam,Buruk,2,2,2,2,1,3,2,Sangat mengganggu,Pernah berkonsultasi,14,Sedang
+R154,2026-07-10 16:42:14,17,Laki-laki,Belum bekerja,5–7 jam,Kurang baik,1,2,3,1,1,3,1,Sangat mengganggu,Tidak pernah,12,Sedang
+R155,2026-07-10 16:46:07,18,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,2,3,1,1,1,3,Cukup mengganggu,Pernah mencari informasi,12,Sedang
+R156,2026-07-10 16:49:29,24,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,1,1,0,1,1,Sedikit,Pernah mencari informasi,6,Ringan
+R157,2026-07-10 16:49:30,17,Laki-laki,Pelajar,5–7 jam,Baik,0,0,1,0,0,0,0,Tidak sama sekali,Pernah mencari informasi,1,Minimal
+R158,2026-07-10 16:52:05,21,Perempuan,Bekerja,2–4 jam,Cukup,1,0,1,3,1,3,1,Sedikit,Tidak pernah,10,Sedang
+R159,2026-07-10 16:52:49,23,Perempuan,Bekerja,5–7 jam,Kurang baik,1,1,3,1,1,1,2,Sangat mengganggu,Pernah mencari informasi,10,Sedang
+R160,2026-07-10 16:55:03,24,Laki-laki,Bekerja,2–4 jam,Cukup,3,0,3,1,0,2,2,Tidak sama sekali,Tidak pernah,11,Sedang
+R161,2026-07-10 16:57:06,21,Perempuan,Bekerja,5–7 jam,Kurang baik,1,1,1,2,1,2,1,Cukup mengganggu,Tidak pernah,9,Ringan
+R162,2026-07-10 16:57:42,21,Laki-laki,Bekerja,2–4 jam,Cukup,1,1,1,1,1,1,1,Cukup mengganggu,Tidak pernah,7,Ringan
+R163,2026-07-10 16:59:56,22,Laki-laki,Mahasiswa,2–4 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,0,Minimal
+R164,2026-07-10 17:01:00,26,Perempuan,Belum bekerja,5–7 jam,Cukup,1,2,2,0,0,1,1,Sedikit,Pernah mencari informasi,7,Ringan
+R166,2026-07-10 17:04:34,18,Laki-laki,Bekerja,5–7 jam,Kurang baik,1,0,1,0,0,1,0,Sedikit,Pernah mencari informasi,3,Minimal
+R167,2026-07-10 17:05:20,21,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,3,1,1,1,1,Cukup mengganggu,Tidak pernah,9,Ringan
+R168,2026-07-10 17:07:01,20,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,1,3,3,3,3,3,Cukup mengganggu,Pernah mencari informasi,17,Berat
+R169,2026-07-10 17:10:31,27,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,1,1,1,1,2,2,1,Cukup mengganggu,Pernah mencari informasi,9,Ringan
+R170,2026-07-10 17:13:37,17,Laki-laki,Pelajar,2–4 jam,Kurang baik,0,0,0,1,1,1,1,Cukup mengganggu,Pernah berkonsultasi,4,Minimal
+R171,2026-07-10 17:14:48,20,Perempuan,Belum bekerja,5–7 jam,Kurang baik,1,1,3,1,1,3,3,Cukup mengganggu,Pernah mencari informasi,13,Sedang
+R172,2026-07-10 17:16:55,19,Perempuan,Mahasiswa,2–4 jam,Cukup,0,1,1,0,0,0,0,Sedikit,Tidak pernah,2,Minimal
+R173,2026-07-10 17:17:59,26,Laki-laki,Bekerja,2–4 jam,Kurang baik,1,1,3,3,3,3,3,Cukup mengganggu,Tidak pernah,17,Berat
+R174,2026-07-10 17:18:19,18,Laki-laki,Belum bekerja,5–7 jam,Kurang baik,1,1,1,1,0,1,1,Sedikit,Tidak pernah,6,Ringan
+R175,2026-07-10 17:19:42,18,Laki-laki,Belum bekerja,Lebih dari 7 jam,Cukup,3,3,3,3,3,3,3,Sedikit,Pernah berkonsultasi,21,Berat
+R176,2026-07-10 17:21:57,27,Perempuan,Bekerja,5–7 jam,Cukup,1,0,1,0,0,1,1,Sedikit,Tidak pernah,4,Minimal
+R177,2026-07-10 17:25:57,23,Perempuan,Belum bekerja,5–7 jam,Cukup,1,1,1,1,0,1,1,Tidak sama sekali,Tidak pernah,6,Ringan
+R178,2026-07-10 17:26:19,27,Perempuan,Bekerja,Kurang dari 2 jam,Kurang baik,1,1,1,1,1,3,1,Cukup mengganggu,Tidak pernah,9,Ringan
+R179,2026-07-10 17:27:16,24,Perempuan,Bekerja,5–7 jam,Cukup,1,1,1,1,0,1,1,Sedikit,Tidak pernah,6,Ringan
+R180,2026-07-10 17:28:48,20,Perempuan,Bekerja,5–7 jam,Buruk,1,3,3,2,1,2,3,Sedikit,Tidak pernah,15,Berat
+R181,2026-07-10 17:29:00,24,Laki-laki,Bekerja,2–4 jam,Cukup,1,1,1,0,1,1,1,Sedikit,Pernah mencari informasi,6,Ringan
+R182,2026-07-10 17:29:54,19,Perempuan,Belum bekerja,2–4 jam,Cukup,1,3,3,2,0,3,2,Sedikit,Tidak pernah,14,Sedang
+R183,2026-07-10 17:33:50,20,Perempuan,Belum bekerja,Lebih dari 7 jam,Buruk,1,1,3,1,1,3,3,Cukup mengganggu,Pernah mencari informasi,13,Sedang
+R184,2026-07-10 17:35:17,22,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,0,0,1,1,0,1,1,Sedikit,Tidak pernah,4,Minimal
+R185,2026-07-10 17:35:27,19,Laki-laki,Belum bekerja,Lebih dari 7 jam,Cukup,1,0,0,1,0,1,2,Cukup mengganggu,Tidak pernah,5,Ringan
+R186,2026-07-10 17:39:28,19,Perempuan,Bekerja,2–4 jam,Cukup,1,1,1,1,0,1,1,Sedikit,Pernah mencari informasi,6,Ringan
+R187,2026-07-10 17:41:41,26,Perempuan,Bekerja,Lebih dari 7 jam,Buruk,1,1,3,2,1,3,2,Cukup mengganggu,Pernah mencari informasi,13,Sedang
+R188,2026-07-10 17:42:44,18,Laki-laki,Mahasiswa,2–4 jam,Baik,0,0,1,0,0,0,0,Tidak sama sekali,Tidak pernah,1,Minimal
+R189,2026-07-10 17:46:43,20,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,1,2,2,1,3,2,Sangat mengganggu,Tidak pernah,12,Sedang
+R190,2026-07-10 17:46:53,19,Laki-laki,Mahasiswa,Lebih dari 7 jam,Baik,1,3,3,2,1,3,3,Sedikit,Tidak pernah,16,Berat
+R191,2026-07-10 17:55:03,19,Laki-laki,Bekerja,5–7 jam,Cukup,1,0,0,0,0,0,0,Cukup mengganggu,Pernah mencari informasi,1,Minimal
+R192,2026-07-10 17:57:47,29,Laki-laki,Bekerja,2–4 jam,Kurang baik,1,1,3,3,3,3,1,Cukup mengganggu,Tidak pernah,15,Berat
+R193,2026-07-10 17:57:59,27,Laki-laki,Bekerja,2–4 jam,Baik,0,0,0,0,0,3,3,Cukup mengganggu,Pernah mencari informasi,6,Ringan
+R194,2026-07-10 17:58:19,24,Perempuan,Belum bekerja,5–7 jam,Kurang baik,3,1,3,3,1,2,3,Cukup mengganggu,Pernah mencari informasi,16,Berat
+R195,2026-07-10 18:00:06,26,Perempuan,Bekerja,5–7 jam,Kurang baik,1,1,1,1,1,1,3,Cukup mengganggu,Pernah berkonsultasi,9,Ringan
+R196,2026-07-10 18:01:57,23,Laki-laki,Bekerja,2–4 jam,Cukup,1,1,1,1,1,1,1,Sedikit,Tidak pernah,7,Ringan
+R197,2026-07-10 18:02:00,22,Perempuan,Mahasiswa,5–7 jam,Baik,0,0,1,0,0,1,1,Sedikit,Tidak pernah,3,Minimal
+R198,2026-07-10 18:02:22,18,Perempuan,Belum bekerja,2–4 jam,Kurang baik,0,1,3,1,0,3,2,Sedikit,Tidak pernah,10,Sedang
+R199,2026-07-10 18:03:01,18,Laki-laki,Pelajar,2–4 jam,Baik,0,0,1,1,1,0,1,Sedikit,Pernah mencari informasi,4,Minimal
+R200,2026-07-10 18:03:09,24,Perempuan,Bekerja,5–7 jam,Cukup,1,1,1,1,1,1,1,Cukup mengganggu,Pernah mencari informasi,7,Ringan
+R201,2026-07-10 18:04:08,19,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,1,1,0,1,0,Sedikit,Tidak pernah,5,Ringan
+R202,2026-07-10 18:06:06,18,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,1,1,1,1,0,3,2,Sedikit,Pernah mencari informasi,9,Ringan
+R203,2026-07-10 18:06:38,25,Perempuan,Bekerja,2–4 jam,Kurang baik,1,1,2,1,3,3,3,Cukup mengganggu,Pernah mencari informasi,14,Sedang
+R204,2026-07-10 18:09:45,21,Perempuan,Belum bekerja,Lebih dari 7 jam,Cukup,1,1,1,2,1,1,2,Cukup mengganggu,Pernah mencari informasi,9,Ringan
+R205,2026-07-10 18:18:46,21,Laki-laki,Bekerja,2–4 jam,Kurang baik,3,1,1,0,1,0,1,Cukup mengganggu,Tidak pernah,7,Ringan
+R206,2026-07-10 18:23:31,24,Perempuan,Belum bekerja,Lebih dari 7 jam,Kurang baik,1,1,0,0,1,1,1,Sedikit,Tidak pernah,5,Ringan
+R207,2026-07-10 18:25:04,26,Perempuan,Bekerja,5–7 jam,Cukup,1,1,3,0,0,1,2,Cukup mengganggu,Tidak pernah,8,Ringan
+R208,2026-07-10 18:26:21,18,Laki-laki,Mahasiswa,2–4 jam,Baik,1,1,2,1,1,1,2,Tidak sama sekali,Tidak pernah,9,Ringan
+R209,2026-07-10 18:26:32,21,Laki-laki,Mahasiswa,2–4 jam,Baik,0,0,1,0,0,0,1,Tidak sama sekali,Tidak pernah,2,Minimal
+R210,2026-07-10 18:27:51,18,Laki-laki,Belum bekerja,Lebih dari 7 jam,Cukup,1,1,1,0,0,0,0,Tidak sama sekali,Tidak pernah,3,Minimal
+R211,2026-07-10 18:30:24,29,Perempuan,Belum bekerja,Lebih dari 7 jam,Cukup,1,1,3,2,1,1,1,Sedikit,Pernah mencari informasi,10,Sedang
+R212,2026-07-10 18:33:31,26,Perempuan,Belum bekerja,5–7 jam,Cukup,1,1,0,1,0,1,1,Cukup mengganggu,Pernah mencari informasi,5,Ringan
+R213,2026-07-10 18:35:01,25,Laki-laki,Bekerja,Lebih dari 7 jam,Cukup,3,2,3,2,2,2,2,Cukup mengganggu,Tidak pernah,16,Berat
+R214,2026-07-10 18:37:30,19,Laki-laki,Bekerja,5–7 jam,Kurang baik,3,3,3,3,3,3,3,Sangat mengganggu,Tidak pernah,21,Berat
+R215,2026-07-10 18:37:58,22,Laki-laki,Bekerja,5–7 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,0,Minimal
+R216,2026-07-10 18:38:26,20,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,1,2,1,2,1,Tidak sama sekali,Pernah berkonsultasi,9,Ringan
+R217,2026-07-10 18:47:22,18,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,1,1,1,1,0,1,Sedikit,Tidak pernah,6,Ringan
+R218,2026-07-10 18:47:43,18,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,1,1,0,0,1,1,Sedikit,Tidak pernah,5,Ringan
+R219,2026-07-10 18:48:30,22,Perempuan,Bekerja,2–4 jam,Kurang baik,1,1,3,1,1,3,3,Cukup mengganggu,Sedang menjalani konsultasi,13,Sedang
+R220,2026-07-10 18:50:49,25,Laki-laki,Bekerja,Kurang dari 2 jam,Cukup,1,1,1,1,1,0,1,Sangat mengganggu,Tidak pernah,6,Ringan
+R221,2026-07-10 18:57:40,25,Perempuan,Bekerja,2–4 jam,Baik,1,1,1,1,1,1,1,Cukup mengganggu,Pernah mencari informasi,7,Ringan
+R222,2026-07-10 18:58:35,18,Perempuan,Pelajar,Lebih dari 7 jam,Baik,3,1,2,1,1,1,1,Sangat mengganggu,Pernah mencari informasi,10,Sedang
+R223,2026-07-10 19:03:49,26,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,0,1,1,0,0,1,0,Tidak sama sekali,Pernah mencari informasi,3,Minimal
+R224,2026-07-10 19:06:46,28,Perempuan,Bekerja,Lebih dari 7 jam,Baik,1,0,1,0,0,1,0,Tidak sama sekali,Tidak pernah,3,Minimal
+R225,2026-07-10 19:07:21,28,Laki-laki,Bekerja,2–4 jam,Baik,1,1,1,0,0,0,1,Sedikit,Tidak pernah,4,Minimal
+R226,2026-07-10 19:07:37,24,Perempuan,Pelajar,2–4 jam,Baik,1,1,1,1,0,0,2,Sedikit,Tidak pernah,6,Ringan
+R227,2026-07-10 19:08:53,21,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,1,2,1,0,1,1,Sedikit,Tidak pernah,7,Ringan
+R228,2026-07-10 19:10:52,20,Perempuan,Mahasiswa,2–4 jam,Cukup,1,1,1,0,0,1,1,Cukup mengganggu,Tidak pernah,5,Ringan
+R229,2026-07-10 19:12:00,28,Perempuan,Belum bekerja,5–7 jam,Cukup,0,0,1,0,0,1,1,Sedikit,Tidak pernah,3,Minimal
+R230,2026-07-10 19:12:51,29,Perempuan,Belum bekerja,5–7 jam,Cukup,1,1,1,1,1,1,1,Sedikit,Tidak pernah,7,Ringan
+R231,2026-07-10 19:13:09,20,Laki-laki,Belum bekerja,Lebih dari 7 jam,Kurang baik,1,1,1,3,1,3,3,Sangat mengganggu,Tidak pernah,13,Sedang
+R232,2026-07-10 19:15:30,29,Laki-laki,Bekerja,2–4 jam,Kurang baik,1,3,1,0,1,1,2,Sedikit,Tidak pernah,9,Ringan
+R233,2026-07-10 19:17:42,18,Perempuan,Belum bekerja,5–7 jam,Cukup,0,0,1,3,3,3,0,Sedikit,Tidak pernah,10,Sedang
+R234,2026-07-10 19:19:25,20,Perempuan,Mahasiswa,2–4 jam,Kurang baik,1,1,1,2,1,3,3,Sangat mengganggu,Pernah mencari informasi,12,Sedang
+R235,2026-07-10 19:19:42,20,Laki-laki,Mahasiswa,5–7 jam,Cukup,1,1,1,1,1,1,1,Sedikit,Pernah mencari informasi,7,Ringan
+R236,2026-07-10 19:24:45,19,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,0,0,0,0,0,0,0,Sedikit,Tidak pernah,0,Minimal
+R237,2026-07-10 19:25:33,17,Tidak ingin menyebutkan,Pelajar,5–7 jam,Cukup,1,0,1,2,0,1,1,Sedikit,Tidak pernah,6,Ringan
+R238,2026-07-10 19:28:39,21,Perempuan,Bekerja,5–7 jam,Baik,1,1,1,1,0,3,1,Sedikit,Pernah mencari informasi,8,Ringan
+R239,2026-07-10 19:31:22,18,Laki-laki,Belum bekerja,5–7 jam,Baik,0,1,0,1,0,2,1,Sedikit,Pernah mencari informasi,5,Ringan
+R240,2026-07-10 19:31:48,23,Perempuan,Bekerja,Kurang dari 2 jam,Cukup,1,1,3,1,1,1,3,Cukup mengganggu,Pernah mencari informasi,11,Sedang
+R241,2026-07-10 19:32:34,19,Perempuan,Mahasiswa,2–4 jam,Baik,1,1,1,1,1,1,1,Cukup mengganggu,Pernah mencari informasi,7,Ringan
+R242,2026-07-10 19:33:19,25,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,1,1,1,1,1,3,Cukup mengganggu,Pernah mencari informasi,9,Ringan
+R243,2026-07-10 19:41:27,23,Perempuan,Belum bekerja,2–4 jam,Baik,1,1,1,0,1,3,1,Sedikit,Pernah mencari informasi,8,Ringan
+R244,2026-07-10 19:42:47,20,Laki-laki,Mahasiswa,2–4 jam,Cukup,1,1,1,0,0,2,1,Sedikit,Tidak pernah,6,Ringan
+R245,2026-07-10 19:42:57,20,Tidak ingin menyebutkan,Belum bekerja,Kurang dari 2 jam,Baik,0,2,0,2,2,3,3,Sangat mengganggu,Sedang menjalani konsultasi,12,Sedang
+R246,2026-07-10 19:43:07,18,Perempuan,Mahasiswa,5–7 jam,Baik,0,0,1,0,0,0,0,Tidak sama sekali,Pernah mencari informasi,1,Minimal
+R247,2026-07-10 19:53:32,20,Perempuan,Bekerja,2–4 jam,Cukup,1,1,2,1,0,3,0,Cukup mengganggu,Pernah mencari informasi,8,Ringan
+R248,2026-07-10 19:54:18,21,Perempuan,Belum bekerja,Lebih dari 7 jam,Kurang baik,2,3,3,3,1,3,3,Cukup mengganggu,Pernah berkonsultasi,18,Berat
+R249,2026-07-10 19:58:26,29,Perempuan,Belum bekerja,2–4 jam,Baik,3,3,3,3,0,3,3,Tidak sama sekali,Tidak pernah,18,Berat
+R250,2026-07-10 19:58:47,19,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,1,1,2,1,1,2,Cukup mengganggu,Tidak pernah,9,Ringan
+R251,2026-07-10 20:03:00,18,Tidak ingin menyebutkan,Bekerja,2–4 jam,Cukup,1,1,1,0,0,3,1,Sedikit,Tidak pernah,7,Ringan
+R252,2026-07-10 20:04:31,23,Laki-laki,Bekerja,2–4 jam,Cukup,0,0,1,1,0,1,0,Tidak sama sekali,Tidak pernah,3,Minimal
+R253,2026-07-10 20:09:52,17,Laki-laki,Pelajar,2–4 jam,Cukup,1,1,3,0,0,1,1,Sedikit,Pernah mencari informasi,7,Ringan
+R254,2026-07-10 20:13:13,23,Perempuan,Bekerja,2–4 jam,Kurang baik,1,1,2,1,0,2,1,Tidak sama sekali,Pernah mencari informasi,8,Ringan
+R255,2026-07-10 20:14:38,24,Perempuan,Bekerja,2–4 jam,Baik,0,0,1,1,1,1,2,Sedikit,Tidak pernah,6,Ringan
+R256,2026-07-10 20:17:43,25,Perempuan,Bekerja,2–4 jam,Cukup,2,2,3,3,1,2,3,Cukup mengganggu,Pernah mencari informasi,16,Berat
+R257,2026-07-10 20:19:49,23,Perempuan,Bekerja,2–4 jam,Kurang baik,1,1,3,2,1,1,2,Sedikit,Tidak pernah,11,Sedang
+R258,2026-07-10 20:21:35,19,Perempuan,Belum bekerja,2–4 jam,Buruk,3,2,2,3,1,1,3,Cukup mengganggu,Pernah mencari informasi,15,Berat
+R259,2026-07-10 20:29:10,26,Perempuan,Bekerja,Lebih dari 7 jam,Baik,0,0,1,1,1,1,1,Cukup mengganggu,Pernah mencari informasi,5,Ringan
+R260,2026-07-10 20:30:54,27,Laki-laki,Bekerja,Lebih dari 7 jam,Baik,1,0,1,1,0,3,0,Sedikit,Tidak pernah,6,Ringan
+R261,2026-07-10 20:31:17,17,Perempuan,Pelajar,2–4 jam,Kurang baik,0,1,0,0,1,1,1,Tidak sama sekali,Pernah mencari informasi,4,Minimal
+R262,2026-07-10 20:40:22,22,Laki-laki,Bekerja,Lebih dari 7 jam,Kurang baik,1,1,2,1,1,2,2,Sedikit,Tidak pernah,10,Sedang
+R263,2026-07-10 20:41:38,17,Laki-laki,Pelajar,2–4 jam,Cukup,3,2,2,1,1,2,2,Sangat mengganggu,Tidak pernah,13,Sedang
+R264,2026-07-10 20:41:48,29,Perempuan,Belum bekerja,5–7 jam,Kurang baik,0,0,0,1,1,1,1,Sedikit,Pernah mencari informasi,4,Minimal
+R265,2026-07-10 20:43:59,29,Perempuan,Bekerja,5–7 jam,Cukup,1,0,0,1,0,1,1,Tidak sama sekali,Pernah mencari informasi,4,Minimal
+R266,2026-07-10 20:45:22,18,Laki-laki,Pelajar,Kurang dari 2 jam,Cukup,1,1,3,2,1,1,3,Sedikit,Tidak pernah,12,Sedang
+R267,2026-07-10 20:45:34,29,Perempuan,Belum bekerja,Lebih dari 7 jam,Kurang baik,2,3,3,2,1,3,3,Sangat mengganggu,Tidak pernah,17,Berat
+R268,2026-07-10 20:49:00,22,Perempuan,Bekerja,5–7 jam,Kurang baik,1,3,3,2,2,2,3,Cukup mengganggu,Pernah mencari informasi,16,Berat
+R269,2026-07-10 21:01:27,18,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,1,3,2,0,2,3,Tidak sama sekali,Tidak pernah,12,Sedang
+R270,2026-07-10 21:01:55,27,Perempuan,Bekerja,2–4 jam,Cukup,1,0,1,0,0,3,0,Sedikit,Tidak pernah,5,Ringan
+R271,2026-07-10 21:04:07,18,Laki-laki,Bekerja,5–7 jam,Cukup,3,1,3,1,1,1,0,Sedikit,Tidak pernah,10,Sedang
+R272,2026-07-10 21:04:36,21,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,3,3,2,1,1,2,2,Cukup mengganggu,Pernah mencari informasi,14,Sedang
+R273,2026-07-10 21:07:21,21,Perempuan,Bekerja,2–4 jam,Baik,1,1,3,1,0,1,1,Tidak sama sekali,Tidak pernah,8,Ringan
+R274,2026-07-10 21:08:37,26,Laki-laki,Bekerja,2–4 jam,Cukup,1,0,1,1,0,0,1,Sedikit,Pernah mencari informasi,4,Minimal
+R275,2026-07-10 21:10:19,17,Laki-laki,Pelajar,5–7 jam,Cukup,1,0,0,0,0,0,1,Tidak sama sekali,Pernah mencari informasi,2,Minimal
+R276,2026-07-10 21:10:41,17,Laki-laki,Pelajar,5–7 jam,Kurang baik,2,1,3,1,1,0,1,Sedikit,Pernah mencari informasi,9,Ringan
+R277,2026-07-10 21:11:41,29,Laki-laki,Bekerja,2–4 jam,Baik,0,2,2,0,0,2,2,Sedikit,Tidak pernah,8,Ringan
+R278,2026-07-10 21:12:07,28,Perempuan,Bekerja,2–4 jam,Kurang baik,1,2,2,3,2,3,2,Sangat mengganggu,Tidak pernah,15,Berat
+R279,2026-07-10 21:13:10,23,Perempuan,Bekerja,2–4 jam,Cukup,1,0,1,1,0,1,0,Tidak sama sekali,Pernah mencari informasi,4,Minimal
+R280,2026-07-10 21:16:01,19,Laki-laki,Bekerja,2–4 jam,Cukup,1,1,2,1,0,1,1,Sedikit,Pernah mencari informasi,7,Ringan
+R281,2026-07-10 21:16:59,21,Laki-laki,Mahasiswa,5–7 jam,Baik,1,0,1,1,1,1,1,Cukup mengganggu,Pernah mencari informasi,6,Ringan
+R282,2026-07-10 21:20:55,18,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,2,2,1,1,1,1,Cukup mengganggu,Tidak pernah,9,Ringan
+R283,2026-07-10 21:24:29,17,Laki-laki,Pelajar,Lebih dari 7 jam,Baik,1,1,1,1,1,1,1,Cukup mengganggu,Tidak pernah,7,Ringan
+R284,2026-07-10 21:24:51,19,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,1,0,0,0,0,0,1,Tidak sama sekali,Pernah mencari informasi,2,Minimal
+R285,2026-07-10 21:27:17,28,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,1,1,1,3,1,1,2,Sangat mengganggu,Pernah berkonsultasi,10,Sedang
+R286,2026-07-10 21:28:14,18,Laki-laki,Pelajar,2–4 jam,Cukup,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,0,Minimal
+R287,2026-07-10 21:31:40,21,Laki-laki,Mahasiswa,2–4 jam,Cukup,1,1,3,3,3,3,3,Sangat mengganggu,Tidak pernah,17,Berat
+R288,2026-07-10 21:32:27,25,Perempuan,Mahasiswa,2–4 jam,Baik,1,3,3,1,0,0,0,Tidak sama sekali,Tidak pernah,8,Ringan
+R289,2026-07-10 21:34:05,18,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,2,3,2,1,3,1,2,Cukup mengganggu,Pernah mencari informasi,14,Sedang
+R290,2026-07-10 21:36:10,17,Laki-laki,Pelajar,2–4 jam,Kurang baik,1,1,2,1,1,1,2,Cukup mengganggu,Tidak pernah,9,Ringan
+R291,2026-07-10 21:38:18,27,Perempuan,Belum bekerja,2–4 jam,Kurang baik,1,1,3,3,1,3,2,Sedikit,Pernah mencari informasi,14,Sedang
+R292,2026-07-10 21:39:20,23,Laki-laki,Bekerja,5–7 jam,Kurang baik,0,0,2,1,2,1,2,Sedikit,Tidak pernah,8,Ringan
+R293,2026-07-10 21:42:53,19,Perempuan,Pelajar,5–7 jam,Kurang baik,2,1,3,2,2,3,2,Sangat mengganggu,Pernah berkonsultasi,15,Berat
+R294,2026-07-10 21:43:29,18,Perempuan,Pelajar,2–4 jam,Cukup,1,3,3,1,0,3,3,Sedikit,Tidak pernah,14,Sedang
+R295,2026-07-10 21:44:16,18,Laki-laki,Belum bekerja,2–4 jam,Buruk,1,1,3,2,1,3,3,Sangat mengganggu,Tidak pernah,14,Sedang
+R296,2026-07-10 21:45:38,23,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,0,2,2,2,1,1,Cukup mengganggu,Pernah mencari informasi,9,Ringan
+R297,2026-07-10 21:54:09,29,Tidak ingin menyebutkan,Bekerja,5–7 jam,Cukup,1,2,2,1,1,1,1,Sedikit,Pernah mencari informasi,9,Ringan
+R298,2026-07-10 21:59:44,21,Perempuan,Pelajar,Kurang dari 2 jam,Baik,1,1,1,1,0,0,0,Sedikit,Tidak pernah,4,Minimal
+R299,2026-07-10 22:01:55,19,Perempuan,Mahasiswa,5–7 jam,Baik,1,1,1,2,0,3,3,Sedikit,Pernah mencari informasi,11,Sedang
+R300,2026-07-10 22:05:47,22,Laki-laki,Mahasiswa,2–4 jam,Baik,1,1,1,1,0,1,1,Tidak sama sekali,Tidak pernah,6,Ringan
+R301,2026-07-10 22:06:18,23,Perempuan,Bekerja,5–7 jam,Baik,1,2,3,3,2,3,3,Cukup mengganggu,Pernah berkonsultasi,17,Berat
+R302,2026-07-10 22:14:37,18,Perempuan,Pelajar,Lebih dari 7 jam,Kurang baik,1,0,0,1,1,0,0,Tidak sama sekali,Tidak pernah,3,Minimal
+R303,2026-07-10 22:17:38,22,Perempuan,Mahasiswa,2–4 jam,Baik,0,0,1,0,0,0,0,Tidak sama sekali,Tidak pernah,1,Minimal
+R304,2026-07-10 22:25:17,28,Perempuan,Belum bekerja,2–4 jam,Cukup,1,1,1,1,0,3,1,Sedikit,Tidak pernah,8,Ringan
+R305,2026-07-10 22:28:26,22,Perempuan,Mahasiswa,2–4 jam,Kurang baik,1,1,3,1,2,2,2,Sangat mengganggu,Pernah mencari informasi,12,Sedang
+R306,2026-07-10 22:33:00,20,Perempuan,Mahasiswa,5–7 jam,Cukup,1,2,1,2,2,1,1,Cukup mengganggu,Pernah mencari informasi,10,Sedang
+R307,2026-07-10 22:33:14,19,Perempuan,Mahasiswa,5–7 jam,Baik,0,0,1,0,0,3,1,Tidak sama sekali,Tidak pernah,5,Ringan
+R308,2026-07-10 22:36:50,19,Laki-laki,Belum bekerja,Lebih dari 7 jam,Baik,1,0,1,0,1,0,1,Sedikit,Pernah mencari informasi,4,Minimal
+R309,2026-07-10 22:38:47,23,Tidak ingin menyebutkan,Pelajar,5–7 jam,Kurang baik,1,1,1,1,1,1,1,Sedikit,Pernah mencari informasi,7,Ringan
+R310,2026-07-10 22:40:28,26,Perempuan,Bekerja,2–4 jam,Kurang baik,1,1,1,1,1,2,1,Sedikit,Pernah mencari informasi,8,Ringan
+R311,2026-07-10 22:43:15,22,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,1,1,3,1,1,3,Cukup mengganggu,Pernah mencari informasi,11,Sedang
+R312,2026-07-10 22:45:42,17,Perempuan,Pelajar,5–7 jam,Kurang baik,1,0,3,1,0,2,2,Sedikit,Tidak pernah,9,Ringan
+R313,2026-07-10 22:49:44,25,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,1,1,1,3,2,3,3,Sedikit,Pernah mencari informasi,14,Sedang
+R314,2026-07-10 22:53:22,21,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,1,3,3,3,3,3,Cukup mengganggu,Pernah mencari informasi,17,Berat
+R315,2026-07-10 22:53:54,18,Laki-laki,Bekerja,Lebih dari 7 jam,Cukup,1,1,1,1,1,0,1,Sedikit,Tidak pernah,6,Ringan
+R316,2026-07-10 23:00:19,20,Laki-laki,Bekerja,2–4 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,0,Minimal
+R317,2026-07-10 23:01:11,19,Perempuan,Mahasiswa,5–7 jam,Buruk,0,0,1,0,0,1,1,Tidak sama sekali,Tidak pernah,3,Minimal
+R318,2026-07-10 23:04:24,28,Perempuan,Belum bekerja,Kurang dari 2 jam,Cukup,1,0,1,0,0,1,1,Tidak sama sekali,Tidak pernah,4,Minimal
+R319,2026-07-10 23:05:00,21,Laki-laki,Bekerja,Kurang dari 2 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,0,Minimal
+R320,2026-07-10 23:10:25,18,Laki-laki,Belum bekerja,Lebih dari 7 jam,Cukup,0,1,1,1,0,1,1,Tidak sama sekali,Pernah mencari informasi,5,Ringan
+R321,2026-07-10 23:10:59,24,Laki-laki,Belum bekerja,Lebih dari 7 jam,Kurang baik,1,1,1,2,1,1,1,Cukup mengganggu,Pernah mencari informasi,8,Ringan
+R322,2026-07-10 23:15:44,23,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,2,3,3,2,1,1,3,Cukup mengganggu,Pernah mencari informasi,15,Berat
+R323,2026-07-10 23:18:55,27,Perempuan,Bekerja,5–7 jam,Kurang baik,1,3,3,1,0,1,1,Sedikit,Tidak pernah,10,Sedang
+R324,2026-07-10 23:23:39,22,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,3,3,3,3,2,3,3,Sangat mengganggu,Pernah berkonsultasi,20,Berat
+R325,2026-07-10 23:25:19,20,Laki-laki,Mahasiswa,5–7 jam,Cukup,2,2,3,2,1,1,3,Cukup mengganggu,Pernah mencari informasi,14,Sedang
+R326,2026-07-10 23:26:07,24,Perempuan,Belum bekerja,5–7 jam,Cukup,1,1,0,1,0,1,1,Cukup mengganggu,Pernah mencari informasi,5,Ringan
+R327,2026-07-10 23:27:18,21,Laki-laki,Bekerja,Lebih dari 7 jam,Kurang baik,1,0,0,1,0,0,0,Sedikit,Tidak pernah,2,Minimal
+R328,2026-07-10 23:28:26,23,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,2,3,3,3,3,1,1,Sangat mengganggu,Sedang menjalani konsultasi,16,Berat
+R329,2026-07-10 23:30:56,29,Laki-laki,Belum bekerja,Lebih dari 7 jam,Cukup,1,1,1,1,1,1,1,Sedikit,Tidak pernah,7,Ringan
+R330,2026-07-10 23:37:07,21,Perempuan,Belum bekerja,Kurang dari 2 jam,Cukup,1,1,1,1,1,1,1,Sedikit,Tidak pernah,7,Ringan
+R331,2026-07-10 23:45:13,25,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,1,2,3,1,1,1,3,Sedikit,Pernah mencari informasi,12,Sedang
+R332,2026-07-10 23:45:58,28,Laki-laki,Bekerja,2–4 jam,Kurang baik,3,1,1,1,1,1,1,Sedikit,Tidak pernah,9,Ringan
+R333,2026-07-10 23:51:21,28,Laki-laki,Bekerja,2–4 jam,Kurang baik,2,1,2,1,1,1,3,Cukup mengganggu,Pernah mencari informasi,11,Sedang
+R334,2026-07-10 23:52:22,17,Perempuan,Pelajar,5–7 jam,Kurang baik,1,1,2,1,1,2,2,Sedikit,Pernah mencari informasi,10,Sedang
+R335,2026-07-10 23:54:26,26,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,1,1,2,1,0,1,0,Sedikit,Pernah mencari informasi,6,Ringan
+R336,2026-07-10 23:59:33,25,Perempuan,Belum bekerja,Lebih dari 7 jam,Baik,0,1,1,0,0,0,1,Tidak sama sekali,Tidak pernah,3,Minimal
+R337,2026-07-10 23:59:32,28,Laki-laki,Bekerja,Lebih dari 7 jam,Baik,0,0,0,1,1,0,0,Tidak sama sekali,Pernah berkonsultasi,2,Minimal
+R338,2026-07-11 00:02:17,18,Laki-laki,Belum bekerja,2–4 jam,Kurang baik,1,2,1,1,2,1,3,Cukup mengganggu,Tidak pernah,11,Sedang
+R339,2026-07-11 00:07:17,19,Perempuan,Bekerja,5–7 jam,Kurang baik,2,2,2,2,2,2,2,Cukup mengganggu,Pernah mencari informasi,14,Sedang
+R340,2026-07-11 00:08:46,17,Laki-laki,Pelajar,2–4 jam,Baik,1,1,0,1,1,1,1,Sedikit,Tidak pernah,6,Ringan
+R341,2026-07-11 00:11:53,20,Laki-laki,Belum bekerja,2–4 jam,Kurang baik,1,0,1,0,0,0,1,Tidak sama sekali,Tidak pernah,3,Minimal
+R342,2026-07-11 00:13:52,20,Laki-laki,Belum bekerja,2–4 jam,Kurang baik,1,0,1,0,0,0,1,Tidak sama sekali,Tidak pernah,3,Minimal
+R343,2026-07-11 00:17:36,21,Perempuan,Mahasiswa,5–7 jam,Buruk,3,1,1,1,3,3,3,Cukup mengganggu,Tidak pernah,15,Berat
+R344,2026-07-11 00:18:26,18,Laki-laki,Pelajar,5–7 jam,Cukup,1,0,2,0,0,1,0,Sedikit,Pernah mencari informasi,4,Minimal
+R345,2026-07-11 00:23:43,18,Perempuan,Mahasiswa,2–4 jam,Kurang baik,1,1,1,1,1,1,1,Sedikit,Pernah mencari informasi,7,Ringan
+R346,2026-07-11 00:23:52,22,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,2,2,3,1,1,3,1,Cukup mengganggu,Pernah mencari informasi,13,Sedang
+R347,2026-07-11 00:24:25,21,Laki-laki,Mahasiswa,2–4 jam,Kurang baik,1,1,3,2,3,1,2,Cukup mengganggu,Tidak pernah,13,Sedang
+R348,2026-07-11 00:27:28,18,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,3,3,3,2,3,3,3,Sangat mengganggu,Pernah mencari informasi,20,Berat
+R349,2026-07-11 00:36:40,29,Perempuan,Bekerja,Lebih dari 7 jam,Buruk,1,1,3,3,1,3,3,Sangat mengganggu,Pernah mencari informasi,15,Berat
+R350,2026-07-11 00:41:40,23,Laki-laki,Bekerja,5–7 jam,Baik,1,1,1,1,1,1,1,Sedikit,Tidak pernah,7,Ringan
+R351,2026-07-11 00:46:23,24,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,2,3,3,2,1,1,2,Sangat mengganggu,Pernah mencari informasi,14,Sedang
+R352,2026-07-11 00:49:56,28,Perempuan,Belum bekerja,Kurang dari 2 jam,Buruk,1,1,1,1,3,3,3,Cukup mengganggu,Tidak pernah,13,Sedang
+R353,2026-07-11 00:50:12,26,Laki-laki,Bekerja,2–4 jam,Kurang baik,1,1,2,1,1,2,1,Cukup mengganggu,Pernah mencari informasi,9,Ringan
+R354,2026-07-11 00:50:35,22,Laki-laki,Bekerja,2–4 jam,Buruk,1,3,3,1,1,1,2,Sedikit,Tidak pernah,12,Sedang
+R355,2026-07-11 00:53:54,20,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,2,1,2,3,2,0,3,Cukup mengganggu,Pernah mencari informasi,13,Sedang
+R356,2026-07-11 00:56:31,17,Tidak ingin menyebutkan,Pelajar,Lebih dari 7 jam,Kurang baik,0,0,1,0,1,1,0,Tidak sama sekali,Tidak pernah,3,Minimal
+R357,2026-07-11 01:04:33,28,Laki-laki,Belum bekerja,Lebih dari 7 jam,Kurang baik,3,3,3,3,3,1,1,Sangat mengganggu,Tidak pernah,17,Berat
+R358,2026-07-11 01:12:07,23,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,0,3,1,1,3,1,Cukup mengganggu,Tidak pernah,10,Sedang
+R359,2026-07-11 01:18:25,20,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,2,1,1,2,2,Cukup mengganggu,Pernah mencari informasi,10,Sedang
+R360,2026-07-11 01:26:56,19,Perempuan,Mahasiswa,2–4 jam,Kurang baik,1,0,1,0,1,1,1,Cukup mengganggu,Pernah mencari informasi,5,Ringan
+R361,2026-07-11 01:41:40,29,Laki-laki,Bekerja,Lebih dari 7 jam,Baik,0,0,0,0,0,1,0,Cukup mengganggu,Tidak pernah,1,Minimal
+R362,2026-07-11 01:43:07,21,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,0,1,0,0,1,3,Tidak sama sekali,Pernah mencari informasi,6,Ringan
+R363,2026-07-11 02:16:17,27,Laki-laki,Bekerja,5–7 jam,Kurang baik,3,2,3,2,2,2,3,Sangat mengganggu,Pernah mencari informasi,17,Berat
+R364,2026-07-11 02:18:30,20,Tidak ingin menyebutkan,Mahasiswa,Lebih dari 7 jam,Buruk,1,1,3,2,2,1,2,Cukup mengganggu,Pernah mencari informasi,12,Sedang
+R365,2026-07-11 02:23:11,29,Perempuan,Belum bekerja,2–4 jam,Baik,1,1,1,1,0,0,1,Sedikit,Tidak pernah,5,Ringan
+R366,2026-07-11 02:24:03,21,Laki-laki,Mahasiswa,Lebih dari 7 jam,Buruk,1,3,2,3,1,2,2,Sedikit,Tidak pernah,14,Sedang
+R367,2026-07-11 02:34:54,25,Perempuan,Belum bekerja,2–4 jam,Cukup,1,1,3,3,1,1,0,Cukup mengganggu,Tidak pernah,10,Sedang
+R368,2026-07-11 02:42:30,18,Laki-laki,Pelajar,Kurang dari 2 jam,Kurang baik,0,0,0,0,0,1,1,Tidak sama sekali,Tidak pernah,2,Minimal
+R369,2026-07-11 02:55:29,19,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,3,1,1,3,1,1,1,Sedikit,Pernah mencari informasi,11,Sedang
+R370,2026-07-11 03:16:58,22,Perempuan,Belum bekerja,2–4 jam,Baik,0,0,1,0,1,0,0,Sedikit,Tidak pernah,2,Minimal
+R371,2026-07-11 03:25:42,19,Laki-laki,Pelajar,Kurang dari 2 jam,Kurang baik,3,1,3,3,3,3,1,Sedikit,Pernah mencari informasi,17,Berat
+R372,2026-07-11 03:29:21,20,Laki-laki,Pelajar,2–4 jam,Cukup,1,1,2,0,0,1,3,Sedikit,Pernah berkonsultasi,8,Ringan
+R373,2026-07-11 03:35:52,27,Laki-laki,Bekerja,2–4 jam,Kurang baik,1,1,1,1,1,1,1,Cukup mengganggu,Tidak pernah,7,Ringan
+R374,2026-07-11 03:38:58,18,Laki-laki,Bekerja,2–4 jam,Cukup,1,1,1,1,0,1,1,Cukup mengganggu,Pernah mencari informasi,6,Ringan
+R375,2026-07-11 03:43:22,26,Perempuan,Bekerja,5–7 jam,Cukup,2,2,2,2,2,2,2,Sedikit,Pernah mencari informasi,14,Sedang
+R376,2026-07-11 03:48:17,24,Perempuan,Belum bekerja,2–4 jam,Cukup,1,1,1,3,3,1,3,Sangat mengganggu,Pernah mencari informasi,13,Sedang
+R377,2026-07-11 03:53:03,17,Laki-laki,Pelajar,2–4 jam,Baik,0,1,1,1,0,0,0,Tidak sama sekali,Tidak pernah,3,Minimal
+R378,2026-07-11 04:09:41,22,Laki-laki,Belum bekerja,5–7 jam,Cukup,1,0,1,1,1,0,1,Tidak sama sekali,Tidak pernah,5,Ringan
+R379,2026-07-11 04:25:14,18,Laki-laki,Belum bekerja,5–7 jam,Buruk,0,0,0,1,0,3,1,Sedikit,Tidak pernah,5,Ringan
+R380,2026-07-11 04:32:24,18,Perempuan,Bekerja,2–4 jam,Cukup,1,0,3,0,0,1,1,Cukup mengganggu,Pernah mencari informasi,6,Ringan
+R381,2026-07-11 05:02:28,28,Perempuan,Bekerja,2–4 jam,Kurang baik,1,1,3,2,2,3,3,Cukup mengganggu,Pernah berkonsultasi,15,Berat
+R382,2026-07-11 05:12:14,22,Laki-laki,Belum bekerja,Lebih dari 7 jam,Cukup,1,1,1,1,0,1,0,Sedikit,Tidak pernah,5,Ringan
+R383,2026-07-11 05:14:57,29,Laki-laki,Bekerja,5–7 jam,Baik,1,0,1,1,0,1,1,Sedikit,Tidak pernah,5,Ringan
+R384,2026-07-11 05:20:54,18,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,1,1,1,1,0,0,1,Cukup mengganggu,Pernah mencari informasi,5,Ringan
+R385,2026-07-11 05:34:41,29,Perempuan,Bekerja,2–4 jam,Kurang baik,2,2,3,2,1,3,2,Sedikit,Tidak pernah,15,Berat
+R386,2026-07-11 05:47:06,19,Perempuan,Mahasiswa,5–7 jam,Baik,3,3,3,3,3,2,3,Cukup mengganggu,Pernah mencari informasi,20,Berat
+R387,2026-07-11 05:51:09,26,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,3,3,3,3,2,3,3,Sangat mengganggu,Pernah mencari informasi,20,Berat
+R388,2026-07-11 05:57:10,29,Laki-laki,Bekerja,2–4 jam,Baik,1,1,1,1,0,1,1,Sedikit,Tidak pernah,6,Ringan
+R389,2026-07-11 06:04:02,25,Laki-laki,Belum bekerja,2–4 jam,Baik,0,0,1,0,0,1,1,Sedikit,Pernah mencari informasi,3,Minimal
+R390,2026-07-11 06:09:01,27,Perempuan,Bekerja,5–7 jam,Cukup,1,1,3,1,0,2,1,Sedikit,Pernah mencari informasi,9,Ringan
+R391,2026-07-11 06:12:28,24,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,1,1,3,1,2,1,3,Sedikit,Pernah mencari informasi,12,Sedang
+R392,2026-07-11 06:13:16,24,Laki-laki,Bekerja,5–7 jam,Cukup,1,1,1,0,0,1,1,Sedikit,Tidak pernah,5,Ringan
+R393,2026-07-11 06:15:09,23,Perempuan,Belum bekerja,5–7 jam,Cukup,1,3,1,1,2,1,3,Cukup mengganggu,Pernah mencari informasi,12,Sedang
+R394,2026-07-11 06:18:57,18,Perempuan,Mahasiswa,5–7 jam,Baik,0,0,3,0,0,0,1,Sedikit,Pernah mencari informasi,4,Minimal
+R395,2026-07-11 06:34:41,28,Perempuan,Bekerja,5–7 jam,Kurang baik,1,1,1,1,0,1,1,Sedikit,Pernah mencari informasi,6,Ringan
+R396,2026-07-11 06:42:42,24,Perempuan,Belum bekerja,Lebih dari 7 jam,Kurang baik,1,3,3,1,1,3,3,Cukup mengganggu,Pernah berkonsultasi,15,Berat
+R397,2026-07-11 06:53:43,29,Perempuan,Bekerja,5–7 jam,Cukup,1,1,2,2,2,1,1,Sedikit,Pernah mencari informasi,10,Sedang
+R398,2026-07-11 06:56:04,24,Laki-laki,Belum bekerja,Kurang dari 2 jam,Kurang baik,3,3,3,3,2,3,3,Sangat mengganggu,Tidak pernah,20,Berat
+R399,2026-07-11 06:59:52,18,Perempuan,Mahasiswa,2–4 jam,Cukup,1,1,1,1,0,1,1,Sedikit,Pernah mencari informasi,6,Ringan
+R400,2026-07-11 07:02:54,20,Perempuan,Mahasiswa,2–4 jam,Cukup,1,1,1,1,1,2,3,Cukup mengganggu,Tidak pernah,10,Sedang
+R401,2026-07-11 07:14:50,25,Laki-laki,Bekerja,2–4 jam,Baik,1,0,1,0,1,1,1,Sedikit,Tidak pernah,5,Ringan
+R402,2026-07-11 07:14:57,26,Laki-laki,Belum bekerja,5–7 jam,Kurang baik,2,1,2,2,0,1,2,Sedikit,Tidak pernah,10,Sedang
+R403,2026-07-11 07:15:04,25,Laki-laki,Belum bekerja,2–4 jam,Cukup,1,1,1,1,1,1,2,Tidak sama sekali,Pernah mencari informasi,8,Ringan
+R404,2026-07-11 07:18:48,18,Perempuan,Pelajar,5–7 jam,Cukup,1,1,1,1,0,0,1,Sedikit,Pernah mencari informasi,5,Ringan
+R405,2026-07-11 07:19:00,18,Laki-laki,Belum bekerja,5–7 jam,Cukup,0,1,1,2,0,2,1,Sedikit,Pernah mencari informasi,7,Ringan
+R406,2026-07-11 07:24:19,18,Perempuan,Pelajar,5–7 jam,Cukup,2,2,3,1,1,1,1,Sedikit,Pernah berkonsultasi,11,Sedang
+R407,2026-07-11 07:36:48,28,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,0,0,1,1,0,0,0,Tidak sama sekali,Pernah mencari informasi,2,Minimal
+R408,2026-07-11 07:37:54,19,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,1,2,1,0,1,2,Cukup mengganggu,Pernah mencari informasi,8,Ringan
+R409,2026-07-11 07:38:02,21,Perempuan,Bekerja,2–4 jam,Cukup,1,1,2,2,1,1,2,Cukup mengganggu,Pernah mencari informasi,10,Sedang
+R410,2026-07-11 07:38:41,25,Laki-laki,Bekerja,Lebih dari 7 jam,Kurang baik,1,1,1,2,1,2,1,Sedikit,Tidak pernah,9,Ringan
+R411,2026-07-11 07:40:59,20,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,1,1,1,2,1,1,1,Cukup mengganggu,Tidak pernah,8,Ringan
+R412,2026-07-11 07:41:59,23,Perempuan,Belum bekerja,5–7 jam,Kurang baik,1,1,3,1,0,2,3,Sedikit,Tidak pernah,11,Sedang
+R413,2026-07-11 07:44:14,18,Laki-laki,Mahasiswa,2–4 jam,Baik,1,0,1,1,0,1,1,Tidak sama sekali,Tidak pernah,5,Ringan
+R414,2026-07-11 07:45:10,19,Perempuan,Pelajar,Lebih dari 7 jam,Cukup,0,0,1,1,0,1,1,Tidak sama sekali,Tidak pernah,4,Minimal
+R415,2026-07-11 07:48:47,22,Laki-laki,Bekerja,Lebih dari 7 jam,Kurang baik,3,2,2,1,0,3,2,Sangat mengganggu,Pernah mencari informasi,13,Sedang
+R416,2026-07-11 07:51:06,20,Perempuan,Mahasiswa,2–4 jam,Kurang baik,1,1,3,3,3,3,1,Cukup mengganggu,Tidak pernah,15,Berat
+R417,2026-07-11 07:52:57,20,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,2,1,0,1,1,Cukup mengganggu,Pernah mencari informasi,7,Ringan
+R418,2026-07-11 07:57:52,25,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,1,0,1,1,1,3,3,Cukup mengganggu,Pernah mencari informasi,10,Sedang
+R419,2026-07-11 07:58:30,27,Perempuan,Belum bekerja,5–7 jam,Cukup,1,0,1,1,0,3,2,Sedikit,Tidak pernah,8,Ringan
+R420,2026-07-11 07:59:01,19,Perempuan,Mahasiswa,5–7 jam,Baik,1,2,3,2,0,1,2,Sedikit,Pernah mencari informasi,11,Sedang
+R421,2026-07-11 08:12:05,20,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,1,1,1,1,0,Cukup mengganggu,Pernah berkonsultasi,6,Ringan
+R422,2026-07-11 08:14:08,23,Perempuan,Belum bekerja,5–7 jam,Kurang baik,1,0,1,0,0,1,1,Tidak sama sekali,Tidak pernah,4,Minimal
+R423,2026-07-11 08:22:38,17,Perempuan,Pelajar,2–4 jam,Cukup,1,0,3,1,0,0,1,Sedikit,Tidak pernah,6,Ringan
+R424,2026-07-11 08:23:26,18,Laki-laki,Pelajar,5–7 jam,Cukup,1,1,1,3,0,0,0,Tidak sama sekali,Pernah mencari informasi,6,Ringan
+R425,2026-07-11 08:25:26,17,Perempuan,Pelajar,5–7 jam,Kurang baik,1,1,2,1,1,1,2,Sedikit,Tidak pernah,9,Ringan
+R426,2026-07-11 08:25:34,19,Laki-laki,Pelajar,2–4 jam,Cukup,2,2,3,2,0,3,3,Cukup mengganggu,Pernah mencari informasi,15,Berat
+R427,2026-07-11 08:26:17,29,Perempuan,Bekerja,2–4 jam,Kurang baik,3,3,3,3,3,3,3,Sangat mengganggu,Sedang menjalani konsultasi,21,Berat
+R428,2026-07-11 08:29:49,26,Laki-laki,Bekerja,2–4 jam,Cukup,3,3,3,3,3,1,3,Sangat mengganggu,Pernah mencari informasi,19,Berat
+R429,2026-07-11 08:38:49,22,Laki-laki,Bekerja,Lebih dari 7 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,0,Minimal
+R430,2026-07-11 08:40:18,27,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,2,2,2,1,2,2,2,Cukup mengganggu,Pernah mencari informasi,13,Sedang
+R431,2026-07-11 08:41:31,22,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,1,2,3,1,1,3,3,Cukup mengganggu,Tidak pernah,14,Sedang
+R432,2026-07-11 08:42:00,22,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,1,1,1,1,3,3,3,Sedikit,Pernah mencari informasi,13,Sedang
+R433,2026-07-11 08:42:19,17,Perempuan,Pelajar,5–7 jam,Kurang baik,1,0,1,1,1,1,1,Tidak sama sekali,Tidak pernah,6,Ringan
+R434,2026-07-11 08:43:12,17,Laki-laki,Pelajar,Lebih dari 7 jam,Baik,1,1,1,1,0,1,2,Sedikit,Pernah mencari informasi,7,Ringan
+R435,2026-07-11 08:45:06,24,Perempuan,Bekerja,2–4 jam,Kurang baik,1,3,3,3,1,3,3,Cukup mengganggu,Pernah mencari informasi,17,Berat
+R436,2026-07-11 08:45:27,17,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,1,1,1,0,1,1,Tidak sama sekali,Tidak pernah,6,Ringan
+R437,2026-07-11 08:45:30,24,Perempuan,Bekerja,2–4 jam,Baik,1,1,2,1,1,1,1,Sedikit,Pernah mencari informasi,8,Ringan
+R438,2026-07-11 08:46:11,17,Perempuan,Pelajar,5–7 jam,Cukup,2,1,3,1,1,2,2,Cukup mengganggu,Tidak pernah,12,Sedang
+R439,2026-07-11 08:46:50,17,Perempuan,Pelajar,5–7 jam,Cukup,1,0,0,0,1,1,0,Tidak sama sekali,Tidak pernah,3,Minimal
+R440,2026-07-11 08:48:16,23,Laki-laki,Bekerja,5–7 jam,Kurang baik,1,3,1,2,1,2,3,Cukup mengganggu,Pernah mencari informasi,13,Sedang
+R441,2026-07-11 08:49:21,20,Perempuan,Bekerja,5–7 jam,Cukup,1,2,2,1,0,3,0,Sedikit,Pernah mencari informasi,9,Ringan
+R442,2026-07-11 08:51:28,27,Perempuan,Belum bekerja,2–4 jam,Cukup,0,1,1,1,0,1,0,Tidak sama sekali,Pernah mencari informasi,4,Minimal
+R443,2026-07-11 08:54:26,18,Laki-laki,Belum bekerja,2–4 jam,Baik,1,0,1,1,1,1,0,Tidak sama sekali,Tidak pernah,5,Ringan
+R444,2026-07-11 08:54:50,18,Perempuan,Mahasiswa,5–7 jam,Kurang baik,3,1,3,1,1,3,3,Sangat mengganggu,Tidak pernah,15,Berat
+R445,2026-07-11 09:00:35,18,Perempuan,Pelajar,Lebih dari 7 jam,Cukup,1,2,3,1,1,2,3,Sangat mengganggu,Tidak pernah,13,Sedang
+R446,2026-07-11 09:01:39,18,Perempuan,Pelajar,Lebih dari 7 jam,Kurang baik,1,1,1,1,0,2,1,Cukup mengganggu,Tidak pernah,7,Ringan
+R447,2026-07-11 09:04:06,29,Laki-laki,Bekerja,2–4 jam,Cukup,0,1,0,1,0,1,1,Sedikit,Pernah mencari informasi,4,Minimal
+R448,2026-07-11 09:06:19,26,Perempuan,Belum bekerja,Lebih dari 7 jam,Cukup,1,0,1,3,1,3,3,Sangat mengganggu,Tidak pernah,12,Sedang
+R449,2026-07-11 09:09:54,28,Laki-laki,Bekerja,2–4 jam,Cukup,1,1,1,1,0,0,1,Tidak sama sekali,Tidak pernah,5,Ringan
+R450,2026-07-11 09:18:30,25,Laki-laki,Mahasiswa,2–4 jam,Baik,1,1,2,2,3,3,3,Sangat mengganggu,Sedang menjalani konsultasi,15,Berat
+R451,2026-07-11 09:24:21,20,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,0,1,0,0,1,0,Sedikit,Tidak pernah,3,Minimal
+R452,2026-07-11 09:25:18,19,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,1,1,1,0,1,1,Cukup mengganggu,Tidak pernah,6,Ringan
+R453,2026-07-11 09:30:44,22,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,1,3,2,1,1,3,Sangat mengganggu,Tidak pernah,12,Sedang
+R454,2026-07-11 09:31:26,19,Laki-laki,Mahasiswa,2–4 jam,Baik,3,1,1,1,1,3,2,Cukup mengganggu,Pernah mencari informasi,12,Sedang
+R455,2026-07-11 09:34:19,22,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,1,1,2,2,1,2,Sangat mengganggu,Pernah mencari informasi,10,Sedang
+R456,2026-07-11 09:37:29,19,Perempuan,Belum bekerja,Lebih dari 7 jam,Baik,0,0,1,1,1,1,2,Tidak sama sekali,Pernah mencari informasi,6,Ringan
+R457,2026-07-11 09:37:44,19,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,3,2,1,0,3,Cukup mengganggu,Tidak pernah,11,Sedang
+R458,2026-07-11 09:38:29,18,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,0,0,3,2,3,1,3,Sangat mengganggu,Tidak pernah,12,Sedang
+R459,2026-07-11 09:39:50,22,Perempuan,Mahasiswa,5–7 jam,Cukup,3,2,3,2,1,3,3,Sangat mengganggu,Pernah mencari informasi,17,Berat
+R460,2026-07-11 09:40:34,17,Perempuan,Pelajar,Lebih dari 7 jam,Kurang baik,1,2,3,2,2,1,2,Cukup mengganggu,Tidak pernah,13,Sedang
+R461,2026-07-11 09:41:08,26,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,1,1,3,1,1,2,2,Sedikit,Pernah berkonsultasi,11,Sedang
+R462,2026-07-11 09:45:16,25,Perempuan,Bekerja,5–7 jam,Kurang baik,1,1,1,1,1,2,2,Sangat mengganggu,Pernah mencari informasi,9,Ringan
+R463,2026-07-11 09:45:24,22,Perempuan,Mahasiswa,2–4 jam,Cukup,1,0,1,0,0,1,2,Sedikit,Tidak pernah,5,Ringan
+R464,2026-07-11 09:47:18,26,Perempuan,Bekerja,5–7 jam,Kurang baik,0,0,1,1,0,1,0,Tidak sama sekali,Tidak pernah,3,Minimal
+R465,2026-07-11 09:48:38,25,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,1,1,2,1,1,0,1,Sedikit,Tidak pernah,7,Ringan
+R466,2026-07-11 09:48:39,18,Perempuan,Belum bekerja,5–7 jam,Buruk,3,1,3,1,1,1,3,Sangat mengganggu,Pernah mencari informasi,13,Sedang
+R467,2026-07-11 09:48:53,25,Perempuan,Bekerja,5–7 jam,Cukup,1,0,1,1,0,1,0,Cukup mengganggu,Pernah mencari informasi,4,Minimal
+R468,2026-07-11 09:55:52,22,Perempuan,Mahasiswa,5–7 jam,Cukup,1,1,2,1,0,0,1,Cukup mengganggu,Pernah mencari informasi,6,Ringan
+R469,2026-07-11 10:01:38,21,Laki-laki,Bekerja,2–4 jam,Kurang baik,3,3,3,3,2,1,3,Cukup mengganggu,Tidak pernah,18,Berat
+R470,2026-07-11 10:02:20,26,Perempuan,Mahasiswa,Lebih dari 7 jam,Cukup,0,1,1,1,1,1,3,Sedikit,Tidak pernah,8,Ringan
+R471,2026-07-11 10:02:41,18,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,0,1,0,0,1,3,Sedikit,Tidak pernah,6,Ringan
+R472,2026-07-11 10:03:25,19,Perempuan,Bekerja,Lebih dari 7 jam,Cukup,1,1,3,2,1,2,2,Sedikit,Pernah mencari informasi,12,Sedang
+R473,2026-07-11 10:08:21,27,Laki-laki,Bekerja,2–4 jam,Cukup,1,1,1,1,1,1,1,Sedikit,Pernah mencari informasi,7,Ringan
+R474,2026-07-11 10:08:33,23,Perempuan,Belum bekerja,Lebih dari 7 jam,Kurang baik,1,1,3,1,0,3,3,Cukup mengganggu,Pernah mencari informasi,12,Sedang
+R475,2026-07-11 10:09:33,24,Laki-laki,Belum bekerja,Kurang dari 2 jam,Baik,1,0,1,0,1,1,1,Sedikit,Pernah berkonsultasi,5,Ringan
+R476,2026-07-11 10:11:11,28,Perempuan,Bekerja,5–7 jam,Cukup,1,1,0,0,0,1,0,Tidak sama sekali,Tidak pernah,3,Minimal
+R477,2026-07-11 10:12:32,29,Laki-laki,Bekerja,5–7 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,0,Minimal
+R478,2026-07-11 10:13:49,24,Perempuan,Belum bekerja,2–4 jam,Baik,1,1,1,1,0,2,2,Sedikit,Tidak pernah,8,Ringan
+R479,2026-07-11 10:19:33,22,Laki-laki,Bekerja,2–4 jam,Kurang baik,3,3,2,1,1,1,3,Sedikit,Tidak pernah,14,Sedang
+R480,2026-07-11 10:27:00,24,Perempuan,Belum bekerja,5–7 jam,Cukup,1,2,3,2,1,2,3,Sedikit,Pernah berkonsultasi,14,Sedang
+R481,2026-07-11 10:27:22,19,Perempuan,Mahasiswa,2–4 jam,Cukup,1,1,1,1,1,1,1,Cukup mengganggu,Tidak pernah,7,Ringan
+R482,2026-07-11 10:27:28,18,Perempuan,Belum bekerja,Lebih dari 7 jam,Buruk,1,0,1,2,3,3,1,Sedikit,Tidak pernah,11,Sedang
+R483,2026-07-11 10:28:18,25,Perempuan,Bekerja,2–4 jam,Cukup,1,1,1,1,0,1,1,Sedikit,Pernah mencari informasi,6,Ringan
+R484,2026-07-11 10:28:54,23,Laki-laki,Bekerja,5–7 jam,Cukup,2,1,2,1,1,2,3,Cukup mengganggu,Pernah mencari informasi,12,Sedang
+R485,2026-07-11 10:30:40,18,Perempuan,Belum bekerja,Lebih dari 7 jam,Cukup,2,1,3,2,0,3,1,Sedikit,Tidak pernah,12,Sedang
+R486,2026-07-11 10:39:44,20,Perempuan,Mahasiswa,2–4 jam,Cukup,1,1,1,0,0,1,0,Cukup mengganggu,Tidak pernah,4,Minimal
+R487,2026-07-11 10:39:54,27,Perempuan,Bekerja,2–4 jam,Kurang baik,0,1,3,0,0,1,1,Sedikit,Tidak pernah,6,Ringan
+R488,2026-07-11 10:40:13,29,Perempuan,Bekerja,2–4 jam,Cukup,1,1,1,1,1,2,1,Sangat mengganggu,Pernah mencari informasi,8,Ringan
+R489,2026-07-11 10:40:57,26,Laki-laki,Belum bekerja,5–7 jam,Kurang baik,3,1,2,2,1,1,2,Cukup mengganggu,Tidak pernah,12,Sedang
+R490,2026-07-11 10:45:01,28,Perempuan,Bekerja,5–7 jam,Cukup,2,2,1,2,2,2,1,Sedikit,Tidak pernah,12,Sedang
+R491,2026-07-11 10:49:03,20,Laki-laki,Mahasiswa,Kurang dari 2 jam,Baik,0,1,1,0,1,1,0,Sangat mengganggu,Tidak pernah,4,Minimal
+R492,2026-07-11 10:52:17,18,Perempuan,Pelajar,5–7 jam,Kurang baik,2,1,3,1,1,3,1,Cukup mengganggu,Tidak pernah,12,Sedang
+R493,2026-07-11 10:56:24,26,Laki-laki,Bekerja,Lebih dari 7 jam,Cukup,1,1,1,1,0,1,1,Sedikit,Tidak pernah,6,Ringan
+R494,2026-07-11 10:59:56,20,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,0,1,0,0,1,0,Sedikit,Tidak pernah,3,Minimal
+R495,2026-07-11 11:01:00,26,Laki-laki,Belum bekerja,2–4 jam,Cukup,1,1,1,1,1,1,1,Cukup mengganggu,Pernah mencari informasi,7,Ringan
+R496,2026-07-11 11:03:51,22,Laki-laki,Belum bekerja,Lebih dari 7 jam,Kurang baik,3,2,1,3,3,2,1,Cukup mengganggu,Pernah mencari informasi,15,Berat
+R497,2026-07-11 11:04:13,17,Perempuan,Pelajar,5–7 jam,Kurang baik,1,0,3,1,0,1,0,Sedikit,Pernah mencari informasi,6,Ringan
+R498,2026-07-11 11:07:47,20,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,3,3,3,3,3,1,Cukup mengganggu,Tidak pernah,17,Berat
+R499,2026-07-11 11:17:57,19,Perempuan,Belum bekerja,Lebih dari 7 jam,Cukup,1,1,2,1,0,3,2,Sedikit,Pernah mencari informasi,10,Sedang
+R500,2026-07-11 11:18:02,20,Perempuan,Mahasiswa,2–4 jam,Baik,0,1,3,1,1,0,3,Sedikit,Pernah mencari informasi,9,Ringan
+R501,2026-07-11 11:19:01,25,Perempuan,Bekerja,2–4 jam,Cukup,1,1,1,1,1,1,1,Sedikit,Pernah mencari informasi,7,Ringan
+R502,2026-07-11 11:19:46,20,Perempuan,Mahasiswa,2–4 jam,Baik,0,1,3,1,1,1,3,Sedikit,Pernah mencari informasi,10,Sedang
+R503,2026-07-11 11:20:57,28,Perempuan,Belum bekerja,Kurang dari 2 jam,Cukup,0,1,3,0,0,3,1,Sedikit,Tidak pernah,8,Ringan
+R504,2026-07-11 11:26:33,23,Perempuan,Bekerja,2–4 jam,Kurang baik,1,2,2,1,1,1,1,Sedikit,Pernah mencari informasi,9,Ringan
+R505,2026-07-11 11:26:51,18,Perempuan,Pelajar,2–4 jam,Baik,0,0,0,0,0,1,1,Tidak sama sekali,Tidak pernah,2,Minimal
+R506,2026-07-11 11:33:16,21,Laki-laki,Bekerja,2–4 jam,Kurang baik,1,1,1,1,1,1,2,Sedikit,Tidak pernah,8,Ringan
+R507,2026-07-11 11:33:47,21,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,2,1,1,3,1,2,2,Cukup mengganggu,Pernah mencari informasi,12,Sedang
+R508,2026-07-11 11:36:09,29,Perempuan,Belum bekerja,Lebih dari 7 jam,Cukup,1,1,1,1,1,1,1,Sedikit,Tidak pernah,7,Ringan
+R509,2026-07-11 11:37:00,18,Perempuan,Belum bekerja,5–7 jam,Kurang baik,1,1,1,1,1,1,1,Sedikit,Pernah mencari informasi,7,Ringan
+R510,2026-07-11 11:44:32,28,Perempuan,Bekerja,Lebih dari 7 jam,Baik,3,3,3,3,3,3,3,Sangat mengganggu,Tidak pernah,21,Berat
+R511,2026-07-11 11:46:17,18,Laki-laki,Bekerja,5–7 jam,Baik,1,2,3,3,1,1,3,Sangat mengganggu,Tidak pernah,14,Sedang
+R512,2026-07-11 11:50:42,22,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,1,1,1,1,1,1,Cukup mengganggu,Tidak pernah,7,Ringan
+R513,2026-07-11 11:54:15,18,Perempuan,Mahasiswa,5–7 jam,Cukup,1,0,1,0,0,2,0,Tidak sama sekali,Tidak pernah,4,Minimal
+R514,2026-07-11 11:56:15,18,Perempuan,Pelajar,2–4 jam,Kurang baik,1,1,1,1,1,3,3,Sedikit,Pernah mencari informasi,11,Sedang
+R515,2026-07-11 11:57:45,23,Perempuan,Belum bekerja,2–4 jam,Cukup,1,0,0,1,1,1,3,Sedikit,Pernah mencari informasi,7,Ringan
+R516,2026-07-11 11:59:09,23,Laki-laki,Mahasiswa,2–4 jam,Baik,2,1,3,1,1,1,1,Cukup mengganggu,Pernah mencari informasi,10,Sedang
+R517,2026-07-11 12:04:47,23,Perempuan,Belum bekerja,Lebih dari 7 jam,Kurang baik,3,2,3,3,3,2,3,Cukup mengganggu,Pernah mencari informasi,19,Berat
+R518,2026-07-11 12:05:49,18,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,2,1,1,1,2,Cukup mengganggu,Pernah mencari informasi,9,Ringan
+R519,2026-07-11 12:06:51,18,Perempuan,Belum bekerja,5–7 jam,Cukup,1,1,1,1,0,1,3,Sedikit,Pernah mencari informasi,8,Ringan
+R520,2026-07-11 12:13:27,18,Perempuan,Mahasiswa,Lebih dari 7 jam,Buruk,3,1,3,1,1,2,3,Cukup mengganggu,Pernah mencari informasi,14,Sedang
+R521,2026-07-11 12:14:32,22,Laki-laki,Bekerja,5–7 jam,Cukup,1,1,1,1,1,1,1,Cukup mengganggu,Tidak pernah,7,Ringan
+R522,2026-07-11 12:17:21,24,Perempuan,Bekerja,2–4 jam,Kurang baik,1,1,3,1,0,1,3,Tidak sama sekali,Pernah mencari informasi,10,Sedang
+R523,2026-07-11 12:22:52,18,Perempuan,Mahasiswa,2–4 jam,Kurang baik,1,1,3,1,1,2,1,Cukup mengganggu,Pernah berkonsultasi,10,Sedang
+R524,2026-07-11 12:22:57,29,Laki-laki,Belum bekerja,5–7 jam,Cukup,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,0,Minimal
+R525,2026-07-11 12:23:29,23,Perempuan,Belum bekerja,Lebih dari 7 jam,Cukup,1,1,1,3,1,2,3,Sedikit,Pernah mencari informasi,12,Sedang
+R526,2026-07-11 12:27:56,19,Laki-laki,Belum bekerja,Kurang dari 2 jam,Kurang baik,1,1,3,3,3,1,0,Sedikit,Tidak pernah,12,Sedang
+R527,2026-07-11 12:28:12,26,Perempuan,Bekerja,2–4 jam,Kurang baik,1,1,1,3,3,2,1,Cukup mengganggu,Pernah mencari informasi,12,Sedang
+R528,2026-07-11 12:32:46,23,Perempuan,Bekerja,5–7 jam,Buruk,1,1,1,1,1,1,1,Sangat mengganggu,Pernah mencari informasi,7,Ringan
+R529,2026-07-11 12:35:59,18,Perempuan,Mahasiswa,Lebih dari 7 jam,Baik,2,1,3,1,1,1,2,Cukup mengganggu,Sedang menjalani konsultasi,11,Sedang
+R530,2026-07-11 12:36:51,18,Perempuan,Mahasiswa,2–4 jam,Kurang baik,0,0,0,0,0,1,0,Tidak sama sekali,Tidak pernah,1,Minimal
+R531,2026-07-11 12:40:53,18,Perempuan,Belum bekerja,5–7 jam,Kurang baik,1,1,3,3,1,3,3,Cukup mengganggu,Tidak pernah,15,Berat
+R532,2026-07-11 12:41:17,17,Laki-laki,Pelajar,5–7 jam,Baik,1,0,0,0,0,0,0,Tidak sama sekali,Pernah mencari informasi,1,Minimal
+R533,2026-07-11 12:44:41,17,Perempuan,Pelajar,5–7 jam,Baik,0,0,0,0,0,1,1,Cukup mengganggu,Pernah mencari informasi,2,Minimal
+R534,2026-07-11 12:45:44,24,Perempuan,Mahasiswa,5–7 jam,Cukup,1,0,1,1,0,1,1,Sedikit,Pernah mencari informasi,5,Ringan
+R535,2026-07-11 12:46:40,28,Perempuan,Bekerja,2–4 jam,Cukup,1,1,1,1,1,0,0,Cukup mengganggu,Tidak pernah,5,Ringan
+R536,2026-07-11 12:53:12,23,Laki-laki,Belum bekerja,5–7 jam,Baik,3,1,2,1,1,0,0,Sedikit,Tidak pernah,8,Ringan
+R537,2026-07-11 12:55:27,22,Perempuan,Belum bekerja,5–7 jam,Baik,3,3,3,3,3,1,3,Sangat mengganggu,Tidak pernah,19,Berat
+R538,2026-07-11 12:56:15,19,Perempuan,Belum bekerja,5–7 jam,Cukup,1,1,1,1,1,2,3,Sedikit,Tidak pernah,10,Sedang
+R539,2026-07-11 12:56:59,17,Perempuan,Mahasiswa,Lebih dari 7 jam,Kurang baik,1,0,1,1,0,0,1,Sedikit,Tidak pernah,4,Minimal
+R540,2026-07-11 12:57:46,21,Laki-laki,Bekerja,Kurang dari 2 jam,Cukup,1,1,3,1,3,3,2,Sedikit,Tidak pernah,14,Sedang
+R541,2026-07-11 13:09:03,26,Perempuan,Belum bekerja,Lebih dari 7 jam,Kurang baik,1,1,3,1,1,3,1,Cukup mengganggu,Pernah mencari informasi,11,Sedang
+R542,2026-07-11 13:10:33,18,Laki-laki,Belum bekerja,2–4 jam,Cukup,0,0,0,0,0,1,0,Cukup mengganggu,Tidak pernah,1,Minimal
+R543,2026-07-11 13:15:12,17,Laki-laki,Pelajar,Lebih dari 7 jam,Buruk,1,1,1,1,3,3,0,Sangat mengganggu,Tidak pernah,10,Sedang
+R544,2026-07-11 13:18:27,19,Perempuan,Belum bekerja,Lebih dari 7 jam,Cukup,3,2,3,3,0,1,3,Sangat mengganggu,Sedang menjalani konsultasi,15,Berat
+R545,2026-07-11 13:19:05,18,Perempuan,Pelajar,2–4 jam,Kurang baik,2,1,3,2,1,3,2,Cukup mengganggu,Pernah mencari informasi,14,Sedang
+R546,2026-07-11 13:30:35,26,Perempuan,Bekerja,5–7 jam,Kurang baik,1,2,1,1,1,1,1,Sedikit,Pernah mencari informasi,8,Ringan
+R547,2026-07-11 13:40:48,20,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,1,1,3,1,2,3,1,Cukup mengganggu,Tidak pernah,12,Sedang
+R548,2026-07-11 13:46:09,18,Perempuan,Pelajar,Lebih dari 7 jam,Cukup,1,1,3,1,1,3,2,Cukup mengganggu,Pernah mencari informasi,12,Sedang
+R549,2026-07-11 13:49:40,26,Perempuan,Belum bekerja,Kurang dari 2 jam,Cukup,1,1,1,0,0,2,2,Sedikit,Tidak pernah,7,Ringan
+R550,2026-07-11 13:52:01,29,Perempuan,Belum bekerja,2–4 jam,Baik,0,0,2,0,0,0,0,Tidak sama sekali,Tidak pernah,2,Minimal
+R551,2026-07-11 13:59:33,29,Laki-laki,Bekerja,Lebih dari 7 jam,Cukup,1,0,1,1,1,0,1,Sedikit,Pernah berkonsultasi,5,Ringan
+R552,2026-07-11 14:19:47,21,Perempuan,Mahasiswa,5–7 jam,Kurang baik,1,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,1,Minimal
+R553,2026-07-11 14:28:47,20,Perempuan,Bekerja,2–4 jam,Baik,1,1,1,1,0,1,1,Sedikit,Tidak pernah,6,Ringan
+R554,2026-07-11 14:30:29,17,Perempuan,Belum bekerja,5–7 jam,Kurang baik,1,1,1,1,0,1,1,Sedikit,Tidak pernah,6,Ringan
+R555,2026-07-11 14:34:19,24,Laki-laki,Bekerja,5–7 jam,Cukup,1,1,1,1,0,0,0,Sedikit,Tidak pernah,4,Minimal
+R556,2026-07-11 14:34:45,25,Perempuan,Belum bekerja,5–7 jam,Cukup,1,1,0,0,0,0,0,Sedikit,Pernah mencari informasi,2,Minimal
+R557,2026-07-11 14:40:19,18,Perempuan,Belum bekerja,2–4 jam,Baik,1,3,3,1,1,3,3,Cukup mengganggu,Tidak pernah,15,Berat
+R558,2026-07-11 14:40:52,22,Laki-laki,Mahasiswa,Lebih dari 7 jam,Kurang baik,2,2,3,1,2,3,3,Cukup mengganggu,Pernah mencari informasi,16,Berat
+R559,2026-07-11 14:43:58,28,Perempuan,Bekerja,2–4 jam,Baik,1,1,1,1,1,1,1,Sedikit,Pernah mencari informasi,7,Ringan
+R560,2026-07-11 14:50:12,25,Laki-laki,Mahasiswa,5–7 jam,Kurang baik,3,3,3,3,1,3,1,Cukup mengganggu,Tidak pernah,17,Berat
+R561,2026-07-11 14:51:09,26,Laki-laki,Bekerja,Kurang dari 2 jam,Baik,0,0,0,0,0,0,0,Tidak sama sekali,Tidak pernah,0,Minimal
+R562,2026-07-11 14:59:17,28,Perempuan,Bekerja,5–7 jam,Cukup,1,1,2,1,0,1,2,Sedikit,Tidak pernah,8,Ringan
+R563,2026-07-11 14:59:23,18,Laki-laki,Pelajar,Lebih dari 7 jam,Cukup,1,0,1,0,0,1,0,Tidak sama sekali,Pernah mencari informasi,3,Minimal
+R564,2026-07-11 15:05:43,24,Perempuan,Bekerja,Lebih dari 7 jam,Kurang baik,1,2,2,2,1,1,1,Sangat mengganggu,Pernah mencari informasi,10,Sedang
+R565,2026-07-13 09:55:09,25,Laki-laki,Mahasiswa,5–7 jam,Cukup,1,3,3,1,1,3,3,Sedikit,Sedang menjalani konsultasi,15,Berat
+R566,2026-07-15 12:05:53,21,Perempuan,Mahasiswa,5–7 jam,Kurang baik,2,1,3,1,0,1,2,Sangat mengganggu,Pernah mencari informasi,10,Sedang

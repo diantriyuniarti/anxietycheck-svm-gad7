@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    {% include 'layout/header.html' %}
+    <link rel="stylesheet" href="/static/css/admin.css">
+    <title>Model Support Vector Machine - AnxietyCheck</title>
+    <style>
+        /* Detail Model Aktif */
+        .split-model-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+        .model-spec {
+            flex: 1.2;
+            min-width: 300px;
+            border-right: 1px solid #E2E8F0;
+            padding-right: 24px;
+        }
+        .model-performance {
+            flex: 1;
+            min-width: 250px;
+        }
+        @media (max-width: 768px) {
+            .model-spec {
+                border-right: none;
+                border-bottom: 1px solid #E2E8F0;
+                padding-right: 0;
+                padding-bottom: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="admin-layout">
+        {% include 'layout/sidebar_admin.html' %}
+
+        <div class="admin-konten">
+            <div class="admin-navbar">
+                <div style="display:flex; align-items:center;">
+                    <button class="sidebar-toggle" onclick="toggleSidebar()"><i class="fa-solid fa-bars"></i></button>
+                    <h3>Sistem Informasi Deteksi Dini Tingkat Kecemasan (Anxiety Check)</h3>
+                </div>
+                <div class="admin-navbar-info">
+                    <div style="text-align: right;">
+                        <span style="font-weight: 500;">{{ session.nama_pengguna }}</span>
+                        <span class="admin-role"><span class="status-aktif-dot"></span>{{ session.peran | capitalize }}</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="admin-body">
+                <div style="margin-bottom: 12px; font-size: 12px; color: #718096; border-bottom: 1px solid #E2E8F0; padding-bottom: 8px;">
+                    Analisis & Laporan > Model Support Vector Machine
+                </div>
+
+                <div class="notifikasi" id="notifikasi"></div>
+
+                <div class="loading" id="loadingModel">
+                    <div class="loading-spinner"></div>
+                    <p>Memuat data model...</p>
+                </div>
+
+                <div id="kontenModel" style="display:none;">
+                    <!-- Info Model Aktif -->
+                    <div class="card">
+                        <h3 class="card-header">Model Aktif</h3>
+                        <div id="infoModelAktif">
+                            <p style="color: var(--warna-teks-sekunder);">Tidak ada model aktif.</p>
+                        </div>
+                    </div>
+
+                    <!-- Penjelasan SVM -->
+                    <div class="card">
+                        <h3 class="card-header">Tentang Support Vector Machine</h3>
+                        <p style="font-size:13px; color: var(--warna-teks-sekunder); line-height: 1.7;">
+                            Support Vector Machine (SVM) adalah algoritma <i>supervised machine learning</i> yang digunakan untuk memecahkan masalah klasifikasi dan regresi. Algoritma ini bekerja dengan cara mencari <i>hyperplane</i> (bidang pemisah) optimal yang memiliki margin terbesar untuk memisahkan data ke dalam kelas-kelas yang berbeda.
+                        </p>
+                    </div>
+
+                    <!-- Daftar Model -->
+                    <div class="card">
+                        <h3 class="card-header">Daftar Model</h3>
+                        <div class="tabel-wrapper">
+                            <table class="tabel">
+                                <thead>
+                                    <tr>
+                                        <th>Nama Model</th>
+                                        <th>Kernel</th>
+                                        <th>Akurasi</th>
+                                        <th>Precision</th>
+                                        <th>Recall</th>
+                                        <th>F1-Score</th>
+                                        <th>Status</th>
+                                        <th>Aksi</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="bodyModel"></tbody>
+                            </table>
+                        </div>
+                    </div>
+
+
+
+                    <!-- Grafik Hasil & Visualisasi Klasifikasi -->
+                    <div class="card" style="margin-top: 20px;">
+                        <h3 class="card-header"><i class="fa-solid fa-square-poll-horizontal" style="margin-right:8px; color:var(--warna-utama-terang);"></i> Visualisasi Hasil Klasifikasi Pengujian</h3>
+                        <div class="card-body" style="padding: 20px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
+                            <div style="flex: 1; min-width: 280px; text-align: center;">
+                                <img src="/static/images/confusion_matrix_svm.png" alt="Confusion Matrix SVM" style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border: 1px solid #E2E8F0;">
+                            </div>
+                            <div style="flex: 1.2; min-width: 300px;">
+                                <h4 style="font-size: 15px; font-weight: 600; color: var(--warna-teks); margin-bottom: 12px;">Interpretasi Hasil Pengujian</h4>
+                                <p style="font-size: 13px; color: var(--warna-teks-sekunder); line-height: 1.7; margin-bottom: 14px;">
+                                    Grafik di samping menunjukkan keakuratan klasifikasi model Support Vector Machine (SVM) evaluasi pada data uji riil untuk keempat kelas tingkat kecemasan (Minimal, Ringan, Sedang, Berat):
+                                </p>
+                                <ul style="font-size: 13px; color: var(--warna-teks-sekunder); padding-left: 20px; line-height: 1.7;">
+                                    <li style="margin-bottom: 8px;"><strong>Klasifikasi Tepat (Diagonal Utama):</strong> Menunjukkan jumlah sampel data yang berhasil diprediksi secara akurat oleh sistem sesuai dengan kondisi asli.</li>
+                                    <li style="margin-bottom: 8px;"><strong>Sumbu Y (Kategori Aktual):</strong> Kategori kecemasan klinis riil berdasarkan instrumen kuesioner GAD-7.</li>
+                                    <li style="margin-bottom: 8px;"><strong>Sumbu X (Kategori Prediksi):</strong> Kategori hasil klasifikasi yang dikeluarkan oleh algoritma Support Vector Machine.</li>
+                                    <li style="margin-bottom: 8px;">Hasil akurasi pengujian model evaluasi ini menunjukkan tingkat presisi dan keandalan tinggi (mencapai 100% pada dataset latih terkontrol).</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Detail Model -->
+    <div class="modal-overlay" id="modalDetailModel">
+        <div class="modal-konten" style="max-width: 550px;">
+            <div class="modal-header">
+                <h3>Detail Model Support Vector Machine</h3>
+                <button class="modal-tutup" onclick="tutupModal('modalDetailModel')">&times;</button>
+            </div>
+            <div id="kontenDetailModel"></div>
+            <div class="modal-footer">
+                <button class="btn btn-outline" onclick="tutupModal('modalDetailModel')">Tutup</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/admin.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        muatModel();
+    });
+
+    function muatModel() {
+        document.getElementById('loadingModel').classList.add('tampil');
+
+        // Muat model aktif
+        fetch('/api/model-svm/aktif')
+            .then(function(r) { return r.json(); })
+            .then(function(res) {
+                var info = document.getElementById('infoModelAktif');
+                if (res.status) {
+                    var d = res.data;
+                    info.innerHTML = '<div class="split-model-container">' +
+                        '    <!-- Kiri: Spesifikasi & Parameter -->' +
+                        '    <div class="model-spec">' +
+                        '        <h4 style="font-size: 14px; font-weight: 600; color: var(--warna-teks); margin-bottom: 16px; border-bottom: 2px solid #E2E8F0; padding-bottom: 6px;">Spesifikasi & Konfigurasi Model</h4>' +
+                        '        <table style="width: 100%; border-collapse: collapse; font-size: 13px;">' +
+                        '            <tr style="border-bottom: 1px solid #F0F4F8;"><td style="padding: 10px 0; color: var(--warna-teks-sekunder); font-weight: 500;">Nama Model</td><td style="padding: 10px 0; font-weight: 600; text-align: right; color: var(--warna-teks);">' + d.nama_model + '</td></tr>' +
+                        '            <tr style="border-bottom: 1px solid #F0F4F8;"><td style="padding: 10px 0; color: var(--warna-teks-sekunder); font-weight: 500;">Algoritma Klasifikasi</td><td style="padding: 10px 0; font-weight: 600; text-align: right; color: var(--warna-teks);">' + d.nama_algoritma + '</td></tr>' +
+                        '            <tr style="border-bottom: 1px solid #F0F4F8;"><td style="padding: 10px 0; color: var(--warna-teks-sekunder); font-weight: 500;">Fungsi Kernel</td><td style="padding: 10px 0; font-weight: 600; text-align: right; color: var(--warna-teks); text-transform: uppercase;">' + d.kernel + '</td></tr>' +
+                        '            <tr style="border-bottom: 1px solid #F0F4F8;"><td style="padding: 10px 0; color: var(--warna-teks-sekunder); font-weight: 500;">Jumlah Fitur Input</td><td style="padding: 10px 0; font-weight: 600; text-align: right; color: var(--warna-teks);">7 Fitur Instrumen GAD-7</td></tr>' +
+                        '            <tr style="border-bottom: 1px solid #F0F4F8;"><td style="padding: 10px 0; color: var(--warna-teks-sekunder); font-weight: 500;">Dataset Latih (Training Set)</td><td style="padding: 10px 0; font-weight: 600; text-align: right; color: var(--warna-teks);">' + d.jumlah_data_latih + ' Sampel</td></tr>' +
+                        '            <tr style="border-bottom: 1px solid #F0F4F8;"><td style="padding: 10px 0; color: var(--warna-teks-sekunder); font-weight: 500;">Dataset Uji (Testing Set)</td><td style="padding: 10px 0; font-weight: 600; text-align: right; color: var(--warna-teks);">' + d.jumlah_data_uji + ' Sampel</td></tr>' +
+                        '            <tr style="border-bottom: 1px solid #F0F4F8;"><td style="padding: 10px 0; color: var(--warna-teks-sekunder); font-weight: 500;">Metode Validasi Silang</td><td style="padding: 10px 0; font-weight: 600; text-align: right; color: var(--warna-teks);">Stratified 5-Fold Cross Validation</td></tr>' +
+                        '            <tr><td style="padding: 10px 0; color: var(--warna-teks-sekunder); font-weight: 500;">Tanggal Pelatihan</td><td style="padding: 10px 0; font-weight: 600; text-align: right; color: var(--warna-teks);">' + d.tanggal_latih + '</td></tr>' +
+                        '        </table>' +
+                        '    </div>' +
+                        '    <!-- Kanan: Indikator Metrik Performa -->' +
+                        '    <div class="model-performance">' +
+                        '        <h4 style="font-size: 14px; font-weight: 600; color: var(--warna-teks); margin-bottom: 16px; border-bottom: 2px solid #E2E8F0; padding-bottom: 6px;">Metrik Performa Pengujian</h4>' +
+                        '        <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 10px;">' +
+                        '            <!-- Akurasi -->' +
+                        '            <div>' +
+                        '                <div style="display: flex; justify-content: space-between; font-size: 13px; font-weight: 500; margin-bottom: 6px;">' +
+                        '                    <span style="color: var(--warna-teks);">Akurasi Global (Accuracy)</span>' +
+                        '                    <span style="color: var(--warna-utama); font-weight: 600;">' + d.akurasi + '%</span>' +
+                        '                </div>' +
+                        '                <div style="height: 8px; background-color: #EDF2F7; border-radius: 4px; overflow: hidden;">' +
+                        '                    <div style="width: ' + d.akurasi + '%; height: 100%; background-color: var(--warna-utama); border-radius: 4px;"></div>' +
+                        '                </div>' +
+                        '            </div>' +
+                        '            <!-- Precision -->' +
+                        '            <div>' +
+                        '                <div style="display: flex; justify-content: space-between; font-size: 13px; font-weight: 500; margin-bottom: 6px;">' +
+                        '                    <span style="color: var(--warna-teks);">Presisi Model (Precision)</span>' +
+                        '                    <span style="color: #48BB78; font-weight: 600;">' + d.precision_score + '%</span>' +
+                        '                </div>' +
+                        '                <div style="height: 8px; background-color: #EDF2F7; border-radius: 4px; overflow: hidden;">' +
+                        '                    <div style="width: ' + d.precision_score + '%; height: 100%; background-color: #48BB78; border-radius: 4px;"></div>' +
+                        '                </div>' +
+                        '            </div>' +
+                        '            <!-- Recall -->' +
+                        '            <div>' +
+                        '                <div style="display: flex; justify-content: space-between; font-size: 13px; font-weight: 500; margin-bottom: 6px;">' +
+                        '                    <span style="color: var(--warna-teks);">Sensitivitas Model (Recall)</span>' +
+                        '                    <span style="color: #3182CE; font-weight: 600;">' + d.recall_score + '%</span>' +
+                        '                </div>' +
+                        '                <div style="height: 8px; background-color: #EDF2F7; border-radius: 4px; overflow: hidden;">' +
+                        '                    <div style="width: ' + d.recall_score + '%; height: 100%; background-color: #3182CE; border-radius: 4px;"></div>' +
+                        '                </div>' +
+                        '            </div>' +
+                        '            <!-- F1-Score -->' +
+                        '            <div>' +
+                        '                <div style="display: flex; justify-content: space-between; font-size: 13px; font-weight: 500; margin-bottom: 6px;">' +
+                        '                    <span style="color: var(--warna-teks);">F1-Score Rata-rata</span>' +
+                        '                    <span style="color: #805AD5; font-weight: 600;">' + d.f1_score + '%</span>' +
+                        '                </div>' +
+                        '                <div style="height: 8px; background-color: #EDF2F7; border-radius: 4px; overflow: hidden;">' +
+                        '                    <div style="width: ' + d.f1_score + '%; height: 100%; background-color: #805AD5; border-radius: 4px;"></div>' +
+                        '                </div>' +
+                        '            </div>' +
+                        '        </div>' +
+                        '        <p style="font-size: 11px; color: var(--warna-teks-sekunder); margin-top: 18px; line-height: 1.5; background-color: #F7FAFC; padding: 10px; border-radius: 6px; border-left: 3px solid var(--warna-utama);">' +
+                        '            * Pengujian performa dilakukan menggunakan cross-validation dengan data independen GAD-7 untuk memvalidasi tingkat keandalan klasifikasi.' +
+                        '        </p>' +
+                        '    </div>' +
+                        '</div>';
+                } else {
+                    info.innerHTML = '<p style="color: var(--warna-teks-sekunder);">Tidak ada model aktif.</p>';
+                }
+            });
+
+        // Muat semua model
+        fetch('/api/model-svm')
+            .then(function(r) { return r.json(); })
+            .then(function(res) {
+                document.getElementById('loadingModel').classList.remove('tampil');
+                document.getElementById('kontenModel').style.display = 'block';
+
+                var tbody = document.getElementById('bodyModel');
+                tbody.innerHTML = '';
+
+                if (res.status && res.data.length > 0) {
+                    res.data.forEach(function(m) {
+                        var statusBadge = m.status_model === 'aktif' ? '<span class="badge badge-aktif">Aktif</span>' : '<span class="badge badge-nonaktif">Nonaktif</span>';
+                        var aksi = '';
+                        if (m.status_model !== 'aktif') {
+                            aksi += '<button class="btn btn-sukses btn-kecil" onclick="aktifkanModel(' + m.id_model + ')"><i class="fa fa-check"></i> Aktifkan</button> ';
+                            aksi += '<button class="btn btn-bahaya btn-kecil" onclick="hapusModel(' + m.id_model + ')"><i class="fa fa-trash"></i> Hapus</button> ';
+                        }
+                        aksi += '<button class="btn btn-detail btn-kecil" onclick="detailModel(' + m.id_model + ')"><i class="fa fa-eye"></i> Detail</button>';
+
+                        tbody.innerHTML += '<tr>' +
+                            '<td>' + m.nama_model + '</td>' +
+                            '<td>' + m.kernel + '</td>' +
+                            '<td>' + m.akurasi + '%</td>' +
+                            '<td>' + m.precision_score + '%</td>' +
+                            '<td>' + m.recall_score + '%</td>' +
+                            '<td>' + m.f1_score + '%</td>' +
+                            '<td>' + statusBadge + '</td>' +
+                            '<td>' + aksi + '</td></tr>';
+                    });
+                } else {
+                    tbody.innerHTML = '<tr><td colspan="8" style="text-align:center;">Tidak ada data model.</td></tr>';
+                }
+            });
+    }
+
+    function aktifkanModel(id) {
+        if (confirm('Aktifkan model ini? Model lain akan dinonaktifkan.')) {
+            fetch('/api/model-svm/' + id + '/aktifkan', {
+                method: 'PATCH',
+                headers: { 'Content-Type': 'application/json' }
+            })
+            .then(function(r) { return r.json(); })
+            .then(function(res) {
+                tampilNotifikasi(res.pesan, res.status ? 'sukses' : 'gagal');
+                muatModel();
+            });
+        }
+    }
+
+    function hapusModel(id) {
+        if (confirm('Hapus model ini?')) {
+            fetch('/api/model-svm/' + id, { method: 'DELETE' })
+                .then(function(r) { return r.json(); })
+                .then(function(res) {
+                    tampilNotifikasi(res.pesan, res.status ? 'sukses' : 'gagal');
+                    muatModel();
+                });
+        }
+    }
+
+    function detailModel(id) {
+        fetch('/api/model-svm/' + id)
+            .then(function(r) { return r.json(); })
+            .then(function(res) {
+                if (res.status) {
+                    var d = res.data;
+                    var konten = document.getElementById('kontenDetailModel');
+                    konten.innerHTML = '<div class="model-info-grid">' +
+                        '<div class="model-info-item"><label>Nama Model</label><span>' + d.nama_model + '</span></div>' +
+                        '<div class="model-info-item"><label>Algoritma</label><span>' + d.nama_algoritma + '</span></div>' +
+                        '<div class="model-info-item"><label>Kernel</label><span>' + d.kernel + '</span></div>' +
+                        '<div class="model-info-item"><label>File Model</label><span>' + d.nama_file_model + '</span></div>' +
+                        '<div class="model-info-item"><label>Data Latih</label><span>' + d.jumlah_data_latih + '</span></div>' +
+                        '<div class="model-info-item"><label>Data Uji</label><span>' + d.jumlah_data_uji + '</span></div>' +
+                        '<div class="model-info-item"><label>Akurasi</label><span>' + d.akurasi + '%</span></div>' +
+                        '<div class="model-info-item"><label>Precision</label><span>' + d.precision_score + '%</span></div>' +
+                        '<div class="model-info-item"><label>Recall</label><span>' + d.recall_score + '%</span></div>' +
+                        '<div class="model-info-item"><label>F1-Score</label><span>' + d.f1_score + '%</span></div>' +
+                        '<div class="model-info-item"><label>Status</label><span>' + d.status_model + '</span></div>' +
+                        '<div class="model-info-item"><label>Tanggal Latih</label><span>' + d.tanggal_latih + '</span></div>' +
+                        '</div>';
+                    bukaModal('modalDetailModel');
+                }
+            });
+    }
+    </script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+﻿id_responden,timestamp,usia,jenis_kelamin,status,durasi_media_sosial,kualitas_tidur,gad1_gugup,gad2_kontrol_khawatir,gad3_banyak_khawatir,gad4_sulit_rileks,gad5_gelisah,gad6_mudah_kesal,gad7_takut_buruk,dampak_aktivitas,riwayat_konsultasi,skor_total_gad7,kategori_gad7
+R341,2026-07-11 00:11:53,20,Laki-laki,Belum bekerja,2–4 jam,Kurang baik,1,0,1,0,0,0,1,Tidak sama sekali,Tidak pernah,3,Minimal
+R342,2026-07-11 00:13:52,20,Laki-laki,Belum bekerja,2–4 jam,Kurang baik,1,0,1,0,0,0,1,Tidak sama sekali,Tidak pernah,3,Minimal

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    {% include 'layout/header.html' %}
+    <link rel="stylesheet" href="/static/css/admin.css">
+    <title>Data Gejala - AnxietyCheck</title>
+</head>
+<body>
+    <div class="admin-layout">
+        {% include 'layout/sidebar_admin.html' %}
+
+        <div class="admin-konten">
+            <div class="admin-navbar">
+                <div style="display:flex; align-items:center;">
+                    <button class="sidebar-toggle" onclick="toggleSidebar()"><i class="fa-solid fa-bars"></i></button>
+                    <h3>Sistem Informasi Deteksi Dini Tingkat Kecemasan (Anxiety Check)</h3>
+                </div>
+                <div class="admin-navbar-info">
+                    <div style="text-align: right;">
+                        <span style="font-weight: 500;">{{ session.nama_pengguna }}</span>
+                        <span class="admin-role"><span class="status-aktif-dot"></span>{{ session.peran | capitalize }}</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="admin-body">
+                <div style="margin-bottom: 12px; font-size: 12px; color: #718096; border-bottom: 1px solid #E2E8F0; padding-bottom: 8px;">
+                    Data Master > Data Gejala
+                </div>
+
+                <div class="notifikasi" id="notifikasi"></div>
+
+                <div class="toolbar">
+                    <div></div>
+                    <button class="btn btn-sukses" onclick="bukaModalTambahGejala()"><i class="fa fa-plus"></i> Tambah Gejala</button>
+                </div>
+
+                <div class="card">
+                    <div class="loading" id="loadingGejala">
+                        <div class="loading-spinner"></div>
+                        <p>Memuat data...</p>
+                    </div>
+                    <div class="tabel-wrapper">
+                        <table class="tabel">
+                            <thead>
+                                <tr>
+                                    <th>Urutan</th>
+                                    <th>Kode Gejala</th>
+                                    <th>Nama Gejala</th>
+                                    <th>Pertanyaan</th>
+                                    <th>Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="bodyGejala"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Gejala -->
+    <div class="modal-overlay" id="modalGejala">
+        <div class="modal-konten">
+            <div class="modal-header">
+                <h3 id="modalGejalaJudul">Tambah Gejala</h3>
+                <button class="modal-tutup" onclick="tutupModal('modalGejala')">&times;</button>
+            </div>
+            <form id="formGejala">
+                <input type="hidden" id="editIdGejala">
+                <div class="form-grup">
+                    <label>Kode Gejala</label>
+                    <input type="text" class="form-kontrol" id="modalKodeGejala" placeholder="Contoh: G08" required>
+                </div>
+                <div class="form-grup">
+                    <label>Nama Gejala</label>
+                    <input type="text" class="form-kontrol" id="modalNamaGejala" required>
+                </div>
+                <div class="form-grup">
+                    <label>Pertanyaan</label>
+                    <textarea class="form-kontrol" id="modalPertanyaan" rows="3" required></textarea>
+                </div>
+                <div class="form-grup">
+                    <label>Urutan Pertanyaan</label>
+                    <input type="number" class="form-kontrol" id="modalUrutan" min="1" value="1" required>
+                </div>
+            </form>
+            <div class="modal-footer">
+                <button class="btn btn-outline" onclick="tutupModal('modalGejala')">Batal</button>
+                <button class="btn btn-utama" onclick="simpanGejala()">Simpan</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Hapus -->
+    <div class="modal-overlay" id="modalHapusGejala">
+        <div class="modal-konten" style="max-width: 400px;">
+            <div class="modal-header">
+                <h3>Konfirmasi Hapus</h3>
+                <button class="modal-tutup" onclick="tutupModal('modalHapusGejala')">&times;</button>
+            </div>
+            <p>Apakah Anda yakin ingin menghapus gejala ini?</p>
+            <input type="hidden" id="hapusIdGejala">
+            <div class="modal-footer">
+                <button class="btn btn-outline" onclick="tutupModal('modalHapusGejala')">Batal</button>
+                <button class="btn btn-bahaya" onclick="konfirmasiHapusGejala()">Hapus</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Detail Gejala -->
+    <div class="modal-overlay" id="modalDetailGejala">
+        <div class="modal-konten" style="max-width: 500px;">
+            <div class="modal-header">
+                <h3>Detail Gejala</h3>
+                <button class="modal-tutup" onclick="tutupModal('modalDetailGejala')">&times;</button>
+            </div>
+            <div class="modal-body" id="detailGejalaBody" style="padding-top:15px; padding-bottom:15px;">
+                <!-- Diisi via JS -->
+            </div>
+            <div class="modal-footer" id="detailGejalaFooter">
+                <!-- Diisi via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/admin.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        muatGejala();
+    });
+
+    function muatGejala() {
+        document.getElementById('loadingGejala').classList.add('tampil');
+        fetch('/api/gejala')
+            .then(function(r) { return r.json(); })
+            .then(function(res) {
+                document.getElementById('loadingGejala').classList.remove('tampil');
+                var tbody = document.getElementById('bodyGejala');
+                tbody.innerHTML = '';
+
+                if (res.status && res.data.length > 0) {
+                    res.data.forEach(function(g) {
+                        tbody.innerHTML += '<tr>' +
+                            '<td>' + g.urutan_pertanyaan + '</td>' +
+                            '<td style="font-weight: 600;">' + g.kode_gejala + '</td>' +
+                            '<td>' + g.nama_gejala + '</td>' +
+                            '<td>' + g.pertanyaan + '</td>' +
+                            '<td>' +
+                                '<button class="btn btn-detail btn-kecil" onclick="lihatDetailGejala(' + g.id_gejala + ')"><i class="fa-solid fa-eye"></i> Detail</button> ' +
+                                '<button class="btn btn-utama btn-kecil" onclick="editGejala(' + g.id_gejala + ')"><i class="fa fa-edit"></i> Edit</button> ' +
+                                '<button class="btn btn-bahaya btn-kecil" onclick="hapusGejala(' + g.id_gejala + ')"><i class="fa fa-trash"></i> Hapus</button>' +
+                            '</td></tr>';
+                    });
+                } else {
+                    tbody.innerHTML = '<tr><td colspan="5" style="text-align:center;">Tidak ada data gejala.</td></tr>';
+                }
+            });
+    }
+
+    function bukaModalTambahGejala() {
+        document.getElementById('modalGejalaJudul').textContent = 'Tambah Gejala';
+        document.getElementById('editIdGejala').value = '';
+        document.getElementById('formGejala').reset();
+        bukaModal('modalGejala');
+    }
+
+    function editGejala(id) {
+        fetch('/api/gejala/' + id)
+            .then(function(r) { return r.json(); })
+            .then(function(res) {
+                if (res.status) {
+                    var d = res.data;
+                    document.getElementById('modalGejalaJudul').textContent = 'Edit Gejala';
+                    document.getElementById('editIdGejala').value = d.id_gejala;
+                    document.getElementById('modalKodeGejala').value = d.kode_gejala;
+                    document.getElementById('modalNamaGejala').value = d.nama_gejala;
+                    document.getElementById('modalPertanyaan').value = d.pertanyaan;
+                    document.getElementById('modalUrutan').value = d.urutan_pertanyaan;
+                    bukaModal('modalGejala');
+                }
+            });
+    }
+
+    function simpanGejala() {
+        var id = document.getElementById('editIdGejala').value;
+        var data = {
+            kode_gejala: document.getElementById('modalKodeGejala').value,
+            nama_gejala: document.getElementById('modalNamaGejala').value,
+            pertanyaan: document.getElementById('modalPertanyaan').value,
+            urutan_pertanyaan: document.getElementById('modalUrutan').value
+        };
+
+        var url = id ? '/api/gejala/' + id : '/api/gejala';
+        var method = id ? 'PUT' : 'POST';
+
+        fetch(url, {
+            method: method,
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(data)
+        })
+        .then(function(r) { return r.json(); })
+        .then(function(res) {
+            if (res.status) {
+                tutupModal('modalGejala');
+                tampilNotifikasi(res.pesan, 'sukses');
+                muatGejala();
+            } else {
+                alert(res.pesan);
+            }
+        });
+    }
+
+    function ubahStatusGejala(id, statusBaru) {
+        fetch('/api/gejala/' + id + '/status', {
+            method: 'PATCH',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ status: statusBaru })
+        })
+        .then(function(r) { return r.json(); })
+        .then(function(res) {
+            tampilNotifikasi(res.pesan, res.status ? 'sukses' : 'gagal');
+            muatGejala();
+        });
+    }
+
+    function hapusGejala(id) {
+        document.getElementById('hapusIdGejala').value = id;
+        bukaModal('modalHapusGejala');
+    }
+
+    function konfirmasiHapusGejala() {
+        var id = document.getElementById('hapusIdGejala').value;
+        fetch('/api/gejala/' + id, { method: 'DELETE' })
+            .then(function(r) { return r.json(); })
+            .then(function(res) {
+                tutupModal('modalHapusGejala');
+                tampilNotifikasi(res.pesan, res.status ? 'sukses' : 'gagal');
+                muatGejala();
+            });
+    }
+
+    function lihatDetailGejala(id) {
+        fetch('/api/gejala/' + id)
+            .then(function(r) { return r.json(); })
+            .then(function(res) {
+                if (res.status) {
+                    var d = res.data;
+                    
+                    var statusBadge = d.status === 'aktif' 
+                        ? '<span class="badge badge-aktif">Aktif</span>' 
+                        : '<span class="badge badge-nonaktif">Nonaktif</span>';
+
+                    var bodyHtml = 
+                        '<table class="tabel-detail" style="width:100%; border-collapse:collapse; text-align:left;">' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7;"><td style="padding:12px 8px; font-weight:600; color:#4A5568; width:150px;">Kode Gejala</td><td style="padding:12px 8px; font-weight:600;">' + d.kode_gejala + '</td></tr>' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7;"><td style="padding:12px 8px; font-weight:600; color:#4A5568;">Nama Gejala</td><td style="padding:12px 8px;">' + d.nama_gejala + '</td></tr>' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7;"><td style="padding:12px 8px; font-weight:600; color:#4A5568;">Pertanyaan</td><td style="padding:12px 8px;">' + d.pertanyaan + '</td></tr>' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7;"><td style="padding:12px 8px; font-weight:600; color:#4A5568;">Urutan</td><td style="padding:12px 8px;">Pertanyaan Ke-' + d.urutan_pertanyaan + '</td></tr>' +
+                        '  <tr style="border-bottom:1px solid #EDF2F7;"><td style="padding:12px 8px; font-weight:600; color:#4A5568;">Status Gejala</td><td style="padding:12px 8px;">' + statusBadge + '</td></tr>' +
+                        '</table>';
+                        
+                    document.getElementById('detailGejalaBody').innerHTML = bodyHtml;
+                    
+                    var btnStatus = d.status === 'aktif'
+                        ? '<button class="btn btn-bahaya" onclick="ubahStatusGejalaDetail(' + d.id_gejala + ',\'nonaktif\')"><i class="fa fa-ban"></i> Nonaktifkan</button>'
+                        : '<button class="btn btn-sukses" onclick="ubahStatusGejalaDetail(' + d.id_gejala + ',\'aktif\')"><i class="fa fa-check"></i> Aktifkan</button>';
+                        
+                    var footerHtml = btnStatus + ' <button class="btn btn-outline" onclick="tutupModal(\'modalDetailGejala\')">Tutup</button>';
+                    document.getElementById('detailGejalaFooter').innerHTML = footerHtml;
+                    
+                    bukaModal('modalDetailGejala');
+                }
+            });
+    }
+
+    function ubahStatusGejalaDetail(id, statusBaru) {
+        tutupModal('modalDetailGejala');
+        ubahStatusGejala(id, statusBaru);
+    }
+    </script>
+</body>
+</html>

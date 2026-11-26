@@ -1,0 +1,103 @@
+<!-- Sidebar Admin -->
+<div class="sidebar-overlay" id="sidebarOverlay" onclick="tutupSidebar()"></div>
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <h2>Anxiety<span>Check</span></h2>
+        <p>Panel Admin</p>
+    </div>
+    <nav class="sidebar-menu" style="padding-bottom: 60px;">
+        <a href="/admin/beranda" id="menu-beranda">
+            <span class="menu-icon"><i class="fa-solid fa-house"></i></span> Beranda
+        </a>
+
+        <a href="/admin/gejala" id="menu-gejala">
+            <span class="menu-icon"><i class="fa-solid fa-clipboard-list"></i></span> Data Gejala
+        </a>
+
+        <a href="/admin/hasil-tes" id="menu-hasil">
+            <span class="menu-icon"><i class="fa-solid fa-file-invoice"></i></span> Hasil Tes
+        </a>
+        <a href="/admin/model-svm" id="menu-model">
+            <span class="menu-icon"><i class="fa-solid fa-brain"></i></span> Model Support Vector Machine
+        </a>
+    </nav>
+
+    <div class="sidebar-menu" style="position: absolute; bottom: 0; left: 0; right: 0; border-top: 1px solid #1A202C; background-color: #2D3748; padding: 10px 0;">
+        <a href="#" class="logout-link" onclick="logoutAdmin()">
+            <span class="menu-icon"><i class="fa-solid fa-right-from-bracket"></i></span> Keluar
+        </a>
+    </div>
+</aside>
+
+<script>
+// Tandai menu aktif dan pulihkan status sidebar
+document.addEventListener('DOMContentLoaded', function() {
+    var path = window.location.pathname;
+    var links = document.querySelectorAll('.sidebar-menu a');
+    links.forEach(function(link) {
+        link.classList.remove('aktif');
+        if (link.getAttribute('href') === path) {
+            link.classList.add('aktif');
+        }
+    });
+
+    if (window.innerWidth > 768) {
+        var sidebarState = localStorage.getItem('sidebarCollapsed');
+        var sidebar = document.getElementById('sidebar');
+        var konten = document.querySelector('.admin-konten');
+        if (sidebarState === 'true') {
+            if (sidebar) sidebar.classList.add('collapsed');
+            if (konten) konten.classList.add('expanded');
+        }
+    }
+});
+
+function toggleSidebar() {
+    var sidebar = document.getElementById('sidebar');
+    var konten = document.querySelector('.admin-konten');
+    
+    if (window.innerWidth > 768) {
+        if (sidebar) {
+            sidebar.classList.toggle('collapsed');
+            var isCollapsed = sidebar.classList.contains('collapsed');
+            localStorage.setItem('sidebarCollapsed', isCollapsed);
+        }
+        if (konten) {
+            konten.classList.toggle('expanded');
+        }
+    } else {
+        if (sidebar) sidebar.classList.toggle('tampil');
+        var overlay = document.getElementById('sidebarOverlay');
+        if (overlay) overlay.classList.toggle('tampil');
+    }
+}
+
+function tutupSidebar() {
+    var sidebar = document.getElementById('sidebar');
+    var konten = document.querySelector('.admin-konten');
+    
+    if (window.innerWidth > 768) {
+        if (sidebar) {
+            sidebar.classList.add('collapsed');
+            localStorage.setItem('sidebarCollapsed', 'true');
+        }
+        if (konten) {
+            konten.classList.add('expanded');
+        }
+    } else {
+        if (sidebar) sidebar.classList.remove('tampil');
+        var overlay = document.getElementById('sidebarOverlay');
+        if (overlay) overlay.classList.remove('tampil');
+    }
+}
+
+function logoutAdmin() {
+    if (confirm('Apakah Anda yakin ingin keluar?')) {
+        fetch('/api/logout', { method: 'POST' })
+            .then(function(r) { return r.json(); })
+            .then(function(data) {
+                window.location.href = '/';
+            });
+    }
+}
+</script>

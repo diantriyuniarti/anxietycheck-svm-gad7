@@ -1,0 +1,5 @@
+﻿metrik,nilai,persentase
+Accuracy,0.9736842105263158,97.37
+Precision Weighted,0.9747807017543861,97.48
+Recall Weighted,0.9736842105263158,97.37
+F1-score Weighted,0.9735104452253157,97.35

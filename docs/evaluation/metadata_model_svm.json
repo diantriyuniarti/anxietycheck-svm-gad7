@@ -1,0 +1,68 @@
+{
+    "nama_model": "Support Vector Machine GAD-7",
+    "jumlah_data_total": 554,
+    "jumlah_data_training": 443,
+    "jumlah_data_testing": 111,
+    "proporsi_training": 0.8,
+    "proporsi_testing": 0.2,
+    "random_state": 42,
+    "cross_validation": "Stratified 5-Fold",
+    "parameter_terbaik": {
+        "model__C": 10,
+        "model__kernel": "linear"
+    },
+    "fitur_numerik": [
+        "usia",
+        "gad1_gugup",
+        "gad2_kontrol_khawatir",
+        "gad3_banyak_khawatir",
+        "gad4_sulit_rileks",
+        "gad5_gelisah",
+        "gad6_mudah_kesal",
+        "gad7_takut_buruk"
+    ],
+    "fitur_kategorikal": [
+        "jenis_kelamin",
+        "status",
+        "durasi_media_sosial",
+        "kualitas_tidur",
+        "dampak_aktivitas",
+        "riwayat_konsultasi"
+    ],
+    "semua_fitur": [
+        "usia",
+        "gad1_gugup",
+        "gad2_kontrol_khawatir",
+        "gad3_banyak_khawatir",
+        "gad4_sulit_rileks",
+        "gad5_gelisah",
+        "gad6_mudah_kesal",
+        "gad7_takut_buruk",
+        "jenis_kelamin",
+        "status",
+        "durasi_media_sosial",
+        "kualitas_tidur",
+        "dampak_aktivitas",
+        "riwayat_konsultasi"
+    ],
+    "target": "kategori_gad7",
+    "kelas": [
+        "Minimal",
+        "Ringan",
+        "Sedang",
+        "Berat"
+    ],
+    "hasil_evaluasi": {
+        "accuracy": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "f1_macro": 1.0,
+        "precision_weighted": 1.0,
+        "recall_weighted": 1.0,
+        "f1_weighted": 1.0
+    },
+    "versi_python": "3.12.13",
+    "versi_pandas": "2.2.2",
+    "versi_numpy": "2.0.2",
+    "versi_scikit_learn": "1.6.1"
+}
